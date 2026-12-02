@@ -1,0 +1,42 @@
+# Fixed-node diffusion MC: zero temperature equation of state
+# 
+# When using this dataset please cite G. Bertaina, M.G. Tarallo, S. Pilati,
+# "Quantum Monte Carlo study of the role of p-wave interactions in ultracold Fermi gases" (2023)
+#
+# Unpolarized hard-sphere Fermi gas: Nup=Ndown=N/2
+# scattering length (HS diameter): a
+# Energy unit is energy per particle of ideal Fermi gas: EFG/N = 3/(10m)(\hbar k_F)^2
+# Fermi wave vector: k_F = (3\pi^2 n)^(1/3)  density n = N/V
+# Energy includes Fermi liquid finite-size correction for kinetic energy assuming effective mass m*=m
+# stat. err.: MC statistical uncertainty
+# size err. : estimate of residual finite-size effects
+# Total error is the quadrature sum of columns 3 and 4 
+#
+# up-up, down-down, and up-down interactions
+# k_Fa    E/N[EFG/N]  stat. err.  size err.
+0.375015    1.184644   0.000213   0.003148
+0.500020    1.281842   0.000345   0.003148
+0.625025    1.406119   0.000548   0.003148
+0.750030    1.561806   0.000336   0.003148
+0.875035    1.758369   0.000471   0.003148
+1.000040    2.005456   0.000457   0.003148
+1.037541    2.091445   0.000574   0.003148
+1.062542    2.151459   0.000538   0.003148
+1.125045    2.315741   0.000681   0.003148
+
+
+# no intraspecies interactions, data from Nat. Phys. 8, 601–605 (2012) and PRL 105, 030405 (2010)
+# k_Fa  E/N[EFG/N]  error-bar     
+0.125      1.04815    0.00012       
+0.250      1.10487    0.00019       
+0.400      1.18865    0.00023       
+0.500      1.25435    0.00027       
+0.600      1.32955    0.00035       
+0.650      1.37133    0.00075       
+0.700      1.41528    0.00047       
+0.750      1.46217    0.00069       
+0.800      1.51044    0.00057       
+0.850      1.56475    0.00043       
+0.900      1.61951    0.00064       
+1.000      1.72997    0.00068       
+1.100      1.83295    0.00081       

@@ -50,6 +50,7 @@ from scipy.special import digamma
 from scipy.linalg import eigh_tridiagonal
 
 DIR = os.path.dirname(os.path.abspath(__file__))
+DATA_DIR = os.path.join(DIR, "data")    # published reference data (the papers' .dat files)
 
 # ################################################################################
 # SECTION 1: Orbital basis (real plane waves filling closed PBC shells)
@@ -3654,7 +3655,7 @@ def load_paper_figure1_data(path=None, Rs=1.0):
 
     Returns potential, method, alpha, eps, delta, err, err_stat, err_finite.
     """
-    path = path or os.path.join(DIR, PAPER_FIG1_DATA)
+    path = path or os.path.join(DATA_DIR, PAPER_FIG1_DATA)
     method = potential = None
     rows = []
     with open(path, encoding="utf-8") as fh:

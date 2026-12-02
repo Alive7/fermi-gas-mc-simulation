@@ -53,6 +53,7 @@ from qmc_polarized_fermi_gas import (
 )
 
 DIR = os.path.dirname(os.path.abspath(__file__))
+DATA_DIR = os.path.join(DIR, "data")    # published reference data (the papers' .dat files)
 
 
 # ################################################################################
@@ -791,7 +792,7 @@ def load_paper_figure3_data(path=None):
 
     Returns include_same_species, kFas, eps, err, eps_EFG, source.
     """
-    path = path or os.path.join(DIR, PAPER_FIG3_DATA)
+    path = path or os.path.join(DATA_DIR, PAPER_FIG3_DATA)
     same_species = None
     source = None
     rows = []
