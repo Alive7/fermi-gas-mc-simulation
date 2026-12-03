@@ -1,0 +1,6469 @@
+{
+ "made": {
+  "commit": "34fe4584d0b098f5ac7ff81fffcc67cbdbb8bcb7",
+  "modules_modified": false,
+  "date": "2026-12-02T15:38:36",
+  "python": "3.13.2",
+  "numpy": "2.4.0",
+  "scipy": "1.16.3"
+ },
+ "wrappers": {
+  "reproduce_bertaina_figure1": [
+   {
+    "fn": "run_vmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 0.0001,
+     "potential": "HS",
+     "seed": 377384301
+    },
+    "key": [
+     "HS",
+     0.0001,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 0.0001,
+     "potential": "HS",
+     "seed": 377384301
+    },
+    "key": [
+     "HS",
+     0.0001,
+     "dmc"
+    ]
+   },
+   {
+    "fn": "run_dmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 0.0001,
+     "pair_propagator": true,
+     "potential": "HS",
+     "seed": 377384301
+    },
+    "key": [
+     "HS",
+     0.0001,
+     "dmc_pp"
+    ]
+   },
+   {
+    "fn": "run_vmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 0.0005,
+     "potential": "HS",
+     "seed": 1932214984
+    },
+    "key": [
+     "HS",
+     0.0005,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 0.0005,
+     "potential": "HS",
+     "seed": 1932214984
+    },
+    "key": [
+     "HS",
+     0.0005,
+     "dmc"
+    ]
+   },
+   {
+    "fn": "run_dmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 0.0005,
+     "pair_propagator": true,
+     "potential": "HS",
+     "seed": 1932214984
+    },
+    "key": [
+     "HS",
+     0.0005,
+     "dmc_pp"
+    ]
+   },
+   {
+    "fn": "run_vmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 0.001,
+     "potential": "HS",
+     "seed": 780510091
+    },
+    "key": [
+     "HS",
+     0.001,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 0.001,
+     "potential": "HS",
+     "seed": 780510091
+    },
+    "key": [
+     "HS",
+     0.001,
+     "dmc"
+    ]
+   },
+   {
+    "fn": "run_dmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 0.001,
+     "pair_propagator": true,
+     "potential": "HS",
+     "seed": 780510091
+    },
+    "key": [
+     "HS",
+     0.001,
+     "dmc_pp"
+    ]
+   },
+   {
+    "fn": "run_vmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 0.005,
+     "potential": "HS",
+     "seed": 1462030174
+    },
+    "key": [
+     "HS",
+     0.005,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 0.005,
+     "potential": "HS",
+     "seed": 1462030174
+    },
+    "key": [
+     "HS",
+     0.005,
+     "dmc"
+    ]
+   },
+   {
+    "fn": "run_dmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 0.005,
+     "pair_propagator": true,
+     "potential": "HS",
+     "seed": 1462030174
+    },
+    "key": [
+     "HS",
+     0.005,
+     "dmc_pp"
+    ]
+   },
+   {
+    "fn": "run_vmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 0.01,
+     "potential": "HS",
+     "seed": 309263408
+    },
+    "key": [
+     "HS",
+     0.01,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 0.01,
+     "potential": "HS",
+     "seed": 309263408
+    },
+    "key": [
+     "HS",
+     0.01,
+     "dmc"
+    ]
+   },
+   {
+    "fn": "run_dmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 0.01,
+     "pair_propagator": true,
+     "potential": "HS",
+     "seed": 309263408
+    },
+    "key": [
+     "HS",
+     0.01,
+     "dmc_pp"
+    ]
+   },
+   {
+    "fn": "run_vmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 0.019,
+     "potential": "HS",
+     "seed": 1248476031
+    },
+    "key": [
+     "HS",
+     0.019,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 0.019,
+     "potential": "HS",
+     "seed": 1248476031
+    },
+    "key": [
+     "HS",
+     0.019,
+     "dmc"
+    ]
+   },
+   {
+    "fn": "run_dmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 0.019,
+     "pair_propagator": true,
+     "potential": "HS",
+     "seed": 1248476031
+    },
+    "key": [
+     "HS",
+     0.019,
+     "dmc_pp"
+    ]
+   },
+   {
+    "fn": "run_vmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 0.05,
+     "potential": "HS",
+     "seed": 393078057
+    },
+    "key": [
+     "HS",
+     0.05,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 0.05,
+     "potential": "HS",
+     "seed": 393078057
+    },
+    "key": [
+     "HS",
+     0.05,
+     "dmc"
+    ]
+   },
+   {
+    "fn": "run_dmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 0.05,
+     "pair_propagator": true,
+     "potential": "HS",
+     "seed": 393078057
+    },
+    "key": [
+     "HS",
+     0.05,
+     "dmc_pp"
+    ]
+   },
+   {
+    "fn": "run_vmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 0.1,
+     "potential": "HS",
+     "seed": 1497555255
+    },
+    "key": [
+     "HS",
+     0.1,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 0.1,
+     "potential": "HS",
+     "seed": 1497555255
+    },
+    "key": [
+     "HS",
+     0.1,
+     "dmc"
+    ]
+   },
+   {
+    "fn": "run_dmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 0.1,
+     "pair_propagator": true,
+     "potential": "HS",
+     "seed": 1497555255
+    },
+    "key": [
+     "HS",
+     0.1,
+     "dmc_pp"
+    ]
+   },
+   {
+    "fn": "run_vmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 0.15,
+     "potential": "HS",
+     "seed": 1548406620
+    },
+    "key": [
+     "HS",
+     0.15,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 0.15,
+     "potential": "HS",
+     "seed": 1548406620
+    },
+    "key": [
+     "HS",
+     0.15,
+     "dmc"
+    ]
+   },
+   {
+    "fn": "run_dmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 0.15,
+     "pair_propagator": true,
+     "potential": "HS",
+     "seed": 1548406620
+    },
+    "key": [
+     "HS",
+     0.15,
+     "dmc_pp"
+    ]
+   },
+   {
+    "fn": "run_vmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 0.5,
+     "potential": "HS",
+     "seed": 1699637685
+    },
+    "key": [
+     "HS",
+     0.5,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 0.5,
+     "potential": "HS",
+     "seed": 1699637685
+    },
+    "key": [
+     "HS",
+     0.5,
+     "dmc"
+    ]
+   },
+   {
+    "fn": "run_dmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 0.5,
+     "pair_propagator": true,
+     "potential": "HS",
+     "seed": 1699637685
+    },
+    "key": [
+     "HS",
+     0.5,
+     "dmc_pp"
+    ]
+   },
+   {
+    "fn": "run_vmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 0.75,
+     "potential": "HS",
+     "seed": 329844727
+    },
+    "key": [
+     "HS",
+     0.75,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 0.75,
+     "potential": "HS",
+     "seed": 329844727
+    },
+    "key": [
+     "HS",
+     0.75,
+     "dmc"
+    ]
+   },
+   {
+    "fn": "run_dmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 0.75,
+     "pair_propagator": true,
+     "potential": "HS",
+     "seed": 329844727
+    },
+    "key": [
+     "HS",
+     0.75,
+     "dmc_pp"
+    ]
+   },
+   {
+    "fn": "run_vmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 1.0,
+     "potential": "HS",
+     "seed": 466179173
+    },
+    "key": [
+     "HS",
+     1.0,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 1.0,
+     "potential": "HS",
+     "seed": 466179173
+    },
+    "key": [
+     "HS",
+     1.0,
+     "dmc"
+    ]
+   },
+   {
+    "fn": "run_dmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 1.0,
+     "pair_propagator": true,
+     "potential": "HS",
+     "seed": 466179173
+    },
+    "key": [
+     "HS",
+     1.0,
+     "dmc_pp"
+    ]
+   },
+   {
+    "fn": "run_vmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 1.25,
+     "potential": "HS",
+     "seed": 960745904
+    },
+    "key": [
+     "HS",
+     1.25,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 1.25,
+     "potential": "HS",
+     "seed": 960745904
+    },
+    "key": [
+     "HS",
+     1.25,
+     "dmc"
+    ]
+   },
+   {
+    "fn": "run_dmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 1.25,
+     "pair_propagator": true,
+     "potential": "HS",
+     "seed": 960745904
+    },
+    "key": [
+     "HS",
+     1.25,
+     "dmc_pp"
+    ]
+   },
+   {
+    "fn": "run_vmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 1.5,
+     "potential": "HS",
+     "seed": 880758371
+    },
+    "key": [
+     "HS",
+     1.5,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 1.5,
+     "potential": "HS",
+     "seed": 880758371
+    },
+    "key": [
+     "HS",
+     1.5,
+     "dmc"
+    ]
+   },
+   {
+    "fn": "run_dmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 1.5,
+     "pair_propagator": true,
+     "potential": "HS",
+     "seed": 880758371
+    },
+    "key": [
+     "HS",
+     1.5,
+     "dmc_pp"
+    ]
+   },
+   {
+    "fn": "run_vmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 1.75,
+     "potential": "HS",
+     "seed": 344455481
+    },
+    "key": [
+     "HS",
+     1.75,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 1.75,
+     "potential": "HS",
+     "seed": 344455481
+    },
+    "key": [
+     "HS",
+     1.75,
+     "dmc"
+    ]
+   },
+   {
+    "fn": "run_dmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 1.75,
+     "pair_propagator": true,
+     "potential": "HS",
+     "seed": 344455481
+    },
+    "key": [
+     "HS",
+     1.75,
+     "dmc_pp"
+    ]
+   },
+   {
+    "fn": "run_vmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 2.0,
+     "potential": "HS",
+     "seed": 657741772
+    },
+    "key": [
+     "HS",
+     2.0,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 2.0,
+     "potential": "HS",
+     "seed": 657741772
+    },
+    "key": [
+     "HS",
+     2.0,
+     "dmc"
+    ]
+   },
+   {
+    "fn": "run_dmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 2.0,
+     "pair_propagator": true,
+     "potential": "HS",
+     "seed": 657741772
+    },
+    "key": [
+     "HS",
+     2.0,
+     "dmc_pp"
+    ]
+   },
+   {
+    "fn": "run_vmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 2.25,
+     "potential": "HS",
+     "seed": 1228683041
+    },
+    "key": [
+     "HS",
+     2.25,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 2.25,
+     "potential": "HS",
+     "seed": 1228683041
+    },
+    "key": [
+     "HS",
+     2.25,
+     "dmc"
+    ]
+   },
+   {
+    "fn": "run_dmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 2.25,
+     "pair_propagator": true,
+     "potential": "HS",
+     "seed": 1228683041
+    },
+    "key": [
+     "HS",
+     2.25,
+     "dmc_pp"
+    ]
+   },
+   {
+    "fn": "run_vmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 2.5,
+     "potential": "HS",
+     "seed": 402957289
+    },
+    "key": [
+     "HS",
+     2.5,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 2.5,
+     "potential": "HS",
+     "seed": 402957289
+    },
+    "key": [
+     "HS",
+     2.5,
+     "dmc"
+    ]
+   },
+   {
+    "fn": "run_dmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 2.5,
+     "pair_propagator": true,
+     "potential": "HS",
+     "seed": 402957289
+    },
+    "key": [
+     "HS",
+     2.5,
+     "dmc_pp"
+    ]
+   },
+   {
+    "fn": "run_vmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 2.75,
+     "potential": "HS",
+     "seed": 969570983
+    },
+    "key": [
+     "HS",
+     2.75,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 2.75,
+     "potential": "HS",
+     "seed": 969570983
+    },
+    "key": [
+     "HS",
+     2.75,
+     "dmc"
+    ]
+   },
+   {
+    "fn": "run_dmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 2.75,
+     "pair_propagator": true,
+     "potential": "HS",
+     "seed": 969570983
+    },
+    "key": [
+     "HS",
+     2.75,
+     "dmc_pp"
+    ]
+   },
+   {
+    "fn": "run_vmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 3.0,
+     "potential": "HS",
+     "seed": 880380452
+    },
+    "key": [
+     "HS",
+     3.0,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 3.0,
+     "potential": "HS",
+     "seed": 880380452
+    },
+    "key": [
+     "HS",
+     3.0,
+     "dmc"
+    ]
+   },
+   {
+    "fn": "run_dmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 3.0,
+     "pair_propagator": true,
+     "potential": "HS",
+     "seed": 880380452
+    },
+    "key": [
+     "HS",
+     3.0,
+     "dmc_pp"
+    ]
+   },
+   {
+    "fn": "run_vmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 3.25,
+     "potential": "HS",
+     "seed": 917247930
+    },
+    "key": [
+     "HS",
+     3.25,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 3.25,
+     "potential": "HS",
+     "seed": 917247930
+    },
+    "key": [
+     "HS",
+     3.25,
+     "dmc"
+    ]
+   },
+   {
+    "fn": "run_dmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 3.25,
+     "pair_propagator": true,
+     "potential": "HS",
+     "seed": 917247930
+    },
+    "key": [
+     "HS",
+     3.25,
+     "dmc_pp"
+    ]
+   },
+   {
+    "fn": "run_vmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 3.5,
+     "potential": "HS",
+     "seed": 373549603
+    },
+    "key": [
+     "HS",
+     3.5,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 3.5,
+     "potential": "HS",
+     "seed": 373549603
+    },
+    "key": [
+     "HS",
+     3.5,
+     "dmc"
+    ]
+   },
+   {
+    "fn": "run_dmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 3.5,
+     "pair_propagator": true,
+     "potential": "HS",
+     "seed": 373549603
+    },
+    "key": [
+     "HS",
+     3.5,
+     "dmc_pp"
+    ]
+   },
+   {
+    "fn": "run_vmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 3.75,
+     "potential": "HS",
+     "seed": 1658701308
+    },
+    "key": [
+     "HS",
+     3.75,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 3.75,
+     "potential": "HS",
+     "seed": 1658701308
+    },
+    "key": [
+     "HS",
+     3.75,
+     "dmc"
+    ]
+   },
+   {
+    "fn": "run_dmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 3.75,
+     "pair_propagator": true,
+     "potential": "HS",
+     "seed": 1658701308
+    },
+    "key": [
+     "HS",
+     3.75,
+     "dmc_pp"
+    ]
+   },
+   {
+    "fn": "run_vmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 4.0,
+     "potential": "HS",
+     "seed": 973207866
+    },
+    "key": [
+     "HS",
+     4.0,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 4.0,
+     "potential": "HS",
+     "seed": 973207866
+    },
+    "key": [
+     "HS",
+     4.0,
+     "dmc"
+    ]
+   },
+   {
+    "fn": "run_dmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 4.0,
+     "pair_propagator": true,
+     "potential": "HS",
+     "seed": 973207866
+    },
+    "key": [
+     "HS",
+     4.0,
+     "dmc_pp"
+    ]
+   },
+   {
+    "fn": "run_vmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 0.0001,
+     "potential": "SS12",
+     "seed": 60182574
+    },
+    "key": [
+     "SS12",
+     0.0001,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 0.0001,
+     "potential": "SS12",
+     "seed": 60182574
+    },
+    "key": [
+     "SS12",
+     0.0001,
+     "dmc"
+    ]
+   },
+   {
+    "fn": "run_dmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 0.0001,
+     "pair_propagator": true,
+     "potential": "SS12",
+     "seed": 60182574
+    },
+    "key": [
+     "SS12",
+     0.0001,
+     "dmc_pp"
+    ]
+   },
+   {
+    "fn": "run_vmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 0.0005,
+     "potential": "SS12",
+     "seed": 151255198
+    },
+    "key": [
+     "SS12",
+     0.0005,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 0.0005,
+     "potential": "SS12",
+     "seed": 151255198
+    },
+    "key": [
+     "SS12",
+     0.0005,
+     "dmc"
+    ]
+   },
+   {
+    "fn": "run_dmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 0.0005,
+     "pair_propagator": true,
+     "potential": "SS12",
+     "seed": 151255198
+    },
+    "key": [
+     "SS12",
+     0.0005,
+     "dmc_pp"
+    ]
+   },
+   {
+    "fn": "run_vmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 0.001,
+     "potential": "SS12",
+     "seed": 521855869
+    },
+    "key": [
+     "SS12",
+     0.001,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 0.001,
+     "potential": "SS12",
+     "seed": 521855869
+    },
+    "key": [
+     "SS12",
+     0.001,
+     "dmc"
+    ]
+   },
+   {
+    "fn": "run_dmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 0.001,
+     "pair_propagator": true,
+     "potential": "SS12",
+     "seed": 521855869
+    },
+    "key": [
+     "SS12",
+     0.001,
+     "dmc_pp"
+    ]
+   },
+   {
+    "fn": "run_vmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 0.005,
+     "potential": "SS12",
+     "seed": 965650183
+    },
+    "key": [
+     "SS12",
+     0.005,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 0.005,
+     "potential": "SS12",
+     "seed": 965650183
+    },
+    "key": [
+     "SS12",
+     0.005,
+     "dmc"
+    ]
+   },
+   {
+    "fn": "run_dmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 0.005,
+     "pair_propagator": true,
+     "potential": "SS12",
+     "seed": 965650183
+    },
+    "key": [
+     "SS12",
+     0.005,
+     "dmc_pp"
+    ]
+   },
+   {
+    "fn": "run_vmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 0.01,
+     "potential": "SS12",
+     "seed": 883638072
+    },
+    "key": [
+     "SS12",
+     0.01,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 0.01,
+     "potential": "SS12",
+     "seed": 883638072
+    },
+    "key": [
+     "SS12",
+     0.01,
+     "dmc"
+    ]
+   },
+   {
+    "fn": "run_dmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 0.01,
+     "pair_propagator": true,
+     "potential": "SS12",
+     "seed": 883638072
+    },
+    "key": [
+     "SS12",
+     0.01,
+     "dmc_pp"
+    ]
+   },
+   {
+    "fn": "run_vmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 0.019,
+     "potential": "SS12",
+     "seed": 161255487
+    },
+    "key": [
+     "SS12",
+     0.019,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 0.019,
+     "potential": "SS12",
+     "seed": 161255487
+    },
+    "key": [
+     "SS12",
+     0.019,
+     "dmc"
+    ]
+   },
+   {
+    "fn": "run_dmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 0.019,
+     "pair_propagator": true,
+     "potential": "SS12",
+     "seed": 161255487
+    },
+    "key": [
+     "SS12",
+     0.019,
+     "dmc_pp"
+    ]
+   },
+   {
+    "fn": "run_vmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 0.05,
+     "potential": "SS12",
+     "seed": 786087381
+    },
+    "key": [
+     "SS12",
+     0.05,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 0.05,
+     "potential": "SS12",
+     "seed": 786087381
+    },
+    "key": [
+     "SS12",
+     0.05,
+     "dmc"
+    ]
+   },
+   {
+    "fn": "run_dmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 0.05,
+     "pair_propagator": true,
+     "potential": "SS12",
+     "seed": 786087381
+    },
+    "key": [
+     "SS12",
+     0.05,
+     "dmc_pp"
+    ]
+   },
+   {
+    "fn": "run_vmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 0.1,
+     "potential": "SS12",
+     "seed": 961257351
+    },
+    "key": [
+     "SS12",
+     0.1,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 0.1,
+     "potential": "SS12",
+     "seed": 961257351
+    },
+    "key": [
+     "SS12",
+     0.1,
+     "dmc"
+    ]
+   },
+   {
+    "fn": "run_dmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 0.1,
+     "pair_propagator": true,
+     "potential": "SS12",
+     "seed": 961257351
+    },
+    "key": [
+     "SS12",
+     0.1,
+     "dmc_pp"
+    ]
+   },
+   {
+    "fn": "run_vmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 0.15,
+     "potential": "SS12",
+     "seed": 792315378
+    },
+    "key": [
+     "SS12",
+     0.15,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 0.15,
+     "potential": "SS12",
+     "seed": 792315378
+    },
+    "key": [
+     "SS12",
+     0.15,
+     "dmc"
+    ]
+   },
+   {
+    "fn": "run_dmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 0.15,
+     "pair_propagator": true,
+     "potential": "SS12",
+     "seed": 792315378
+    },
+    "key": [
+     "SS12",
+     0.15,
+     "dmc_pp"
+    ]
+   },
+   {
+    "fn": "run_vmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 0.5,
+     "potential": "SS12",
+     "seed": 1142829830
+    },
+    "key": [
+     "SS12",
+     0.5,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 0.5,
+     "potential": "SS12",
+     "seed": 1142829830
+    },
+    "key": [
+     "SS12",
+     0.5,
+     "dmc"
+    ]
+   },
+   {
+    "fn": "run_dmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 0.5,
+     "pair_propagator": true,
+     "potential": "SS12",
+     "seed": 1142829830
+    },
+    "key": [
+     "SS12",
+     0.5,
+     "dmc_pp"
+    ]
+   },
+   {
+    "fn": "run_vmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 0.75,
+     "potential": "SS12",
+     "seed": 1299911597
+    },
+    "key": [
+     "SS12",
+     0.75,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 0.75,
+     "potential": "SS12",
+     "seed": 1299911597
+    },
+    "key": [
+     "SS12",
+     0.75,
+     "dmc"
+    ]
+   },
+   {
+    "fn": "run_dmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 0.75,
+     "pair_propagator": true,
+     "potential": "SS12",
+     "seed": 1299911597
+    },
+    "key": [
+     "SS12",
+     0.75,
+     "dmc_pp"
+    ]
+   },
+   {
+    "fn": "run_vmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 1.0,
+     "potential": "SS12",
+     "seed": 418666992
+    },
+    "key": [
+     "SS12",
+     1.0,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 1.0,
+     "potential": "SS12",
+     "seed": 418666992
+    },
+    "key": [
+     "SS12",
+     1.0,
+     "dmc"
+    ]
+   },
+   {
+    "fn": "run_dmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 1.0,
+     "pair_propagator": true,
+     "potential": "SS12",
+     "seed": 418666992
+    },
+    "key": [
+     "SS12",
+     1.0,
+     "dmc_pp"
+    ]
+   },
+   {
+    "fn": "run_vmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 1.25,
+     "potential": "SS12",
+     "seed": 1308578768
+    },
+    "key": [
+     "SS12",
+     1.25,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 1.25,
+     "potential": "SS12",
+     "seed": 1308578768
+    },
+    "key": [
+     "SS12",
+     1.25,
+     "dmc"
+    ]
+   },
+   {
+    "fn": "run_dmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 1.25,
+     "pair_propagator": true,
+     "potential": "SS12",
+     "seed": 1308578768
+    },
+    "key": [
+     "SS12",
+     1.25,
+     "dmc_pp"
+    ]
+   },
+   {
+    "fn": "run_vmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 1.5,
+     "potential": "SS12",
+     "seed": 355563988
+    },
+    "key": [
+     "SS12",
+     1.5,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 1.5,
+     "potential": "SS12",
+     "seed": 355563988
+    },
+    "key": [
+     "SS12",
+     1.5,
+     "dmc"
+    ]
+   },
+   {
+    "fn": "run_dmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 1.5,
+     "pair_propagator": true,
+     "potential": "SS12",
+     "seed": 355563988
+    },
+    "key": [
+     "SS12",
+     1.5,
+     "dmc_pp"
+    ]
+   },
+   {
+    "fn": "run_vmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 1.75,
+     "potential": "SS12",
+     "seed": 1442985564
+    },
+    "key": [
+     "SS12",
+     1.75,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 1.75,
+     "potential": "SS12",
+     "seed": 1442985564
+    },
+    "key": [
+     "SS12",
+     1.75,
+     "dmc"
+    ]
+   },
+   {
+    "fn": "run_dmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 1.75,
+     "pair_propagator": true,
+     "potential": "SS12",
+     "seed": 1442985564
+    },
+    "key": [
+     "SS12",
+     1.75,
+     "dmc_pp"
+    ]
+   },
+   {
+    "fn": "run_vmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 2.0,
+     "potential": "SS12",
+     "seed": 344652350
+    },
+    "key": [
+     "SS12",
+     2.0,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 2.0,
+     "potential": "SS12",
+     "seed": 344652350
+    },
+    "key": [
+     "SS12",
+     2.0,
+     "dmc"
+    ]
+   },
+   {
+    "fn": "run_dmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 2.0,
+     "pair_propagator": true,
+     "potential": "SS12",
+     "seed": 344652350
+    },
+    "key": [
+     "SS12",
+     2.0,
+     "dmc_pp"
+    ]
+   },
+   {
+    "fn": "run_vmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 2.25,
+     "potential": "SS12",
+     "seed": 60407078
+    },
+    "key": [
+     "SS12",
+     2.25,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 2.25,
+     "potential": "SS12",
+     "seed": 60407078
+    },
+    "key": [
+     "SS12",
+     2.25,
+     "dmc"
+    ]
+   },
+   {
+    "fn": "run_dmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 2.25,
+     "pair_propagator": true,
+     "potential": "SS12",
+     "seed": 60407078
+    },
+    "key": [
+     "SS12",
+     2.25,
+     "dmc_pp"
+    ]
+   },
+   {
+    "fn": "run_vmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 2.5,
+     "potential": "SS12",
+     "seed": 1684855632
+    },
+    "key": [
+     "SS12",
+     2.5,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 2.5,
+     "potential": "SS12",
+     "seed": 1684855632
+    },
+    "key": [
+     "SS12",
+     2.5,
+     "dmc"
+    ]
+   },
+   {
+    "fn": "run_dmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 2.5,
+     "pair_propagator": true,
+     "potential": "SS12",
+     "seed": 1684855632
+    },
+    "key": [
+     "SS12",
+     2.5,
+     "dmc_pp"
+    ]
+   },
+   {
+    "fn": "run_vmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 2.75,
+     "potential": "SS12",
+     "seed": 1077609316
+    },
+    "key": [
+     "SS12",
+     2.75,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 2.75,
+     "potential": "SS12",
+     "seed": 1077609316
+    },
+    "key": [
+     "SS12",
+     2.75,
+     "dmc"
+    ]
+   },
+   {
+    "fn": "run_dmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 2.75,
+     "pair_propagator": true,
+     "potential": "SS12",
+     "seed": 1077609316
+    },
+    "key": [
+     "SS12",
+     2.75,
+     "dmc_pp"
+    ]
+   },
+   {
+    "fn": "run_vmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 3.0,
+     "potential": "SS12",
+     "seed": 665628537
+    },
+    "key": [
+     "SS12",
+     3.0,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 3.0,
+     "potential": "SS12",
+     "seed": 665628537
+    },
+    "key": [
+     "SS12",
+     3.0,
+     "dmc"
+    ]
+   },
+   {
+    "fn": "run_dmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 3.0,
+     "pair_propagator": true,
+     "potential": "SS12",
+     "seed": 665628537
+    },
+    "key": [
+     "SS12",
+     3.0,
+     "dmc_pp"
+    ]
+   },
+   {
+    "fn": "run_vmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 3.25,
+     "potential": "SS12",
+     "seed": 1507656240
+    },
+    "key": [
+     "SS12",
+     3.25,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 3.25,
+     "potential": "SS12",
+     "seed": 1507656240
+    },
+    "key": [
+     "SS12",
+     3.25,
+     "dmc"
+    ]
+   },
+   {
+    "fn": "run_dmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 3.25,
+     "pair_propagator": true,
+     "potential": "SS12",
+     "seed": 1507656240
+    },
+    "key": [
+     "SS12",
+     3.25,
+     "dmc_pp"
+    ]
+   },
+   {
+    "fn": "run_vmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 3.5,
+     "potential": "SS12",
+     "seed": 894538665
+    },
+    "key": [
+     "SS12",
+     3.5,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 3.5,
+     "potential": "SS12",
+     "seed": 894538665
+    },
+    "key": [
+     "SS12",
+     3.5,
+     "dmc"
+    ]
+   },
+   {
+    "fn": "run_dmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 3.5,
+     "pair_propagator": true,
+     "potential": "SS12",
+     "seed": 894538665
+    },
+    "key": [
+     "SS12",
+     3.5,
+     "dmc_pp"
+    ]
+   },
+   {
+    "fn": "run_vmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 3.75,
+     "potential": "SS12",
+     "seed": 1046621502
+    },
+    "key": [
+     "SS12",
+     3.75,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 3.75,
+     "potential": "SS12",
+     "seed": 1046621502
+    },
+    "key": [
+     "SS12",
+     3.75,
+     "dmc"
+    ]
+   },
+   {
+    "fn": "run_dmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 3.75,
+     "pair_propagator": true,
+     "potential": "SS12",
+     "seed": 1046621502
+    },
+    "key": [
+     "SS12",
+     3.75,
+     "dmc_pp"
+    ]
+   },
+   {
+    "fn": "run_vmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 4.0,
+     "potential": "SS12",
+     "seed": 794595618
+    },
+    "key": [
+     "SS12",
+     4.0,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 4.0,
+     "potential": "SS12",
+     "seed": 794595618
+    },
+    "key": [
+     "SS12",
+     4.0,
+     "dmc"
+    ]
+   },
+   {
+    "fn": "run_dmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 4.0,
+     "pair_propagator": true,
+     "potential": "SS12",
+     "seed": 794595618
+    },
+    "key": [
+     "SS12",
+     4.0,
+     "dmc_pp"
+    ]
+   },
+   {
+    "fn": "run_vmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 0.0001,
+     "potential": "SS24",
+     "seed": 670010164
+    },
+    "key": [
+     "SS24",
+     0.0001,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 0.0001,
+     "potential": "SS24",
+     "seed": 670010164
+    },
+    "key": [
+     "SS24",
+     0.0001,
+     "dmc"
+    ]
+   },
+   {
+    "fn": "run_dmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 0.0001,
+     "pair_propagator": true,
+     "potential": "SS24",
+     "seed": 670010164
+    },
+    "key": [
+     "SS24",
+     0.0001,
+     "dmc_pp"
+    ]
+   },
+   {
+    "fn": "run_vmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 0.0005,
+     "potential": "SS24",
+     "seed": 2102500522
+    },
+    "key": [
+     "SS24",
+     0.0005,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 0.0005,
+     "potential": "SS24",
+     "seed": 2102500522
+    },
+    "key": [
+     "SS24",
+     0.0005,
+     "dmc"
+    ]
+   },
+   {
+    "fn": "run_dmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 0.0005,
+     "pair_propagator": true,
+     "potential": "SS24",
+     "seed": 2102500522
+    },
+    "key": [
+     "SS24",
+     0.0005,
+     "dmc_pp"
+    ]
+   },
+   {
+    "fn": "run_vmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 0.001,
+     "potential": "SS24",
+     "seed": 366103539
+    },
+    "key": [
+     "SS24",
+     0.001,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 0.001,
+     "potential": "SS24",
+     "seed": 366103539
+    },
+    "key": [
+     "SS24",
+     0.001,
+     "dmc"
+    ]
+   },
+   {
+    "fn": "run_dmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 0.001,
+     "pair_propagator": true,
+     "potential": "SS24",
+     "seed": 366103539
+    },
+    "key": [
+     "SS24",
+     0.001,
+     "dmc_pp"
+    ]
+   },
+   {
+    "fn": "run_vmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 0.005,
+     "potential": "SS24",
+     "seed": 1778186695
+    },
+    "key": [
+     "SS24",
+     0.005,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 0.005,
+     "potential": "SS24",
+     "seed": 1778186695
+    },
+    "key": [
+     "SS24",
+     0.005,
+     "dmc"
+    ]
+   },
+   {
+    "fn": "run_dmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 0.005,
+     "pair_propagator": true,
+     "potential": "SS24",
+     "seed": 1778186695
+    },
+    "key": [
+     "SS24",
+     0.005,
+     "dmc_pp"
+    ]
+   },
+   {
+    "fn": "run_vmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 0.01,
+     "potential": "SS24",
+     "seed": 229526614
+    },
+    "key": [
+     "SS24",
+     0.01,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 0.01,
+     "potential": "SS24",
+     "seed": 229526614
+    },
+    "key": [
+     "SS24",
+     0.01,
+     "dmc"
+    ]
+   },
+   {
+    "fn": "run_dmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 0.01,
+     "pair_propagator": true,
+     "potential": "SS24",
+     "seed": 229526614
+    },
+    "key": [
+     "SS24",
+     0.01,
+     "dmc_pp"
+    ]
+   },
+   {
+    "fn": "run_vmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 0.019,
+     "potential": "SS24",
+     "seed": 1297604505
+    },
+    "key": [
+     "SS24",
+     0.019,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 0.019,
+     "potential": "SS24",
+     "seed": 1297604505
+    },
+    "key": [
+     "SS24",
+     0.019,
+     "dmc"
+    ]
+   },
+   {
+    "fn": "run_dmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 0.019,
+     "pair_propagator": true,
+     "potential": "SS24",
+     "seed": 1297604505
+    },
+    "key": [
+     "SS24",
+     0.019,
+     "dmc_pp"
+    ]
+   },
+   {
+    "fn": "run_vmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 0.05,
+     "potential": "SS24",
+     "seed": 1971869476
+    },
+    "key": [
+     "SS24",
+     0.05,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 0.05,
+     "potential": "SS24",
+     "seed": 1971869476
+    },
+    "key": [
+     "SS24",
+     0.05,
+     "dmc"
+    ]
+   },
+   {
+    "fn": "run_dmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 0.05,
+     "pair_propagator": true,
+     "potential": "SS24",
+     "seed": 1971869476
+    },
+    "key": [
+     "SS24",
+     0.05,
+     "dmc_pp"
+    ]
+   },
+   {
+    "fn": "run_vmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 0.1,
+     "potential": "SS24",
+     "seed": 96549769
+    },
+    "key": [
+     "SS24",
+     0.1,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 0.1,
+     "potential": "SS24",
+     "seed": 96549769
+    },
+    "key": [
+     "SS24",
+     0.1,
+     "dmc"
+    ]
+   },
+   {
+    "fn": "run_dmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 0.1,
+     "pair_propagator": true,
+     "potential": "SS24",
+     "seed": 96549769
+    },
+    "key": [
+     "SS24",
+     0.1,
+     "dmc_pp"
+    ]
+   },
+   {
+    "fn": "run_vmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 0.15,
+     "potential": "SS24",
+     "seed": 1421405016
+    },
+    "key": [
+     "SS24",
+     0.15,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 0.15,
+     "potential": "SS24",
+     "seed": 1421405016
+    },
+    "key": [
+     "SS24",
+     0.15,
+     "dmc"
+    ]
+   },
+   {
+    "fn": "run_dmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 0.15,
+     "pair_propagator": true,
+     "potential": "SS24",
+     "seed": 1421405016
+    },
+    "key": [
+     "SS24",
+     0.15,
+     "dmc_pp"
+    ]
+   },
+   {
+    "fn": "run_vmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 0.5,
+     "potential": "SS24",
+     "seed": 948434815
+    },
+    "key": [
+     "SS24",
+     0.5,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 0.5,
+     "potential": "SS24",
+     "seed": 948434815
+    },
+    "key": [
+     "SS24",
+     0.5,
+     "dmc"
+    ]
+   },
+   {
+    "fn": "run_dmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 0.5,
+     "pair_propagator": true,
+     "potential": "SS24",
+     "seed": 948434815
+    },
+    "key": [
+     "SS24",
+     0.5,
+     "dmc_pp"
+    ]
+   },
+   {
+    "fn": "run_vmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 0.75,
+     "potential": "SS24",
+     "seed": 1085725793
+    },
+    "key": [
+     "SS24",
+     0.75,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 0.75,
+     "potential": "SS24",
+     "seed": 1085725793
+    },
+    "key": [
+     "SS24",
+     0.75,
+     "dmc"
+    ]
+   },
+   {
+    "fn": "run_dmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 0.75,
+     "pair_propagator": true,
+     "potential": "SS24",
+     "seed": 1085725793
+    },
+    "key": [
+     "SS24",
+     0.75,
+     "dmc_pp"
+    ]
+   },
+   {
+    "fn": "run_vmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 1.0,
+     "potential": "SS24",
+     "seed": 1985426028
+    },
+    "key": [
+     "SS24",
+     1.0,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 1.0,
+     "potential": "SS24",
+     "seed": 1985426028
+    },
+    "key": [
+     "SS24",
+     1.0,
+     "dmc"
+    ]
+   },
+   {
+    "fn": "run_dmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 1.0,
+     "pair_propagator": true,
+     "potential": "SS24",
+     "seed": 1985426028
+    },
+    "key": [
+     "SS24",
+     1.0,
+     "dmc_pp"
+    ]
+   },
+   {
+    "fn": "run_vmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 1.25,
+     "potential": "SS24",
+     "seed": 506750632
+    },
+    "key": [
+     "SS24",
+     1.25,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 1.25,
+     "potential": "SS24",
+     "seed": 506750632
+    },
+    "key": [
+     "SS24",
+     1.25,
+     "dmc"
+    ]
+   },
+   {
+    "fn": "run_dmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 1.25,
+     "pair_propagator": true,
+     "potential": "SS24",
+     "seed": 506750632
+    },
+    "key": [
+     "SS24",
+     1.25,
+     "dmc_pp"
+    ]
+   },
+   {
+    "fn": "run_vmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 1.5,
+     "potential": "SS24",
+     "seed": 875325894
+    },
+    "key": [
+     "SS24",
+     1.5,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 1.5,
+     "potential": "SS24",
+     "seed": 875325894
+    },
+    "key": [
+     "SS24",
+     1.5,
+     "dmc"
+    ]
+   },
+   {
+    "fn": "run_dmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 1.5,
+     "pair_propagator": true,
+     "potential": "SS24",
+     "seed": 875325894
+    },
+    "key": [
+     "SS24",
+     1.5,
+     "dmc_pp"
+    ]
+   },
+   {
+    "fn": "run_vmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 1.75,
+     "potential": "SS24",
+     "seed": 1211124268
+    },
+    "key": [
+     "SS24",
+     1.75,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 1.75,
+     "potential": "SS24",
+     "seed": 1211124268
+    },
+    "key": [
+     "SS24",
+     1.75,
+     "dmc"
+    ]
+   },
+   {
+    "fn": "run_dmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 1.75,
+     "pair_propagator": true,
+     "potential": "SS24",
+     "seed": 1211124268
+    },
+    "key": [
+     "SS24",
+     1.75,
+     "dmc_pp"
+    ]
+   },
+   {
+    "fn": "run_vmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 2.0,
+     "potential": "SS24",
+     "seed": 1016376004
+    },
+    "key": [
+     "SS24",
+     2.0,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 2.0,
+     "potential": "SS24",
+     "seed": 1016376004
+    },
+    "key": [
+     "SS24",
+     2.0,
+     "dmc"
+    ]
+   },
+   {
+    "fn": "run_dmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 2.0,
+     "pair_propagator": true,
+     "potential": "SS24",
+     "seed": 1016376004
+    },
+    "key": [
+     "SS24",
+     2.0,
+     "dmc_pp"
+    ]
+   },
+   {
+    "fn": "run_vmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 2.25,
+     "potential": "SS24",
+     "seed": 1282147141
+    },
+    "key": [
+     "SS24",
+     2.25,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 2.25,
+     "potential": "SS24",
+     "seed": 1282147141
+    },
+    "key": [
+     "SS24",
+     2.25,
+     "dmc"
+    ]
+   },
+   {
+    "fn": "run_dmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 2.25,
+     "pair_propagator": true,
+     "potential": "SS24",
+     "seed": 1282147141
+    },
+    "key": [
+     "SS24",
+     2.25,
+     "dmc_pp"
+    ]
+   },
+   {
+    "fn": "run_vmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 2.5,
+     "potential": "SS24",
+     "seed": 1903500427
+    },
+    "key": [
+     "SS24",
+     2.5,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 2.5,
+     "potential": "SS24",
+     "seed": 1903500427
+    },
+    "key": [
+     "SS24",
+     2.5,
+     "dmc"
+    ]
+   },
+   {
+    "fn": "run_dmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 2.5,
+     "pair_propagator": true,
+     "potential": "SS24",
+     "seed": 1903500427
+    },
+    "key": [
+     "SS24",
+     2.5,
+     "dmc_pp"
+    ]
+   },
+   {
+    "fn": "run_vmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 2.75,
+     "potential": "SS24",
+     "seed": 185310358
+    },
+    "key": [
+     "SS24",
+     2.75,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 2.75,
+     "potential": "SS24",
+     "seed": 185310358
+    },
+    "key": [
+     "SS24",
+     2.75,
+     "dmc"
+    ]
+   },
+   {
+    "fn": "run_dmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 2.75,
+     "pair_propagator": true,
+     "potential": "SS24",
+     "seed": 185310358
+    },
+    "key": [
+     "SS24",
+     2.75,
+     "dmc_pp"
+    ]
+   },
+   {
+    "fn": "run_vmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 3.0,
+     "potential": "SS24",
+     "seed": 1035650015
+    },
+    "key": [
+     "SS24",
+     3.0,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 3.0,
+     "potential": "SS24",
+     "seed": 1035650015
+    },
+    "key": [
+     "SS24",
+     3.0,
+     "dmc"
+    ]
+   },
+   {
+    "fn": "run_dmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 3.0,
+     "pair_propagator": true,
+     "potential": "SS24",
+     "seed": 1035650015
+    },
+    "key": [
+     "SS24",
+     3.0,
+     "dmc_pp"
+    ]
+   },
+   {
+    "fn": "run_vmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 3.25,
+     "potential": "SS24",
+     "seed": 858068018
+    },
+    "key": [
+     "SS24",
+     3.25,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 3.25,
+     "potential": "SS24",
+     "seed": 858068018
+    },
+    "key": [
+     "SS24",
+     3.25,
+     "dmc"
+    ]
+   },
+   {
+    "fn": "run_dmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 3.25,
+     "pair_propagator": true,
+     "potential": "SS24",
+     "seed": 858068018
+    },
+    "key": [
+     "SS24",
+     3.25,
+     "dmc_pp"
+    ]
+   },
+   {
+    "fn": "run_vmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 3.5,
+     "potential": "SS24",
+     "seed": 2006035618
+    },
+    "key": [
+     "SS24",
+     3.5,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 3.5,
+     "potential": "SS24",
+     "seed": 2006035618
+    },
+    "key": [
+     "SS24",
+     3.5,
+     "dmc"
+    ]
+   },
+   {
+    "fn": "run_dmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 3.5,
+     "pair_propagator": true,
+     "potential": "SS24",
+     "seed": 2006035618
+    },
+    "key": [
+     "SS24",
+     3.5,
+     "dmc_pp"
+    ]
+   },
+   {
+    "fn": "run_vmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 3.75,
+     "potential": "SS24",
+     "seed": 1952061454
+    },
+    "key": [
+     "SS24",
+     3.75,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 3.75,
+     "potential": "SS24",
+     "seed": 1952061454
+    },
+    "key": [
+     "SS24",
+     3.75,
+     "dmc"
+    ]
+   },
+   {
+    "fn": "run_dmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 3.75,
+     "pair_propagator": true,
+     "potential": "SS24",
+     "seed": 1952061454
+    },
+    "key": [
+     "SS24",
+     3.75,
+     "dmc_pp"
+    ]
+   },
+   {
+    "fn": "run_vmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 4.0,
+     "potential": "SS24",
+     "seed": 1773386331
+    },
+    "key": [
+     "SS24",
+     4.0,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 4.0,
+     "potential": "SS24",
+     "seed": 1773386331
+    },
+    "key": [
+     "SS24",
+     4.0,
+     "dmc"
+    ]
+   },
+   {
+    "fn": "run_dmc",
+    "kwargs": {
+     "N": null,
+     "alpha": 4.0,
+     "pair_propagator": true,
+     "potential": "SS24",
+     "seed": 1773386331
+    },
+    "key": [
+     "SS24",
+     4.0,
+     "dmc_pp"
+    ]
+   }
+  ],
+  "reproduce_bertaina_figure3": [
+   {
+    "fn": "run_vmc_balanced",
+    "kwargs": {
+     "N_up": null,
+     "include_same_species": true,
+     "kFas": 0.375015,
+     "seed": 599331229
+    },
+    "key": [
+     0.375015,
+     true,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc_balanced",
+    "kwargs": {
+     "N_up": null,
+     "include_same_species": true,
+     "kFas": 0.375015,
+     "seed": 599331229
+    },
+    "key": [
+     0.375015,
+     true,
+     "dmc"
+    ]
+   },
+   {
+    "fn": "run_dmc_balanced",
+    "kwargs": {
+     "N_up": null,
+     "include_same_species": true,
+     "kFas": 0.375015,
+     "pair_propagator": true,
+     "seed": 599331229
+    },
+    "key": [
+     0.375015,
+     true,
+     "dmc_pp"
+    ]
+   },
+   {
+    "fn": "run_vmc_balanced",
+    "kwargs": {
+     "N_up": null,
+     "include_same_species": true,
+     "kFas": 0.50002,
+     "seed": 1986969306
+    },
+    "key": [
+     0.50002,
+     true,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc_balanced",
+    "kwargs": {
+     "N_up": null,
+     "include_same_species": true,
+     "kFas": 0.50002,
+     "seed": 1986969306
+    },
+    "key": [
+     0.50002,
+     true,
+     "dmc"
+    ]
+   },
+   {
+    "fn": "run_dmc_balanced",
+    "kwargs": {
+     "N_up": null,
+     "include_same_species": true,
+     "kFas": 0.50002,
+     "pair_propagator": true,
+     "seed": 1986969306
+    },
+    "key": [
+     0.50002,
+     true,
+     "dmc_pp"
+    ]
+   },
+   {
+    "fn": "run_vmc_balanced",
+    "kwargs": {
+     "N_up": null,
+     "include_same_species": true,
+     "kFas": 0.625025,
+     "seed": 889739863
+    },
+    "key": [
+     0.625025,
+     true,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc_balanced",
+    "kwargs": {
+     "N_up": null,
+     "include_same_species": true,
+     "kFas": 0.625025,
+     "seed": 889739863
+    },
+    "key": [
+     0.625025,
+     true,
+     "dmc"
+    ]
+   },
+   {
+    "fn": "run_dmc_balanced",
+    "kwargs": {
+     "N_up": null,
+     "include_same_species": true,
+     "kFas": 0.625025,
+     "pair_propagator": true,
+     "seed": 889739863
+    },
+    "key": [
+     0.625025,
+     true,
+     "dmc_pp"
+    ]
+   },
+   {
+    "fn": "run_vmc_balanced",
+    "kwargs": {
+     "N_up": null,
+     "include_same_species": true,
+     "kFas": 0.75003,
+     "seed": 636065764
+    },
+    "key": [
+     0.75003,
+     true,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc_balanced",
+    "kwargs": {
+     "N_up": null,
+     "include_same_species": true,
+     "kFas": 0.75003,
+     "seed": 636065764
+    },
+    "key": [
+     0.75003,
+     true,
+     "dmc"
+    ]
+   },
+   {
+    "fn": "run_dmc_balanced",
+    "kwargs": {
+     "N_up": null,
+     "include_same_species": true,
+     "kFas": 0.75003,
+     "pair_propagator": true,
+     "seed": 636065764
+    },
+    "key": [
+     0.75003,
+     true,
+     "dmc_pp"
+    ]
+   },
+   {
+    "fn": "run_vmc_balanced",
+    "kwargs": {
+     "N_up": null,
+     "include_same_species": true,
+     "kFas": 0.875035,
+     "seed": 684465397
+    },
+    "key": [
+     0.875035,
+     true,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc_balanced",
+    "kwargs": {
+     "N_up": null,
+     "include_same_species": true,
+     "kFas": 0.875035,
+     "seed": 684465397
+    },
+    "key": [
+     0.875035,
+     true,
+     "dmc"
+    ]
+   },
+   {
+    "fn": "run_dmc_balanced",
+    "kwargs": {
+     "N_up": null,
+     "include_same_species": true,
+     "kFas": 0.875035,
+     "pair_propagator": true,
+     "seed": 684465397
+    },
+    "key": [
+     0.875035,
+     true,
+     "dmc_pp"
+    ]
+   },
+   {
+    "fn": "run_vmc_balanced",
+    "kwargs": {
+     "N_up": null,
+     "include_same_species": true,
+     "kFas": 1.00004,
+     "seed": 929574170
+    },
+    "key": [
+     1.00004,
+     true,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc_balanced",
+    "kwargs": {
+     "N_up": null,
+     "include_same_species": true,
+     "kFas": 1.00004,
+     "seed": 929574170
+    },
+    "key": [
+     1.00004,
+     true,
+     "dmc"
+    ]
+   },
+   {
+    "fn": "run_dmc_balanced",
+    "kwargs": {
+     "N_up": null,
+     "include_same_species": true,
+     "kFas": 1.00004,
+     "pair_propagator": true,
+     "seed": 929574170
+    },
+    "key": [
+     1.00004,
+     true,
+     "dmc_pp"
+    ]
+   },
+   {
+    "fn": "run_vmc_balanced",
+    "kwargs": {
+     "N_up": null,
+     "include_same_species": true,
+     "kFas": 1.037541,
+     "seed": 534127033
+    },
+    "key": [
+     1.037541,
+     true,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc_balanced",
+    "kwargs": {
+     "N_up": null,
+     "include_same_species": true,
+     "kFas": 1.037541,
+     "seed": 534127033
+    },
+    "key": [
+     1.037541,
+     true,
+     "dmc"
+    ]
+   },
+   {
+    "fn": "run_dmc_balanced",
+    "kwargs": {
+     "N_up": null,
+     "include_same_species": true,
+     "kFas": 1.037541,
+     "pair_propagator": true,
+     "seed": 534127033
+    },
+    "key": [
+     1.037541,
+     true,
+     "dmc_pp"
+    ]
+   },
+   {
+    "fn": "run_vmc_balanced",
+    "kwargs": {
+     "N_up": null,
+     "include_same_species": true,
+     "kFas": 1.062542,
+     "seed": 1742772125
+    },
+    "key": [
+     1.062542,
+     true,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc_balanced",
+    "kwargs": {
+     "N_up": null,
+     "include_same_species": true,
+     "kFas": 1.062542,
+     "seed": 1742772125
+    },
+    "key": [
+     1.062542,
+     true,
+     "dmc"
+    ]
+   },
+   {
+    "fn": "run_dmc_balanced",
+    "kwargs": {
+     "N_up": null,
+     "include_same_species": true,
+     "kFas": 1.062542,
+     "pair_propagator": true,
+     "seed": 1742772125
+    },
+    "key": [
+     1.062542,
+     true,
+     "dmc_pp"
+    ]
+   },
+   {
+    "fn": "run_vmc_balanced",
+    "kwargs": {
+     "N_up": null,
+     "include_same_species": true,
+     "kFas": 1.125045,
+     "seed": 2033877259
+    },
+    "key": [
+     1.125045,
+     true,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc_balanced",
+    "kwargs": {
+     "N_up": null,
+     "include_same_species": true,
+     "kFas": 1.125045,
+     "seed": 2033877259
+    },
+    "key": [
+     1.125045,
+     true,
+     "dmc"
+    ]
+   },
+   {
+    "fn": "run_dmc_balanced",
+    "kwargs": {
+     "N_up": null,
+     "include_same_species": true,
+     "kFas": 1.125045,
+     "pair_propagator": true,
+     "seed": 2033877259
+    },
+    "key": [
+     1.125045,
+     true,
+     "dmc_pp"
+    ]
+   },
+   {
+    "fn": "run_vmc_balanced",
+    "kwargs": {
+     "N_up": null,
+     "include_same_species": false,
+     "kFas": 0.125,
+     "seed": 837177072
+    },
+    "key": [
+     0.125,
+     false,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc_balanced",
+    "kwargs": {
+     "N_up": null,
+     "include_same_species": false,
+     "kFas": 0.125,
+     "seed": 837177072
+    },
+    "key": [
+     0.125,
+     false,
+     "dmc"
+    ]
+   },
+   {
+    "fn": "run_dmc_balanced",
+    "kwargs": {
+     "N_up": null,
+     "include_same_species": false,
+     "kFas": 0.125,
+     "pair_propagator": true,
+     "seed": 837177072
+    },
+    "key": [
+     0.125,
+     false,
+     "dmc_pp"
+    ]
+   },
+   {
+    "fn": "run_vmc_balanced",
+    "kwargs": {
+     "N_up": null,
+     "include_same_species": false,
+     "kFas": 0.25,
+     "seed": 788366993
+    },
+    "key": [
+     0.25,
+     false,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc_balanced",
+    "kwargs": {
+     "N_up": null,
+     "include_same_species": false,
+     "kFas": 0.25,
+     "seed": 788366993
+    },
+    "key": [
+     0.25,
+     false,
+     "dmc"
+    ]
+   },
+   {
+    "fn": "run_dmc_balanced",
+    "kwargs": {
+     "N_up": null,
+     "include_same_species": false,
+     "kFas": 0.25,
+     "pair_propagator": true,
+     "seed": 788366993
+    },
+    "key": [
+     0.25,
+     false,
+     "dmc_pp"
+    ]
+   },
+   {
+    "fn": "run_vmc_balanced",
+    "kwargs": {
+     "N_up": null,
+     "include_same_species": false,
+     "kFas": 0.4,
+     "seed": 1746051915
+    },
+    "key": [
+     0.4,
+     false,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc_balanced",
+    "kwargs": {
+     "N_up": null,
+     "include_same_species": false,
+     "kFas": 0.4,
+     "seed": 1746051915
+    },
+    "key": [
+     0.4,
+     false,
+     "dmc"
+    ]
+   },
+   {
+    "fn": "run_dmc_balanced",
+    "kwargs": {
+     "N_up": null,
+     "include_same_species": false,
+     "kFas": 0.4,
+     "pair_propagator": true,
+     "seed": 1746051915
+    },
+    "key": [
+     0.4,
+     false,
+     "dmc_pp"
+    ]
+   },
+   {
+    "fn": "run_vmc_balanced",
+    "kwargs": {
+     "N_up": null,
+     "include_same_species": false,
+     "kFas": 0.5,
+     "seed": 1914662630
+    },
+    "key": [
+     0.5,
+     false,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc_balanced",
+    "kwargs": {
+     "N_up": null,
+     "include_same_species": false,
+     "kFas": 0.5,
+     "seed": 1914662630
+    },
+    "key": [
+     0.5,
+     false,
+     "dmc"
+    ]
+   },
+   {
+    "fn": "run_dmc_balanced",
+    "kwargs": {
+     "N_up": null,
+     "include_same_species": false,
+     "kFas": 0.5,
+     "pair_propagator": true,
+     "seed": 1914662630
+    },
+    "key": [
+     0.5,
+     false,
+     "dmc_pp"
+    ]
+   },
+   {
+    "fn": "run_vmc_balanced",
+    "kwargs": {
+     "N_up": null,
+     "include_same_species": false,
+     "kFas": 0.6,
+     "seed": 1129212747
+    },
+    "key": [
+     0.6,
+     false,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc_balanced",
+    "kwargs": {
+     "N_up": null,
+     "include_same_species": false,
+     "kFas": 0.6,
+     "seed": 1129212747
+    },
+    "key": [
+     0.6,
+     false,
+     "dmc"
+    ]
+   },
+   {
+    "fn": "run_dmc_balanced",
+    "kwargs": {
+     "N_up": null,
+     "include_same_species": false,
+     "kFas": 0.6,
+     "pair_propagator": true,
+     "seed": 1129212747
+    },
+    "key": [
+     0.6,
+     false,
+     "dmc_pp"
+    ]
+   },
+   {
+    "fn": "run_vmc_balanced",
+    "kwargs": {
+     "N_up": null,
+     "include_same_species": false,
+     "kFas": 0.65,
+     "seed": 1746668723
+    },
+    "key": [
+     0.65,
+     false,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc_balanced",
+    "kwargs": {
+     "N_up": null,
+     "include_same_species": false,
+     "kFas": 0.65,
+     "seed": 1746668723
+    },
+    "key": [
+     0.65,
+     false,
+     "dmc"
+    ]
+   },
+   {
+    "fn": "run_dmc_balanced",
+    "kwargs": {
+     "N_up": null,
+     "include_same_species": false,
+     "kFas": 0.65,
+     "pair_propagator": true,
+     "seed": 1746668723
+    },
+    "key": [
+     0.65,
+     false,
+     "dmc_pp"
+    ]
+   },
+   {
+    "fn": "run_vmc_balanced",
+    "kwargs": {
+     "N_up": null,
+     "include_same_species": false,
+     "kFas": 0.7,
+     "seed": 1251122169
+    },
+    "key": [
+     0.7,
+     false,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc_balanced",
+    "kwargs": {
+     "N_up": null,
+     "include_same_species": false,
+     "kFas": 0.7,
+     "seed": 1251122169
+    },
+    "key": [
+     0.7,
+     false,
+     "dmc"
+    ]
+   },
+   {
+    "fn": "run_dmc_balanced",
+    "kwargs": {
+     "N_up": null,
+     "include_same_species": false,
+     "kFas": 0.7,
+     "pair_propagator": true,
+     "seed": 1251122169
+    },
+    "key": [
+     0.7,
+     false,
+     "dmc_pp"
+    ]
+   },
+   {
+    "fn": "run_vmc_balanced",
+    "kwargs": {
+     "N_up": null,
+     "include_same_species": false,
+     "kFas": 0.75,
+     "seed": 718763842
+    },
+    "key": [
+     0.75,
+     false,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc_balanced",
+    "kwargs": {
+     "N_up": null,
+     "include_same_species": false,
+     "kFas": 0.75,
+     "seed": 718763842
+    },
+    "key": [
+     0.75,
+     false,
+     "dmc"
+    ]
+   },
+   {
+    "fn": "run_dmc_balanced",
+    "kwargs": {
+     "N_up": null,
+     "include_same_species": false,
+     "kFas": 0.75,
+     "pair_propagator": true,
+     "seed": 718763842
+    },
+    "key": [
+     0.75,
+     false,
+     "dmc_pp"
+    ]
+   },
+   {
+    "fn": "run_vmc_balanced",
+    "kwargs": {
+     "N_up": null,
+     "include_same_species": false,
+     "kFas": 0.8,
+     "seed": 1464090039
+    },
+    "key": [
+     0.8,
+     false,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc_balanced",
+    "kwargs": {
+     "N_up": null,
+     "include_same_species": false,
+     "kFas": 0.8,
+     "seed": 1464090039
+    },
+    "key": [
+     0.8,
+     false,
+     "dmc"
+    ]
+   },
+   {
+    "fn": "run_dmc_balanced",
+    "kwargs": {
+     "N_up": null,
+     "include_same_species": false,
+     "kFas": 0.8,
+     "pair_propagator": true,
+     "seed": 1464090039
+    },
+    "key": [
+     0.8,
+     false,
+     "dmc_pp"
+    ]
+   },
+   {
+    "fn": "run_vmc_balanced",
+    "kwargs": {
+     "N_up": null,
+     "include_same_species": false,
+     "kFas": 0.85,
+     "seed": 1062359750
+    },
+    "key": [
+     0.85,
+     false,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc_balanced",
+    "kwargs": {
+     "N_up": null,
+     "include_same_species": false,
+     "kFas": 0.85,
+     "seed": 1062359750
+    },
+    "key": [
+     0.85,
+     false,
+     "dmc"
+    ]
+   },
+   {
+    "fn": "run_dmc_balanced",
+    "kwargs": {
+     "N_up": null,
+     "include_same_species": false,
+     "kFas": 0.85,
+     "pair_propagator": true,
+     "seed": 1062359750
+    },
+    "key": [
+     0.85,
+     false,
+     "dmc_pp"
+    ]
+   },
+   {
+    "fn": "run_vmc_balanced",
+    "kwargs": {
+     "N_up": null,
+     "include_same_species": false,
+     "kFas": 0.9,
+     "seed": 1145042588
+    },
+    "key": [
+     0.9,
+     false,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc_balanced",
+    "kwargs": {
+     "N_up": null,
+     "include_same_species": false,
+     "kFas": 0.9,
+     "seed": 1145042588
+    },
+    "key": [
+     0.9,
+     false,
+     "dmc"
+    ]
+   },
+   {
+    "fn": "run_dmc_balanced",
+    "kwargs": {
+     "N_up": null,
+     "include_same_species": false,
+     "kFas": 0.9,
+     "pair_propagator": true,
+     "seed": 1145042588
+    },
+    "key": [
+     0.9,
+     false,
+     "dmc_pp"
+    ]
+   },
+   {
+    "fn": "run_vmc_balanced",
+    "kwargs": {
+     "N_up": null,
+     "include_same_species": false,
+     "kFas": 1.0,
+     "seed": 725267064
+    },
+    "key": [
+     1.0,
+     false,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc_balanced",
+    "kwargs": {
+     "N_up": null,
+     "include_same_species": false,
+     "kFas": 1.0,
+     "seed": 725267064
+    },
+    "key": [
+     1.0,
+     false,
+     "dmc"
+    ]
+   },
+   {
+    "fn": "run_dmc_balanced",
+    "kwargs": {
+     "N_up": null,
+     "include_same_species": false,
+     "kFas": 1.0,
+     "pair_propagator": true,
+     "seed": 725267064
+    },
+    "key": [
+     1.0,
+     false,
+     "dmc_pp"
+    ]
+   },
+   {
+    "fn": "run_vmc_balanced",
+    "kwargs": {
+     "N_up": null,
+     "include_same_species": false,
+     "kFas": 1.1,
+     "seed": 1020289429
+    },
+    "key": [
+     1.1,
+     false,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc_balanced",
+    "kwargs": {
+     "N_up": null,
+     "include_same_species": false,
+     "kFas": 1.1,
+     "seed": 1020289429
+    },
+    "key": [
+     1.1,
+     false,
+     "dmc"
+    ]
+   },
+   {
+    "fn": "run_dmc_balanced",
+    "kwargs": {
+     "N_up": null,
+     "include_same_species": false,
+     "kFas": 1.1,
+     "pair_propagator": true,
+     "seed": 1020289429
+    },
+    "key": [
+     1.1,
+     false,
+     "dmc_pp"
+    ]
+   }
+  ],
+  "reproduce_gc10_figure3": [
+   {
+    "fn": "run_dmc_bcs",
+    "kwargs": {
+     "N_up": 33,
+     "include_same_species": false,
+     "kFa": -1.0,
+     "model": "av18-1s0",
+     "pair_propagator": true,
+     "pp_tau_EF": 0.005,
+     "seed": 615448512
+    },
+    "key": [
+     -1.0,
+     "av18-1s0",
+     false,
+     "dmc_pp"
+    ]
+   },
+   {
+    "fn": "run_dmc_bcs",
+    "kwargs": {
+     "N_up": 33,
+     "include_same_species": false,
+     "kFa": -2.5,
+     "model": "av18-1s0",
+     "pair_propagator": true,
+     "pp_tau_EF": 0.005,
+     "seed": 265072961
+    },
+    "key": [
+     -2.5,
+     "av18-1s0",
+     false,
+     "dmc_pp"
+    ]
+   },
+   {
+    "fn": "run_dmc_bcs",
+    "kwargs": {
+     "N_up": 33,
+     "include_same_species": false,
+     "kFa": -5.0,
+     "model": "av18-1s0",
+     "seed": 1936110386
+    },
+    "key": [
+     -5.0,
+     "av18-1s0",
+     false,
+     "dmc"
+    ]
+   },
+   {
+    "fn": "run_dmc_bcs",
+    "kwargs": {
+     "N_up": 33,
+     "include_same_species": false,
+     "kFa": -7.5,
+     "model": "av18-1s0",
+     "seed": 1087186917
+    },
+    "key": [
+     -7.5,
+     "av18-1s0",
+     false,
+     "dmc"
+    ]
+   },
+   {
+    "fn": "run_dmc_bcs",
+    "kwargs": {
+     "N_up": 33,
+     "include_same_species": false,
+     "kFa": -10.0,
+     "model": "av18-1s0",
+     "seed": 475975872
+    },
+    "key": [
+     -10.0,
+     "av18-1s0",
+     false,
+     "dmc"
+    ]
+   },
+   {
+    "fn": "run_dmc_bcs",
+    "kwargs": {
+     "N_up": 33,
+     "include_same_species": true,
+     "kFa": -1.0,
+     "model": "av4p-av18s",
+     "pair_propagator": true,
+     "pp_tau_EF": 0.005,
+     "seed": 103901261
+    },
+    "key": [
+     -1.0,
+     "av4p-av18s",
+     true,
+     "dmc_pp"
+    ]
+   },
+   {
+    "fn": "run_dmc_bcs",
+    "kwargs": {
+     "N_up": 33,
+     "include_same_species": true,
+     "kFa": -2.5,
+     "model": "av4p-av18s",
+     "pair_propagator": true,
+     "pp_tau_EF": 0.005,
+     "seed": 1418260825
+    },
+    "key": [
+     -2.5,
+     "av4p-av18s",
+     true,
+     "dmc_pp"
+    ]
+   },
+   {
+    "fn": "run_dmc_bcs",
+    "kwargs": {
+     "N_up": 33,
+     "include_same_species": true,
+     "kFa": -5.0,
+     "model": "av4p-av18s",
+     "seed": 1721793015
+    },
+    "key": [
+     -5.0,
+     "av4p-av18s",
+     true,
+     "dmc"
+    ]
+   },
+   {
+    "fn": "run_dmc_bcs",
+    "kwargs": {
+     "N_up": 33,
+     "include_same_species": true,
+     "kFa": -7.5,
+     "model": "av4p-av18s",
+     "seed": 1339348244
+    },
+    "key": [
+     -7.5,
+     "av4p-av18s",
+     true,
+     "dmc"
+    ]
+   },
+   {
+    "fn": "run_dmc_bcs",
+    "kwargs": {
+     "N_up": 33,
+     "include_same_species": true,
+     "kFa": -10.0,
+     "model": "av4p-av18s",
+     "seed": 1872405076
+    },
+    "key": [
+     -10.0,
+     "av4p-av18s",
+     true,
+     "dmc"
+    ]
+   }
+  ],
+  "reproduce_gc08_cold_atoms": [
+   {
+    "fn": "run_vmc_bcs",
+    "kwargs": {
+     "N_up": 33,
+     "include_same_species": false,
+     "kFa": -2.5,
+     "model": "cold-atom",
+     "mu_r0": 24.0,
+     "seed": 1787595663
+    },
+    "key": [
+     -2.5,
+     "cold-atom",
+     false,
+     24.0,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc_bcs",
+    "kwargs": {
+     "N_up": 33,
+     "include_same_species": false,
+     "kFa": -2.5,
+     "model": "cold-atom",
+     "mu_r0": 24.0,
+     "seed": 1787595663
+    },
+    "key": [
+     -2.5,
+     "cold-atom",
+     false,
+     24.0,
+     "dmc"
+    ]
+   },
+   {
+    "fn": "run_vmc_bcs",
+    "kwargs": {
+     "N_up": 33,
+     "include_same_species": false,
+     "kFa": -5.0,
+     "model": "cold-atom",
+     "mu_r0": 24.0,
+     "seed": 1549569579
+    },
+    "key": [
+     -5.0,
+     "cold-atom",
+     false,
+     24.0,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc_bcs",
+    "kwargs": {
+     "N_up": 33,
+     "include_same_species": false,
+     "kFa": -5.0,
+     "model": "cold-atom",
+     "mu_r0": 24.0,
+     "seed": 1549569579
+    },
+    "key": [
+     -5.0,
+     "cold-atom",
+     false,
+     24.0,
+     "dmc"
+    ]
+   },
+   {
+    "fn": "run_vmc_bcs",
+    "kwargs": {
+     "N_up": 33,
+     "include_same_species": false,
+     "kFa": -10.0,
+     "model": "cold-atom",
+     "mu_r0": 24.0,
+     "seed": 31891773
+    },
+    "key": [
+     -10.0,
+     "cold-atom",
+     false,
+     24.0,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc_bcs",
+    "kwargs": {
+     "N_up": 33,
+     "include_same_species": false,
+     "kFa": -10.0,
+     "model": "cold-atom",
+     "mu_r0": 24.0,
+     "seed": 31891773
+    },
+    "key": [
+     -10.0,
+     "cold-atom",
+     false,
+     24.0,
+     "dmc"
+    ]
+   }
+  ],
+  "reproduce_chang2004_crossover": [
+   {
+    "fn": "run_dmc_bcs",
+    "kwargs": {
+     "N_up": 7,
+     "include_same_species": false,
+     "kFa": -1.0,
+     "model": "cold-atom",
+     "mu_r0": 12.0,
+     "seed": 185338098
+    },
+    "key": [
+     -1.0,
+     "cold-atom",
+     false,
+     12.0,
+     "dmc"
+    ]
+   },
+   {
+    "fn": "run_dmc_bcs",
+    "kwargs": {
+     "N_up": 7,
+     "include_same_species": false,
+     "kFa": -2.0,
+     "model": "cold-atom",
+     "mu_r0": 12.0,
+     "seed": 34366129
+    },
+    "key": [
+     -2.0,
+     "cold-atom",
+     false,
+     12.0,
+     "dmc"
+    ]
+   },
+   {
+    "fn": "run_dmc_bcs",
+    "kwargs": {
+     "N_up": 7,
+     "include_same_species": false,
+     "kFa": Infinity,
+     "model": "cold-atom",
+     "mu_r0": 12.0,
+     "seed": 450779766
+    },
+    "key": [
+     Infinity,
+     "cold-atom",
+     false,
+     12.0,
+     "dmc"
+    ]
+   }
+  ],
+  "reproduce_fgg12_effective_range": [
+   {
+    "fn": "run_dmc_bcs",
+    "kwargs": {
+     "N_up": 33,
+     "include_same_species": false,
+     "kF_re": 0.15,
+     "kFa": Infinity,
+     "model": "fixed-re",
+     "seed": 257816512
+    },
+    "key": [
+     Infinity,
+     "fixed-re",
+     false,
+     0.15,
+     "dmc"
+    ]
+   },
+   {
+    "fn": "run_dmc_bcs",
+    "kwargs": {
+     "N_up": 33,
+     "include_same_species": false,
+     "kF_re": 0.3,
+     "kFa": Infinity,
+     "model": "fixed-re",
+     "seed": 897363129
+    },
+    "key": [
+     Infinity,
+     "fixed-re",
+     false,
+     0.3,
+     "dmc"
+    ]
+   },
+   {
+    "fn": "run_dmc_bcs",
+    "kwargs": {
+     "N_up": 33,
+     "include_same_species": false,
+     "kF_re": 0.45,
+     "kFa": Infinity,
+     "model": "fixed-re",
+     "seed": 915468014
+    },
+    "key": [
+     Infinity,
+     "fixed-re",
+     false,
+     0.45,
+     "dmc"
+    ]
+   },
+   {
+    "fn": "run_dmc_bcs",
+    "kwargs": {
+     "N_up": 33,
+     "include_same_species": false,
+     "kF_re": 0.6,
+     "kFa": Infinity,
+     "model": "fixed-re",
+     "seed": 1910720277
+    },
+    "key": [
+     Infinity,
+     "fixed-re",
+     false,
+     0.6,
+     "dmc"
+    ]
+   }
+  ],
+  "crossover_q2d": [
+   {
+    "fn": "run_vmc_q2d",
+    "kwargs": {
+     "N": null,
+     "Rs": 1.0,
+     "alpha": 0.01,
+     "gamma": 0.4,
+     "potential": "HS",
+     "seed": 1996125581
+    },
+    "key": [
+     "HS",
+     0.01,
+     0.4,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc_q2d",
+    "kwargs": {
+     "N": null,
+     "Rs": 1.0,
+     "alpha": 0.01,
+     "gamma": 0.4,
+     "pair_propagator": true,
+     "potential": "HS",
+     "seed": 1996125581
+    },
+    "key": [
+     "HS",
+     0.01,
+     0.4,
+     "dmc_pp"
+    ]
+   },
+   {
+    "fn": "run_vmc_q2d",
+    "kwargs": {
+     "N": null,
+     "Rs": 1.0,
+     "alpha": 0.01,
+     "gamma": 0.4666666666666667,
+     "potential": "HS",
+     "seed": 1137101942
+    },
+    "key": [
+     "HS",
+     0.01,
+     0.4666666666666667,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc_q2d",
+    "kwargs": {
+     "N": null,
+     "Rs": 1.0,
+     "alpha": 0.01,
+     "gamma": 0.4666666666666667,
+     "pair_propagator": true,
+     "potential": "HS",
+     "seed": 1137101942
+    },
+    "key": [
+     "HS",
+     0.01,
+     0.4666666666666667,
+     "dmc_pp"
+    ]
+   },
+   {
+    "fn": "run_vmc_q2d",
+    "kwargs": {
+     "N": null,
+     "Rs": 1.0,
+     "alpha": 0.01,
+     "gamma": 0.5333333333333333,
+     "potential": "HS",
+     "seed": 1971917208
+    },
+    "key": [
+     "HS",
+     0.01,
+     0.5333333333333333,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc_q2d",
+    "kwargs": {
+     "N": null,
+     "Rs": 1.0,
+     "alpha": 0.01,
+     "gamma": 0.5333333333333333,
+     "pair_propagator": true,
+     "potential": "HS",
+     "seed": 1971917208
+    },
+    "key": [
+     "HS",
+     0.01,
+     0.5333333333333333,
+     "dmc_pp"
+    ]
+   },
+   {
+    "fn": "run_vmc_q2d",
+    "kwargs": {
+     "N": null,
+     "Rs": 1.0,
+     "alpha": 0.01,
+     "gamma": 0.6000000000000001,
+     "potential": "HS",
+     "seed": 356870732
+    },
+    "key": [
+     "HS",
+     0.01,
+     0.6000000000000001,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc_q2d",
+    "kwargs": {
+     "N": null,
+     "Rs": 1.0,
+     "alpha": 0.01,
+     "gamma": 0.6000000000000001,
+     "pair_propagator": true,
+     "potential": "HS",
+     "seed": 356870732
+    },
+    "key": [
+     "HS",
+     0.01,
+     0.6000000000000001,
+     "dmc_pp"
+    ]
+   },
+   {
+    "fn": "run_vmc_q2d",
+    "kwargs": {
+     "N": null,
+     "Rs": 1.0,
+     "alpha": 0.01,
+     "gamma": 0.6666666666666667,
+     "potential": "HS",
+     "seed": 1464428341
+    },
+    "key": [
+     "HS",
+     0.01,
+     0.6666666666666667,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc_q2d",
+    "kwargs": {
+     "N": null,
+     "Rs": 1.0,
+     "alpha": 0.01,
+     "gamma": 0.6666666666666667,
+     "pair_propagator": true,
+     "potential": "HS",
+     "seed": 1464428341
+    },
+    "key": [
+     "HS",
+     0.01,
+     0.6666666666666667,
+     "dmc_pp"
+    ]
+   },
+   {
+    "fn": "run_vmc_q2d",
+    "kwargs": {
+     "N": null,
+     "Rs": 1.0,
+     "alpha": 0.01,
+     "gamma": 0.7333333333333334,
+     "potential": "HS",
+     "seed": 1555183076
+    },
+    "key": [
+     "HS",
+     0.01,
+     0.7333333333333334,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc_q2d",
+    "kwargs": {
+     "N": null,
+     "Rs": 1.0,
+     "alpha": 0.01,
+     "gamma": 0.7333333333333334,
+     "pair_propagator": true,
+     "potential": "HS",
+     "seed": 1555183076
+    },
+    "key": [
+     "HS",
+     0.01,
+     0.7333333333333334,
+     "dmc_pp"
+    ]
+   },
+   {
+    "fn": "run_vmc_q2d",
+    "kwargs": {
+     "N": null,
+     "Rs": 1.0,
+     "alpha": 0.01,
+     "gamma": 0.8,
+     "potential": "HS",
+     "seed": 1157516264
+    },
+    "key": [
+     "HS",
+     0.01,
+     0.8,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc_q2d",
+    "kwargs": {
+     "N": null,
+     "Rs": 1.0,
+     "alpha": 0.01,
+     "gamma": 0.8,
+     "pair_propagator": true,
+     "potential": "HS",
+     "seed": 1157516264
+    },
+    "key": [
+     "HS",
+     0.01,
+     0.8,
+     "dmc_pp"
+    ]
+   },
+   {
+    "fn": "run_vmc_q2d",
+    "kwargs": {
+     "N": null,
+     "Rs": 1.0,
+     "alpha": 0.01,
+     "gamma": 0.8666666666666667,
+     "potential": "HS",
+     "seed": 1792353599
+    },
+    "key": [
+     "HS",
+     0.01,
+     0.8666666666666667,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc_q2d",
+    "kwargs": {
+     "N": null,
+     "Rs": 1.0,
+     "alpha": 0.01,
+     "gamma": 0.8666666666666667,
+     "pair_propagator": true,
+     "potential": "HS",
+     "seed": 1792353599
+    },
+    "key": [
+     "HS",
+     0.01,
+     0.8666666666666667,
+     "dmc_pp"
+    ]
+   },
+   {
+    "fn": "run_vmc_q2d",
+    "kwargs": {
+     "N": null,
+     "Rs": 1.0,
+     "alpha": 0.01,
+     "gamma": 0.9333333333333333,
+     "potential": "HS",
+     "seed": 836480399
+    },
+    "key": [
+     "HS",
+     0.01,
+     0.9333333333333333,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc_q2d",
+    "kwargs": {
+     "N": null,
+     "Rs": 1.0,
+     "alpha": 0.01,
+     "gamma": 0.9333333333333333,
+     "pair_propagator": true,
+     "potential": "HS",
+     "seed": 836480399
+    },
+    "key": [
+     "HS",
+     0.01,
+     0.9333333333333333,
+     "dmc_pp"
+    ]
+   },
+   {
+    "fn": "run_vmc_q2d",
+    "kwargs": {
+     "N": null,
+     "Rs": 1.0,
+     "alpha": 0.01,
+     "gamma": 1.0,
+     "potential": "HS",
+     "seed": 821075336
+    },
+    "key": [
+     "HS",
+     0.01,
+     1.0,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc_q2d",
+    "kwargs": {
+     "N": null,
+     "Rs": 1.0,
+     "alpha": 0.01,
+     "gamma": 1.0,
+     "pair_propagator": true,
+     "potential": "HS",
+     "seed": 821075336
+    },
+    "key": [
+     "HS",
+     0.01,
+     1.0,
+     "dmc_pp"
+    ]
+   },
+   {
+    "fn": "run_vmc_q2d",
+    "kwargs": {
+     "N": null,
+     "Rs": 1.0,
+     "alpha": 0.05,
+     "gamma": 0.4,
+     "potential": "HS",
+     "seed": 970984058
+    },
+    "key": [
+     "HS",
+     0.05,
+     0.4,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc_q2d",
+    "kwargs": {
+     "N": null,
+     "Rs": 1.0,
+     "alpha": 0.05,
+     "gamma": 0.4,
+     "pair_propagator": true,
+     "potential": "HS",
+     "seed": 970984058
+    },
+    "key": [
+     "HS",
+     0.05,
+     0.4,
+     "dmc_pp"
+    ]
+   },
+   {
+    "fn": "run_vmc_q2d",
+    "kwargs": {
+     "N": null,
+     "Rs": 1.0,
+     "alpha": 0.05,
+     "gamma": 0.4666666666666667,
+     "potential": "HS",
+     "seed": 645986915
+    },
+    "key": [
+     "HS",
+     0.05,
+     0.4666666666666667,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc_q2d",
+    "kwargs": {
+     "N": null,
+     "Rs": 1.0,
+     "alpha": 0.05,
+     "gamma": 0.4666666666666667,
+     "pair_propagator": true,
+     "potential": "HS",
+     "seed": 645986915
+    },
+    "key": [
+     "HS",
+     0.05,
+     0.4666666666666667,
+     "dmc_pp"
+    ]
+   },
+   {
+    "fn": "run_vmc_q2d",
+    "kwargs": {
+     "N": null,
+     "Rs": 1.0,
+     "alpha": 0.05,
+     "gamma": 0.5333333333333333,
+     "potential": "HS",
+     "seed": 434409663
+    },
+    "key": [
+     "HS",
+     0.05,
+     0.5333333333333333,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc_q2d",
+    "kwargs": {
+     "N": null,
+     "Rs": 1.0,
+     "alpha": 0.05,
+     "gamma": 0.5333333333333333,
+     "pair_propagator": true,
+     "potential": "HS",
+     "seed": 434409663
+    },
+    "key": [
+     "HS",
+     0.05,
+     0.5333333333333333,
+     "dmc_pp"
+    ]
+   },
+   {
+    "fn": "run_vmc_q2d",
+    "kwargs": {
+     "N": null,
+     "Rs": 1.0,
+     "alpha": 0.05,
+     "gamma": 0.6000000000000001,
+     "potential": "HS",
+     "seed": 718360514
+    },
+    "key": [
+     "HS",
+     0.05,
+     0.6000000000000001,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc_q2d",
+    "kwargs": {
+     "N": null,
+     "Rs": 1.0,
+     "alpha": 0.05,
+     "gamma": 0.6000000000000001,
+     "pair_propagator": true,
+     "potential": "HS",
+     "seed": 718360514
+    },
+    "key": [
+     "HS",
+     0.05,
+     0.6000000000000001,
+     "dmc_pp"
+    ]
+   },
+   {
+    "fn": "run_vmc_q2d",
+    "kwargs": {
+     "N": null,
+     "Rs": 1.0,
+     "alpha": 0.05,
+     "gamma": 0.6666666666666667,
+     "potential": "HS",
+     "seed": 847928486
+    },
+    "key": [
+     "HS",
+     0.05,
+     0.6666666666666667,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc_q2d",
+    "kwargs": {
+     "N": null,
+     "Rs": 1.0,
+     "alpha": 0.05,
+     "gamma": 0.6666666666666667,
+     "pair_propagator": true,
+     "potential": "HS",
+     "seed": 847928486
+    },
+    "key": [
+     "HS",
+     0.05,
+     0.6666666666666667,
+     "dmc_pp"
+    ]
+   },
+   {
+    "fn": "run_vmc_q2d",
+    "kwargs": {
+     "N": null,
+     "Rs": 1.0,
+     "alpha": 0.05,
+     "gamma": 0.7333333333333334,
+     "potential": "HS",
+     "seed": 1860880084
+    },
+    "key": [
+     "HS",
+     0.05,
+     0.7333333333333334,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc_q2d",
+    "kwargs": {
+     "N": null,
+     "Rs": 1.0,
+     "alpha": 0.05,
+     "gamma": 0.7333333333333334,
+     "pair_propagator": true,
+     "potential": "HS",
+     "seed": 1860880084
+    },
+    "key": [
+     "HS",
+     0.05,
+     0.7333333333333334,
+     "dmc_pp"
+    ]
+   },
+   {
+    "fn": "run_vmc_q2d",
+    "kwargs": {
+     "N": null,
+     "Rs": 1.0,
+     "alpha": 0.05,
+     "gamma": 0.8,
+     "potential": "HS",
+     "seed": 34935637
+    },
+    "key": [
+     "HS",
+     0.05,
+     0.8,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc_q2d",
+    "kwargs": {
+     "N": null,
+     "Rs": 1.0,
+     "alpha": 0.05,
+     "gamma": 0.8,
+     "pair_propagator": true,
+     "potential": "HS",
+     "seed": 34935637
+    },
+    "key": [
+     "HS",
+     0.05,
+     0.8,
+     "dmc_pp"
+    ]
+   },
+   {
+    "fn": "run_vmc_q2d",
+    "kwargs": {
+     "N": null,
+     "Rs": 1.0,
+     "alpha": 0.05,
+     "gamma": 0.8666666666666667,
+     "potential": "HS",
+     "seed": 1588401902
+    },
+    "key": [
+     "HS",
+     0.05,
+     0.8666666666666667,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc_q2d",
+    "kwargs": {
+     "N": null,
+     "Rs": 1.0,
+     "alpha": 0.05,
+     "gamma": 0.8666666666666667,
+     "pair_propagator": true,
+     "potential": "HS",
+     "seed": 1588401902
+    },
+    "key": [
+     "HS",
+     0.05,
+     0.8666666666666667,
+     "dmc_pp"
+    ]
+   },
+   {
+    "fn": "run_vmc_q2d",
+    "kwargs": {
+     "N": null,
+     "Rs": 1.0,
+     "alpha": 0.05,
+     "gamma": 0.9333333333333333,
+     "potential": "HS",
+     "seed": 1626866479
+    },
+    "key": [
+     "HS",
+     0.05,
+     0.9333333333333333,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc_q2d",
+    "kwargs": {
+     "N": null,
+     "Rs": 1.0,
+     "alpha": 0.05,
+     "gamma": 0.9333333333333333,
+     "pair_propagator": true,
+     "potential": "HS",
+     "seed": 1626866479
+    },
+    "key": [
+     "HS",
+     0.05,
+     0.9333333333333333,
+     "dmc_pp"
+    ]
+   },
+   {
+    "fn": "run_vmc_q2d",
+    "kwargs": {
+     "N": null,
+     "Rs": 1.0,
+     "alpha": 0.05,
+     "gamma": 1.0,
+     "potential": "HS",
+     "seed": 523881646
+    },
+    "key": [
+     "HS",
+     0.05,
+     1.0,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc_q2d",
+    "kwargs": {
+     "N": null,
+     "Rs": 1.0,
+     "alpha": 0.05,
+     "gamma": 1.0,
+     "pair_propagator": true,
+     "potential": "HS",
+     "seed": 523881646
+    },
+    "key": [
+     "HS",
+     0.05,
+     1.0,
+     "dmc_pp"
+    ]
+   },
+   {
+    "fn": "run_vmc_q2d",
+    "kwargs": {
+     "N": null,
+     "Rs": 1.0,
+     "alpha": 0.1,
+     "gamma": 0.4,
+     "potential": "HS",
+     "seed": 1385725206
+    },
+    "key": [
+     "HS",
+     0.1,
+     0.4,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc_q2d",
+    "kwargs": {
+     "N": null,
+     "Rs": 1.0,
+     "alpha": 0.1,
+     "gamma": 0.4,
+     "pair_propagator": true,
+     "potential": "HS",
+     "seed": 1385725206
+    },
+    "key": [
+     "HS",
+     0.1,
+     0.4,
+     "dmc_pp"
+    ]
+   },
+   {
+    "fn": "run_vmc_q2d",
+    "kwargs": {
+     "N": null,
+     "Rs": 1.0,
+     "alpha": 0.1,
+     "gamma": 0.4666666666666667,
+     "potential": "HS",
+     "seed": 1742520123
+    },
+    "key": [
+     "HS",
+     0.1,
+     0.4666666666666667,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc_q2d",
+    "kwargs": {
+     "N": null,
+     "Rs": 1.0,
+     "alpha": 0.1,
+     "gamma": 0.4666666666666667,
+     "pair_propagator": true,
+     "potential": "HS",
+     "seed": 1742520123
+    },
+    "key": [
+     "HS",
+     0.1,
+     0.4666666666666667,
+     "dmc_pp"
+    ]
+   },
+   {
+    "fn": "run_vmc_q2d",
+    "kwargs": {
+     "N": null,
+     "Rs": 1.0,
+     "alpha": 0.1,
+     "gamma": 0.5333333333333333,
+     "potential": "HS",
+     "seed": 1386041171
+    },
+    "key": [
+     "HS",
+     0.1,
+     0.5333333333333333,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc_q2d",
+    "kwargs": {
+     "N": null,
+     "Rs": 1.0,
+     "alpha": 0.1,
+     "gamma": 0.5333333333333333,
+     "pair_propagator": true,
+     "potential": "HS",
+     "seed": 1386041171
+    },
+    "key": [
+     "HS",
+     0.1,
+     0.5333333333333333,
+     "dmc_pp"
+    ]
+   },
+   {
+    "fn": "run_vmc_q2d",
+    "kwargs": {
+     "N": null,
+     "Rs": 1.0,
+     "alpha": 0.1,
+     "gamma": 0.6000000000000001,
+     "potential": "HS",
+     "seed": 1036037128
+    },
+    "key": [
+     "HS",
+     0.1,
+     0.6000000000000001,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc_q2d",
+    "kwargs": {
+     "N": null,
+     "Rs": 1.0,
+     "alpha": 0.1,
+     "gamma": 0.6000000000000001,
+     "pair_propagator": true,
+     "potential": "HS",
+     "seed": 1036037128
+    },
+    "key": [
+     "HS",
+     0.1,
+     0.6000000000000001,
+     "dmc_pp"
+    ]
+   },
+   {
+    "fn": "run_vmc_q2d",
+    "kwargs": {
+     "N": null,
+     "Rs": 1.0,
+     "alpha": 0.1,
+     "gamma": 0.6666666666666667,
+     "potential": "HS",
+     "seed": 1429345939
+    },
+    "key": [
+     "HS",
+     0.1,
+     0.6666666666666667,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc_q2d",
+    "kwargs": {
+     "N": null,
+     "Rs": 1.0,
+     "alpha": 0.1,
+     "gamma": 0.6666666666666667,
+     "pair_propagator": true,
+     "potential": "HS",
+     "seed": 1429345939
+    },
+    "key": [
+     "HS",
+     0.1,
+     0.6666666666666667,
+     "dmc_pp"
+    ]
+   },
+   {
+    "fn": "run_vmc_q2d",
+    "kwargs": {
+     "N": null,
+     "Rs": 1.0,
+     "alpha": 0.1,
+     "gamma": 0.7333333333333334,
+     "potential": "HS",
+     "seed": 1072380090
+    },
+    "key": [
+     "HS",
+     0.1,
+     0.7333333333333334,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc_q2d",
+    "kwargs": {
+     "N": null,
+     "Rs": 1.0,
+     "alpha": 0.1,
+     "gamma": 0.7333333333333334,
+     "pair_propagator": true,
+     "potential": "HS",
+     "seed": 1072380090
+    },
+    "key": [
+     "HS",
+     0.1,
+     0.7333333333333334,
+     "dmc_pp"
+    ]
+   },
+   {
+    "fn": "run_vmc_q2d",
+    "kwargs": {
+     "N": null,
+     "Rs": 1.0,
+     "alpha": 0.1,
+     "gamma": 0.8,
+     "potential": "HS",
+     "seed": 358221417
+    },
+    "key": [
+     "HS",
+     0.1,
+     0.8,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc_q2d",
+    "kwargs": {
+     "N": null,
+     "Rs": 1.0,
+     "alpha": 0.1,
+     "gamma": 0.8,
+     "pair_propagator": true,
+     "potential": "HS",
+     "seed": 358221417
+    },
+    "key": [
+     "HS",
+     0.1,
+     0.8,
+     "dmc_pp"
+    ]
+   },
+   {
+    "fn": "run_vmc_q2d",
+    "kwargs": {
+     "N": null,
+     "Rs": 1.0,
+     "alpha": 0.1,
+     "gamma": 0.8666666666666667,
+     "potential": "HS",
+     "seed": 2098053707
+    },
+    "key": [
+     "HS",
+     0.1,
+     0.8666666666666667,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc_q2d",
+    "kwargs": {
+     "N": null,
+     "Rs": 1.0,
+     "alpha": 0.1,
+     "gamma": 0.8666666666666667,
+     "pair_propagator": true,
+     "potential": "HS",
+     "seed": 2098053707
+    },
+    "key": [
+     "HS",
+     0.1,
+     0.8666666666666667,
+     "dmc_pp"
+    ]
+   },
+   {
+    "fn": "run_vmc_q2d",
+    "kwargs": {
+     "N": null,
+     "Rs": 1.0,
+     "alpha": 0.1,
+     "gamma": 0.9333333333333333,
+     "potential": "HS",
+     "seed": 1807461237
+    },
+    "key": [
+     "HS",
+     0.1,
+     0.9333333333333333,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc_q2d",
+    "kwargs": {
+     "N": null,
+     "Rs": 1.0,
+     "alpha": 0.1,
+     "gamma": 0.9333333333333333,
+     "pair_propagator": true,
+     "potential": "HS",
+     "seed": 1807461237
+    },
+    "key": [
+     "HS",
+     0.1,
+     0.9333333333333333,
+     "dmc_pp"
+    ]
+   },
+   {
+    "fn": "run_vmc_q2d",
+    "kwargs": {
+     "N": null,
+     "Rs": 1.0,
+     "alpha": 0.1,
+     "gamma": 1.0,
+     "potential": "HS",
+     "seed": 1797983084
+    },
+    "key": [
+     "HS",
+     0.1,
+     1.0,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc_q2d",
+    "kwargs": {
+     "N": null,
+     "Rs": 1.0,
+     "alpha": 0.1,
+     "gamma": 1.0,
+     "pair_propagator": true,
+     "potential": "HS",
+     "seed": 1797983084
+    },
+    "key": [
+     "HS",
+     0.1,
+     1.0,
+     "dmc_pp"
+    ]
+   }
+  ],
+  "coupling_q2d": [
+   {
+    "fn": "run_vmc_q2d",
+    "kwargs": {
+     "N": null,
+     "Rs": 1.0,
+     "alpha": 0.01,
+     "gamma": 1.0,
+     "potential": "HS",
+     "seed": 821075336
+    },
+    "key": [
+     "HS",
+     0.01,
+     1.0,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc_q2d",
+    "kwargs": {
+     "N": null,
+     "Rs": 1.0,
+     "alpha": 0.01,
+     "gamma": 1.0,
+     "pair_propagator": true,
+     "potential": "HS",
+     "seed": 821075336
+    },
+    "key": [
+     "HS",
+     0.01,
+     1.0,
+     "dmc_pp"
+    ]
+   },
+   {
+    "fn": "run_vmc_q2d",
+    "kwargs": {
+     "N": null,
+     "Rs": 1.0,
+     "alpha": 0.016681005372000592,
+     "gamma": 1.0,
+     "potential": "HS",
+     "seed": 1273148564
+    },
+    "key": [
+     "HS",
+     0.016681005372000592,
+     1.0,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc_q2d",
+    "kwargs": {
+     "N": null,
+     "Rs": 1.0,
+     "alpha": 0.016681005372000592,
+     "gamma": 1.0,
+     "pair_propagator": true,
+     "potential": "HS",
+     "seed": 1273148564
+    },
+    "key": [
+     "HS",
+     0.016681005372000592,
+     1.0,
+     "dmc_pp"
+    ]
+   },
+   {
+    "fn": "run_vmc_q2d",
+    "kwargs": {
+     "N": null,
+     "Rs": 1.0,
+     "alpha": 0.027825594022071243,
+     "gamma": 1.0,
+     "potential": "HS",
+     "seed": 1885080099
+    },
+    "key": [
+     "HS",
+     0.027825594022071243,
+     1.0,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc_q2d",
+    "kwargs": {
+     "N": null,
+     "Rs": 1.0,
+     "alpha": 0.027825594022071243,
+     "gamma": 1.0,
+     "pair_propagator": true,
+     "potential": "HS",
+     "seed": 1885080099
+    },
+    "key": [
+     "HS",
+     0.027825594022071243,
+     1.0,
+     "dmc_pp"
+    ]
+   },
+   {
+    "fn": "run_vmc_q2d",
+    "kwargs": {
+     "N": null,
+     "Rs": 1.0,
+     "alpha": 0.046415888336127774,
+     "gamma": 1.0,
+     "potential": "HS",
+     "seed": 22783405
+    },
+    "key": [
+     "HS",
+     0.046415888336127774,
+     1.0,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc_q2d",
+    "kwargs": {
+     "N": null,
+     "Rs": 1.0,
+     "alpha": 0.046415888336127774,
+     "gamma": 1.0,
+     "pair_propagator": true,
+     "potential": "HS",
+     "seed": 22783405
+    },
+    "key": [
+     "HS",
+     0.046415888336127774,
+     1.0,
+     "dmc_pp"
+    ]
+   },
+   {
+    "fn": "run_vmc_q2d",
+    "kwargs": {
+     "N": null,
+     "Rs": 1.0,
+     "alpha": 0.0774263682681127,
+     "gamma": 1.0,
+     "potential": "HS",
+     "seed": 1040662068
+    },
+    "key": [
+     "HS",
+     0.0774263682681127,
+     1.0,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc_q2d",
+    "kwargs": {
+     "N": null,
+     "Rs": 1.0,
+     "alpha": 0.0774263682681127,
+     "gamma": 1.0,
+     "pair_propagator": true,
+     "potential": "HS",
+     "seed": 1040662068
+    },
+    "key": [
+     "HS",
+     0.0774263682681127,
+     1.0,
+     "dmc_pp"
+    ]
+   },
+   {
+    "fn": "run_vmc_q2d",
+    "kwargs": {
+     "N": null,
+     "Rs": 1.0,
+     "alpha": 0.1291549665014884,
+     "gamma": 1.0,
+     "potential": "HS",
+     "seed": 1469234650
+    },
+    "key": [
+     "HS",
+     0.1291549665014884,
+     1.0,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc_q2d",
+    "kwargs": {
+     "N": null,
+     "Rs": 1.0,
+     "alpha": 0.1291549665014884,
+     "gamma": 1.0,
+     "pair_propagator": true,
+     "potential": "HS",
+     "seed": 1469234650
+    },
+    "key": [
+     "HS",
+     0.1291549665014884,
+     1.0,
+     "dmc_pp"
+    ]
+   },
+   {
+    "fn": "run_vmc_q2d",
+    "kwargs": {
+     "N": null,
+     "Rs": 1.0,
+     "alpha": 0.21544346900318834,
+     "gamma": 1.0,
+     "potential": "HS",
+     "seed": 540960672
+    },
+    "key": [
+     "HS",
+     0.21544346900318834,
+     1.0,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc_q2d",
+    "kwargs": {
+     "N": null,
+     "Rs": 1.0,
+     "alpha": 0.21544346900318834,
+     "gamma": 1.0,
+     "pair_propagator": true,
+     "potential": "HS",
+     "seed": 540960672
+    },
+    "key": [
+     "HS",
+     0.21544346900318834,
+     1.0,
+     "dmc_pp"
+    ]
+   },
+   {
+    "fn": "run_vmc_q2d",
+    "kwargs": {
+     "N": null,
+     "Rs": 1.0,
+     "alpha": 0.3593813663804626,
+     "gamma": 1.0,
+     "potential": "HS",
+     "seed": 1274710955
+    },
+    "key": [
+     "HS",
+     0.3593813663804626,
+     1.0,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc_q2d",
+    "kwargs": {
+     "N": null,
+     "Rs": 1.0,
+     "alpha": 0.3593813663804626,
+     "gamma": 1.0,
+     "pair_propagator": true,
+     "potential": "HS",
+     "seed": 1274710955
+    },
+    "key": [
+     "HS",
+     0.3593813663804626,
+     1.0,
+     "dmc_pp"
+    ]
+   },
+   {
+    "fn": "run_vmc_q2d",
+    "kwargs": {
+     "N": null,
+     "Rs": 1.0,
+     "alpha": 0.5994842503189409,
+     "gamma": 1.0,
+     "potential": "HS",
+     "seed": 2037595895
+    },
+    "key": [
+     "HS",
+     0.5994842503189409,
+     1.0,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc_q2d",
+    "kwargs": {
+     "N": null,
+     "Rs": 1.0,
+     "alpha": 0.5994842503189409,
+     "gamma": 1.0,
+     "pair_propagator": true,
+     "potential": "HS",
+     "seed": 2037595895
+    },
+    "key": [
+     "HS",
+     0.5994842503189409,
+     1.0,
+     "dmc_pp"
+    ]
+   },
+   {
+    "fn": "run_vmc_q2d",
+    "kwargs": {
+     "N": null,
+     "Rs": 1.0,
+     "alpha": 1.0,
+     "gamma": 1.0,
+     "potential": "HS",
+     "seed": 885674117
+    },
+    "key": [
+     "HS",
+     1.0,
+     1.0,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc_q2d",
+    "kwargs": {
+     "N": null,
+     "Rs": 1.0,
+     "alpha": 1.0,
+     "gamma": 1.0,
+     "pair_propagator": true,
+     "potential": "HS",
+     "seed": 885674117
+    },
+    "key": [
+     "HS",
+     1.0,
+     1.0,
+     "dmc_pp"
+    ]
+   },
+   {
+    "fn": "run_vmc_q2d",
+    "kwargs": {
+     "N": null,
+     "Rs": 1.0,
+     "alpha": 0.01,
+     "gamma": 3.0,
+     "potential": "HS",
+     "seed": 1720088572
+    },
+    "key": [
+     "HS",
+     0.01,
+     3.0,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc_q2d",
+    "kwargs": {
+     "N": null,
+     "Rs": 1.0,
+     "alpha": 0.01,
+     "gamma": 3.0,
+     "pair_propagator": true,
+     "potential": "HS",
+     "seed": 1720088572
+    },
+    "key": [
+     "HS",
+     0.01,
+     3.0,
+     "dmc_pp"
+    ]
+   },
+   {
+    "fn": "run_vmc_q2d",
+    "kwargs": {
+     "N": null,
+     "Rs": 1.0,
+     "alpha": 0.016681005372000592,
+     "gamma": 3.0,
+     "potential": "HS",
+     "seed": 1809509103
+    },
+    "key": [
+     "HS",
+     0.016681005372000592,
+     3.0,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc_q2d",
+    "kwargs": {
+     "N": null,
+     "Rs": 1.0,
+     "alpha": 0.016681005372000592,
+     "gamma": 3.0,
+     "pair_propagator": true,
+     "potential": "HS",
+     "seed": 1809509103
+    },
+    "key": [
+     "HS",
+     0.016681005372000592,
+     3.0,
+     "dmc_pp"
+    ]
+   },
+   {
+    "fn": "run_vmc_q2d",
+    "kwargs": {
+     "N": null,
+     "Rs": 1.0,
+     "alpha": 0.027825594022071243,
+     "gamma": 3.0,
+     "potential": "HS",
+     "seed": 364144352
+    },
+    "key": [
+     "HS",
+     0.027825594022071243,
+     3.0,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc_q2d",
+    "kwargs": {
+     "N": null,
+     "Rs": 1.0,
+     "alpha": 0.027825594022071243,
+     "gamma": 3.0,
+     "pair_propagator": true,
+     "potential": "HS",
+     "seed": 364144352
+    },
+    "key": [
+     "HS",
+     0.027825594022071243,
+     3.0,
+     "dmc_pp"
+    ]
+   },
+   {
+    "fn": "run_vmc_q2d",
+    "kwargs": {
+     "N": null,
+     "Rs": 1.0,
+     "alpha": 0.046415888336127774,
+     "gamma": 3.0,
+     "potential": "HS",
+     "seed": 1147826957
+    },
+    "key": [
+     "HS",
+     0.046415888336127774,
+     3.0,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc_q2d",
+    "kwargs": {
+     "N": null,
+     "Rs": 1.0,
+     "alpha": 0.046415888336127774,
+     "gamma": 3.0,
+     "pair_propagator": true,
+     "potential": "HS",
+     "seed": 1147826957
+    },
+    "key": [
+     "HS",
+     0.046415888336127774,
+     3.0,
+     "dmc_pp"
+    ]
+   },
+   {
+    "fn": "run_vmc_q2d",
+    "kwargs": {
+     "N": null,
+     "Rs": 1.0,
+     "alpha": 0.0774263682681127,
+     "gamma": 3.0,
+     "potential": "HS",
+     "seed": 33238814
+    },
+    "key": [
+     "HS",
+     0.0774263682681127,
+     3.0,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc_q2d",
+    "kwargs": {
+     "N": null,
+     "Rs": 1.0,
+     "alpha": 0.0774263682681127,
+     "gamma": 3.0,
+     "pair_propagator": true,
+     "potential": "HS",
+     "seed": 33238814
+    },
+    "key": [
+     "HS",
+     0.0774263682681127,
+     3.0,
+     "dmc_pp"
+    ]
+   },
+   {
+    "fn": "run_vmc_q2d",
+    "kwargs": {
+     "N": null,
+     "Rs": 1.0,
+     "alpha": 0.1291549665014884,
+     "gamma": 3.0,
+     "potential": "HS",
+     "seed": 407675298
+    },
+    "key": [
+     "HS",
+     0.1291549665014884,
+     3.0,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc_q2d",
+    "kwargs": {
+     "N": null,
+     "Rs": 1.0,
+     "alpha": 0.1291549665014884,
+     "gamma": 3.0,
+     "pair_propagator": true,
+     "potential": "HS",
+     "seed": 407675298
+    },
+    "key": [
+     "HS",
+     0.1291549665014884,
+     3.0,
+     "dmc_pp"
+    ]
+   },
+   {
+    "fn": "run_vmc_q2d",
+    "kwargs": {
+     "N": null,
+     "Rs": 1.0,
+     "alpha": 0.21544346900318834,
+     "gamma": 3.0,
+     "potential": "HS",
+     "seed": 1921694377
+    },
+    "key": [
+     "HS",
+     0.21544346900318834,
+     3.0,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc_q2d",
+    "kwargs": {
+     "N": null,
+     "Rs": 1.0,
+     "alpha": 0.21544346900318834,
+     "gamma": 3.0,
+     "pair_propagator": true,
+     "potential": "HS",
+     "seed": 1921694377
+    },
+    "key": [
+     "HS",
+     0.21544346900318834,
+     3.0,
+     "dmc_pp"
+    ]
+   },
+   {
+    "fn": "run_vmc_q2d",
+    "kwargs": {
+     "N": null,
+     "Rs": 1.0,
+     "alpha": 0.3593813663804626,
+     "gamma": 3.0,
+     "potential": "HS",
+     "seed": 798042921
+    },
+    "key": [
+     "HS",
+     0.3593813663804626,
+     3.0,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc_q2d",
+    "kwargs": {
+     "N": null,
+     "Rs": 1.0,
+     "alpha": 0.3593813663804626,
+     "gamma": 3.0,
+     "pair_propagator": true,
+     "potential": "HS",
+     "seed": 798042921
+    },
+    "key": [
+     "HS",
+     0.3593813663804626,
+     3.0,
+     "dmc_pp"
+    ]
+   },
+   {
+    "fn": "run_vmc_q2d",
+    "kwargs": {
+     "N": null,
+     "Rs": 1.0,
+     "alpha": 0.5994842503189409,
+     "gamma": 3.0,
+     "potential": "HS",
+     "seed": 2111381537
+    },
+    "key": [
+     "HS",
+     0.5994842503189409,
+     3.0,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc_q2d",
+    "kwargs": {
+     "N": null,
+     "Rs": 1.0,
+     "alpha": 0.5994842503189409,
+     "gamma": 3.0,
+     "pair_propagator": true,
+     "potential": "HS",
+     "seed": 2111381537
+    },
+    "key": [
+     "HS",
+     0.5994842503189409,
+     3.0,
+     "dmc_pp"
+    ]
+   },
+   {
+    "fn": "run_vmc_q2d",
+    "kwargs": {
+     "N": null,
+     "Rs": 1.0,
+     "alpha": 1.0,
+     "gamma": 3.0,
+     "potential": "HS",
+     "seed": 893363191
+    },
+    "key": [
+     "HS",
+     1.0,
+     3.0,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc_q2d",
+    "kwargs": {
+     "N": null,
+     "Rs": 1.0,
+     "alpha": 1.0,
+     "gamma": 3.0,
+     "pair_propagator": true,
+     "potential": "HS",
+     "seed": 893363191
+    },
+    "key": [
+     "HS",
+     1.0,
+     3.0,
+     "dmc_pp"
+    ]
+   }
+  ],
+  "clock_window_q2d": [
+   {
+    "fn": "run_vmc_q2d",
+    "kwargs": {
+     "N": null,
+     "Rs": 1.0,
+     "alpha": 0.1,
+     "gamma": 0.43,
+     "potential": "HS",
+     "seed": 1848176462
+    },
+    "key": [
+     "HS",
+     0.1,
+     0.43,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc_q2d",
+    "kwargs": {
+     "N": null,
+     "Rs": 1.0,
+     "alpha": 0.1,
+     "gamma": 0.43,
+     "pair_propagator": true,
+     "potential": "HS",
+     "seed": 1848176462
+    },
+    "key": [
+     "HS",
+     0.1,
+     0.43,
+     "dmc_pp"
+    ]
+   },
+   {
+    "fn": "run_vmc_q2d",
+    "kwargs": {
+     "N": null,
+     "Rs": 1.0,
+     "alpha": 0.1,
+     "gamma": 0.45166666666666666,
+     "potential": "HS",
+     "seed": 140467150
+    },
+    "key": [
+     "HS",
+     0.1,
+     0.45166666666666666,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc_q2d",
+    "kwargs": {
+     "N": null,
+     "Rs": 1.0,
+     "alpha": 0.1,
+     "gamma": 0.45166666666666666,
+     "pair_propagator": true,
+     "potential": "HS",
+     "seed": 140467150
+    },
+    "key": [
+     "HS",
+     0.1,
+     0.45166666666666666,
+     "dmc_pp"
+    ]
+   },
+   {
+    "fn": "run_vmc_q2d",
+    "kwargs": {
+     "N": null,
+     "Rs": 1.0,
+     "alpha": 0.1,
+     "gamma": 0.47333333333333333,
+     "potential": "HS",
+     "seed": 1313126809
+    },
+    "key": [
+     "HS",
+     0.1,
+     0.47333333333333333,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc_q2d",
+    "kwargs": {
+     "N": null,
+     "Rs": 1.0,
+     "alpha": 0.1,
+     "gamma": 0.47333333333333333,
+     "pair_propagator": true,
+     "potential": "HS",
+     "seed": 1313126809
+    },
+    "key": [
+     "HS",
+     0.1,
+     0.47333333333333333,
+     "dmc_pp"
+    ]
+   },
+   {
+    "fn": "run_vmc_q2d",
+    "kwargs": {
+     "N": null,
+     "Rs": 1.0,
+     "alpha": 0.1,
+     "gamma": 0.495,
+     "potential": "HS",
+     "seed": 165781617
+    },
+    "key": [
+     "HS",
+     0.1,
+     0.495,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc_q2d",
+    "kwargs": {
+     "N": null,
+     "Rs": 1.0,
+     "alpha": 0.1,
+     "gamma": 0.495,
+     "pair_propagator": true,
+     "potential": "HS",
+     "seed": 165781617
+    },
+    "key": [
+     "HS",
+     0.1,
+     0.495,
+     "dmc_pp"
+    ]
+   },
+   {
+    "fn": "run_vmc_q2d",
+    "kwargs": {
+     "N": null,
+     "Rs": 1.0,
+     "alpha": 0.1,
+     "gamma": 0.5166666666666667,
+     "potential": "HS",
+     "seed": 294378678
+    },
+    "key": [
+     "HS",
+     0.1,
+     0.5166666666666667,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc_q2d",
+    "kwargs": {
+     "N": null,
+     "Rs": 1.0,
+     "alpha": 0.1,
+     "gamma": 0.5166666666666667,
+     "pair_propagator": true,
+     "potential": "HS",
+     "seed": 294378678
+    },
+    "key": [
+     "HS",
+     0.1,
+     0.5166666666666667,
+     "dmc_pp"
+    ]
+   },
+   {
+    "fn": "run_vmc_q2d",
+    "kwargs": {
+     "N": null,
+     "Rs": 1.0,
+     "alpha": 0.1,
+     "gamma": 0.5383333333333333,
+     "potential": "HS",
+     "seed": 1225972751
+    },
+    "key": [
+     "HS",
+     0.1,
+     0.5383333333333333,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc_q2d",
+    "kwargs": {
+     "N": null,
+     "Rs": 1.0,
+     "alpha": 0.1,
+     "gamma": 0.5383333333333333,
+     "pair_propagator": true,
+     "potential": "HS",
+     "seed": 1225972751
+    },
+    "key": [
+     "HS",
+     0.1,
+     0.5383333333333333,
+     "dmc_pp"
+    ]
+   },
+   {
+    "fn": "run_vmc_q2d",
+    "kwargs": {
+     "N": null,
+     "Rs": 1.0,
+     "alpha": 0.1,
+     "gamma": 0.56,
+     "potential": "HS",
+     "seed": 695432856
+    },
+    "key": [
+     "HS",
+     0.1,
+     0.56,
+     "vmc"
+    ]
+   },
+   {
+    "fn": "run_dmc_q2d",
+    "kwargs": {
+     "N": null,
+     "Rs": 1.0,
+     "alpha": 0.1,
+     "gamma": 0.56,
+     "pair_propagator": true,
+     "potential": "HS",
+     "seed": 695432856
+    },
+    "key": [
+     "HS",
+     0.1,
+     0.56,
+     "dmc_pp"
+    ]
+   }
+  ]
+ }
+}
