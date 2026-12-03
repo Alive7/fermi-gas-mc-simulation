@@ -46,7 +46,7 @@ from functools import lru_cache
 from itertools import product, islice
 from scipy.optimize import brentq, minimize_scalar, fsolve, root
 from scipy.integrate import quad, solve_ivp
-from scipy.special import digamma
+from scipy.special import digamma, ive
 from scipy.linalg import eigh_tridiagonal
 
 DIR = os.path.dirname(os.path.abspath(__file__))
@@ -268,15 +268,43 @@ def tan_delta1(k, K0, RS):
 
 
 def v_exact(K0, RS=1.0):
-    """Exact p-wave scattering volume: v/RS^3 = 1/3 - coth(K0)/K0 + 1/K0^2."""
+    """Exact p-wave scattering volume: v/RS^3 = 1/3 - coth(K0)/K0 + 1/K0^2.
+
+    The terms are O(1/K0^2) and cancel to v ~ K0^2/45, so precision drains as
+    K0 -> 0 (~1e-6 relative at K0 = 0.01). The cancellation-free form, with
+    x = K0 and rho_1 = i_2(x)/i_1(x) as in R_via_residual, is
+    v/RS^3 = x rho_1 / (3 (3 + x rho_1)). It is not used because
+    find_K0_for_v brackets from K0 = 1e-3, so any change here could move the
+    presets' K0."""
     C0 = 1.0 / np.tanh(K0)
     return RS**3 * (1.0/3 - C0/K0 + 1.0/K0**2)
 
 
 def R_via_residual(K0, RS=1.0, k_probe_frac=0.05, richardson=True):
-    """Effective range via a numerically robust residual method: the exact
-    v(K0) is subtracted analytically before extracting the k^2 term, avoiding
-    the catastrophic cancellation of a naive direct fit."""
+    """p-wave effective range R of the soft sphere, accurate at every K0 > 0.
+
+    K0 >= 1, where the presets SS12 and SS24 lie: the residual
+    (k^3 cot delta_1 + 1/v)/k^2, with the exact v subtracted analytically
+    (a direct fit loses R to cancellation), at k_probe = k_probe_frac/RS and
+    k_probe/2, Richardson-extrapolated to k = 0. Within 3e-8 of the closed
+    form below.
+
+    K0 < 1: the probe must stay below K0/RS to keep kappa real, and the k^2
+    term, a fraction k^2/7 of 1/v at weak coupling, shrinks with it until the
+    residual is noise (3% off at K0 = 0.1). Here R is the order-k^2 matching
+    in closed form. With x = K0 and rho_l = i_{l+1}(x)/i_l(x) (modified
+    spherical Bessel functions),
+        R/RS = 5 x^2 rho_1 / (18 [x + x^2 rho_1 - (5 rho_1 - 3 rho_2)/2]).
+    Written in coth K0 the same R is a ratio of O(K0^8) and O(K0^6) built
+    from O(1) terms. The ratios (rho_l = x/(2l+3 + x rho_{l+1}), from
+    i_{l-1} - i_{l+1} = (2l+1) i_l/x) carry no such cancellation, so the
+    formula holds to 1e-15 at any K0 and tends to 7 K0^2/90 (Born) and 5/18
+    (HS)."""
+    if K0 < 1.0:
+        x = K0
+        # i_l(x) is proportional to I_{l+1/2}(x); ive's common e^-x cancels in the ratios
+        rho1, rho2 = ive(2.5, x) / ive(1.5, x), ive(3.5, x) / ive(2.5, x)
+        return RS * 5 * x**2 * rho1 / (18 * (x + x**2 * rho1 - (5 * rho1 - 3 * rho2) / 2))
     v = v_exact(K0, RS)
     k_probe = k_probe_frac * min(1.0 / RS, K0 / RS)
 
