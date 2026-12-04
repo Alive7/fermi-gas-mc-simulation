@@ -71,9 +71,9 @@ def test_attention_summary_flags_only_suspect_points(capsys):
 # ---- the sweep cache ----------------------------------------------------------
 
 def _tiny_sweep(path, alphas, **kw):
+    kw = {"vmc_kwargs": A.QUICK_VMC, **kw}
     return core.sweep_and_compare(alphas, potentials=("HS",), methods=("vmc",), N_vmc=7,
-                                  vmc_kwargs=A.QUICK_VMC, save_path=path, parallel=False,
-                                  verbose=False, **kw)
+                                  save_path=path, parallel=False, verbose=False, **kw)
 
 
 def test_sweep_caches_resumes_and_filters(tmp_path):
@@ -90,6 +90,32 @@ def test_sweep_caches_resumes_and_filters(tmp_path):
     assert log.batches == [1] and len(df3) == 2
     assert _tiny_sweep(path, [], return_only=[0.5])["alpha"].tolist() == [0.5]
     assert core.load_results(path).drop(columns="t_total").equals(df3.drop(columns="t_total"))
+
+
+def test_sweep_keeps_jastrow_forms_apart(tmp_path):
+    """The Jastrow form is part of a record's identity: a cached record of
+    another form is neither reused nor returned, and a record without the field
+    (written before the p-wave form existed) reads as the s-wave form."""
+    path = str(tmp_path / "cache.json")
+    p_wave = dict(vmc_kwargs={**A.QUICK_VMC, "jastrow": "p"})
+    with A.SweepTaskLog(run=True) as log:
+        df_s = _tiny_sweep(path, [0.3])
+        df_p = _tiny_sweep(path, [0.3], **p_wave)
+    assert log.batches == [1, 1]
+    assert df_s["jastrow"].tolist() == ["s"] and df_p["jastrow"].tolist() == ["p"]
+    assert df_p["delta"].tolist() != df_s["delta"].tolist()
+    records = json.load(open(path))
+    assert sorted(r["jastrow"] for r in records) == ["p", "s"]
+    for r in records:                               # an old cache: no field
+        if r["jastrow"] == "s":
+            del r["jastrow"]
+    json.dump(records, open(path, "w"))
+    with A.SweepTaskLog(run=True) as log:
+        again_s = _tiny_sweep(path, [0.3])
+        again_p = _tiny_sweep(path, [0.3], **p_wave)
+    assert log.batches == [0, 0]
+    assert again_s["delta"].tolist() == df_s["delta"].tolist()
+    assert again_p["delta"].tolist() == df_p["delta"].tolist()
 
 
 def test_sweep_seeds_follow_the_point(tmp_path):

@@ -1,8 +1,9 @@
 {
  "made": {
-  "commit": "34fe4584d0b098f5ac7ff81fffcc67cbdbb8bcb7",
-  "modules_modified": false,
-  "date": "2026-12-02T15:38:36",
+  "commit": "5e37929cc8c180dbede589907ba0fe6d813ae151",
+  "modules_modified": true,
+  "engine": "qmc",
+  "date": "2026-12-03T16:48:44",
   "python": "3.13.2",
   "numpy": "2.4.0",
   "scipy": "1.16.3"
@@ -14,6 +15,7 @@
     "kwargs": {
      "N": null,
      "alpha": 0.0001,
+     "jastrow": "s",
      "potential": "HS",
      "seed": 377384301
     },
@@ -28,6 +30,7 @@
     "kwargs": {
      "N": null,
      "alpha": 0.0001,
+     "jastrow": "s",
      "potential": "HS",
      "seed": 377384301
     },
@@ -42,8 +45,10 @@
     "kwargs": {
      "N": null,
      "alpha": 0.0001,
+     "jastrow": "p",
      "pair_propagator": true,
      "potential": "HS",
+     "pp_node": "image",
      "seed": 377384301
     },
     "key": [
@@ -57,6 +62,7 @@
     "kwargs": {
      "N": null,
      "alpha": 0.0005,
+     "jastrow": "s",
      "potential": "HS",
      "seed": 1932214984
     },
@@ -71,6 +77,7 @@
     "kwargs": {
      "N": null,
      "alpha": 0.0005,
+     "jastrow": "s",
      "potential": "HS",
      "seed": 1932214984
     },
@@ -85,8 +92,10 @@
     "kwargs": {
      "N": null,
      "alpha": 0.0005,
+     "jastrow": "p",
      "pair_propagator": true,
      "potential": "HS",
+     "pp_node": "image",
      "seed": 1932214984
     },
     "key": [
@@ -100,6 +109,7 @@
     "kwargs": {
      "N": null,
      "alpha": 0.001,
+     "jastrow": "s",
      "potential": "HS",
      "seed": 780510091
     },
@@ -114,6 +124,7 @@
     "kwargs": {
      "N": null,
      "alpha": 0.001,
+     "jastrow": "s",
      "potential": "HS",
      "seed": 780510091
     },
@@ -128,8 +139,10 @@
     "kwargs": {
      "N": null,
      "alpha": 0.001,
+     "jastrow": "p",
      "pair_propagator": true,
      "potential": "HS",
+     "pp_node": "image",
      "seed": 780510091
     },
     "key": [
@@ -143,6 +156,7 @@
     "kwargs": {
      "N": null,
      "alpha": 0.005,
+     "jastrow": "s",
      "potential": "HS",
      "seed": 1462030174
     },
@@ -157,6 +171,7 @@
     "kwargs": {
      "N": null,
      "alpha": 0.005,
+     "jastrow": "s",
      "potential": "HS",
      "seed": 1462030174
     },
@@ -171,8 +186,10 @@
     "kwargs": {
      "N": null,
      "alpha": 0.005,
+     "jastrow": "p",
      "pair_propagator": true,
      "potential": "HS",
+     "pp_node": "image",
      "seed": 1462030174
     },
     "key": [
@@ -186,6 +203,7 @@
     "kwargs": {
      "N": null,
      "alpha": 0.01,
+     "jastrow": "s",
      "potential": "HS",
      "seed": 309263408
     },
@@ -200,6 +218,7 @@
     "kwargs": {
      "N": null,
      "alpha": 0.01,
+     "jastrow": "s",
      "potential": "HS",
      "seed": 309263408
     },
@@ -214,8 +233,10 @@
     "kwargs": {
      "N": null,
      "alpha": 0.01,
+     "jastrow": "p",
      "pair_propagator": true,
      "potential": "HS",
+     "pp_node": "image",
      "seed": 309263408
     },
     "key": [
@@ -229,6 +250,7 @@
     "kwargs": {
      "N": null,
      "alpha": 0.019,
+     "jastrow": "s",
      "potential": "HS",
      "seed": 1248476031
     },
@@ -243,6 +265,7 @@
     "kwargs": {
      "N": null,
      "alpha": 0.019,
+     "jastrow": "s",
      "potential": "HS",
      "seed": 1248476031
     },
@@ -257,8 +280,10 @@
     "kwargs": {
      "N": null,
      "alpha": 0.019,
+     "jastrow": "p",
      "pair_propagator": true,
      "potential": "HS",
+     "pp_node": "image",
      "seed": 1248476031
     },
     "key": [
@@ -272,6 +297,7 @@
     "kwargs": {
      "N": null,
      "alpha": 0.05,
+     "jastrow": "s",
      "potential": "HS",
      "seed": 393078057
     },
@@ -286,6 +312,7 @@
     "kwargs": {
      "N": null,
      "alpha": 0.05,
+     "jastrow": "s",
      "potential": "HS",
      "seed": 393078057
     },
@@ -300,8 +327,10 @@
     "kwargs": {
      "N": null,
      "alpha": 0.05,
+     "jastrow": "p",
      "pair_propagator": true,
      "potential": "HS",
+     "pp_node": "image",
      "seed": 393078057
     },
     "key": [
@@ -315,6 +344,7 @@
     "kwargs": {
      "N": null,
      "alpha": 0.1,
+     "jastrow": "s",
      "potential": "HS",
      "seed": 1497555255
     },
@@ -329,6 +359,7 @@
     "kwargs": {
      "N": null,
      "alpha": 0.1,
+     "jastrow": "s",
      "potential": "HS",
      "seed": 1497555255
     },
@@ -343,8 +374,10 @@
     "kwargs": {
      "N": null,
      "alpha": 0.1,
+     "jastrow": "p",
      "pair_propagator": true,
      "potential": "HS",
+     "pp_node": "image",
      "seed": 1497555255
     },
     "key": [
@@ -358,6 +391,7 @@
     "kwargs": {
      "N": null,
      "alpha": 0.15,
+     "jastrow": "s",
      "potential": "HS",
      "seed": 1548406620
     },
@@ -372,6 +406,7 @@
     "kwargs": {
      "N": null,
      "alpha": 0.15,
+     "jastrow": "s",
      "potential": "HS",
      "seed": 1548406620
     },
@@ -386,8 +421,10 @@
     "kwargs": {
      "N": null,
      "alpha": 0.15,
+     "jastrow": "p",
      "pair_propagator": true,
      "potential": "HS",
+     "pp_node": "image",
      "seed": 1548406620
     },
     "key": [
@@ -401,6 +438,7 @@
     "kwargs": {
      "N": null,
      "alpha": 0.5,
+     "jastrow": "s",
      "potential": "HS",
      "seed": 1699637685
     },
@@ -415,6 +453,7 @@
     "kwargs": {
      "N": null,
      "alpha": 0.5,
+     "jastrow": "s",
      "potential": "HS",
      "seed": 1699637685
     },
@@ -429,8 +468,10 @@
     "kwargs": {
      "N": null,
      "alpha": 0.5,
+     "jastrow": "p",
      "pair_propagator": true,
      "potential": "HS",
+     "pp_node": "image",
      "seed": 1699637685
     },
     "key": [
@@ -444,6 +485,7 @@
     "kwargs": {
      "N": null,
      "alpha": 0.75,
+     "jastrow": "s",
      "potential": "HS",
      "seed": 329844727
     },
@@ -458,6 +500,7 @@
     "kwargs": {
      "N": null,
      "alpha": 0.75,
+     "jastrow": "s",
      "potential": "HS",
      "seed": 329844727
     },
@@ -472,8 +515,10 @@
     "kwargs": {
      "N": null,
      "alpha": 0.75,
+     "jastrow": "p",
      "pair_propagator": true,
      "potential": "HS",
+     "pp_node": "image",
      "seed": 329844727
     },
     "key": [
@@ -487,6 +532,7 @@
     "kwargs": {
      "N": null,
      "alpha": 1.0,
+     "jastrow": "s",
      "potential": "HS",
      "seed": 466179173
     },
@@ -501,6 +547,7 @@
     "kwargs": {
      "N": null,
      "alpha": 1.0,
+     "jastrow": "s",
      "potential": "HS",
      "seed": 466179173
     },
@@ -515,8 +562,10 @@
     "kwargs": {
      "N": null,
      "alpha": 1.0,
+     "jastrow": "p",
      "pair_propagator": true,
      "potential": "HS",
+     "pp_node": "image",
      "seed": 466179173
     },
     "key": [
@@ -530,6 +579,7 @@
     "kwargs": {
      "N": null,
      "alpha": 1.25,
+     "jastrow": "s",
      "potential": "HS",
      "seed": 960745904
     },
@@ -544,6 +594,7 @@
     "kwargs": {
      "N": null,
      "alpha": 1.25,
+     "jastrow": "s",
      "potential": "HS",
      "seed": 960745904
     },
@@ -558,8 +609,10 @@
     "kwargs": {
      "N": null,
      "alpha": 1.25,
+     "jastrow": "p",
      "pair_propagator": true,
      "potential": "HS",
+     "pp_node": "image",
      "seed": 960745904
     },
     "key": [
@@ -573,6 +626,7 @@
     "kwargs": {
      "N": null,
      "alpha": 1.5,
+     "jastrow": "s",
      "potential": "HS",
      "seed": 880758371
     },
@@ -587,6 +641,7 @@
     "kwargs": {
      "N": null,
      "alpha": 1.5,
+     "jastrow": "s",
      "potential": "HS",
      "seed": 880758371
     },
@@ -601,8 +656,10 @@
     "kwargs": {
      "N": null,
      "alpha": 1.5,
+     "jastrow": "p",
      "pair_propagator": true,
      "potential": "HS",
+     "pp_node": "image",
      "seed": 880758371
     },
     "key": [
@@ -616,6 +673,7 @@
     "kwargs": {
      "N": null,
      "alpha": 1.75,
+     "jastrow": "s",
      "potential": "HS",
      "seed": 344455481
     },
@@ -630,6 +688,7 @@
     "kwargs": {
      "N": null,
      "alpha": 1.75,
+     "jastrow": "s",
      "potential": "HS",
      "seed": 344455481
     },
@@ -644,8 +703,10 @@
     "kwargs": {
      "N": null,
      "alpha": 1.75,
+     "jastrow": "p",
      "pair_propagator": true,
      "potential": "HS",
+     "pp_node": "image",
      "seed": 344455481
     },
     "key": [
@@ -659,6 +720,7 @@
     "kwargs": {
      "N": null,
      "alpha": 2.0,
+     "jastrow": "s",
      "potential": "HS",
      "seed": 657741772
     },
@@ -673,6 +735,7 @@
     "kwargs": {
      "N": null,
      "alpha": 2.0,
+     "jastrow": "s",
      "potential": "HS",
      "seed": 657741772
     },
@@ -687,8 +750,10 @@
     "kwargs": {
      "N": null,
      "alpha": 2.0,
+     "jastrow": "p",
      "pair_propagator": true,
      "potential": "HS",
+     "pp_node": "image",
      "seed": 657741772
     },
     "key": [
@@ -702,6 +767,7 @@
     "kwargs": {
      "N": null,
      "alpha": 2.25,
+     "jastrow": "s",
      "potential": "HS",
      "seed": 1228683041
     },
@@ -716,6 +782,7 @@
     "kwargs": {
      "N": null,
      "alpha": 2.25,
+     "jastrow": "s",
      "potential": "HS",
      "seed": 1228683041
     },
@@ -730,8 +797,10 @@
     "kwargs": {
      "N": null,
      "alpha": 2.25,
+     "jastrow": "p",
      "pair_propagator": true,
      "potential": "HS",
+     "pp_node": "image",
      "seed": 1228683041
     },
     "key": [
@@ -745,6 +814,7 @@
     "kwargs": {
      "N": null,
      "alpha": 2.5,
+     "jastrow": "s",
      "potential": "HS",
      "seed": 402957289
     },
@@ -759,6 +829,7 @@
     "kwargs": {
      "N": null,
      "alpha": 2.5,
+     "jastrow": "s",
      "potential": "HS",
      "seed": 402957289
     },
@@ -773,8 +844,10 @@
     "kwargs": {
      "N": null,
      "alpha": 2.5,
+     "jastrow": "p",
      "pair_propagator": true,
      "potential": "HS",
+     "pp_node": "image",
      "seed": 402957289
     },
     "key": [
@@ -788,6 +861,7 @@
     "kwargs": {
      "N": null,
      "alpha": 2.75,
+     "jastrow": "s",
      "potential": "HS",
      "seed": 969570983
     },
@@ -802,6 +876,7 @@
     "kwargs": {
      "N": null,
      "alpha": 2.75,
+     "jastrow": "s",
      "potential": "HS",
      "seed": 969570983
     },
@@ -816,8 +891,10 @@
     "kwargs": {
      "N": null,
      "alpha": 2.75,
+     "jastrow": "p",
      "pair_propagator": true,
      "potential": "HS",
+     "pp_node": "image",
      "seed": 969570983
     },
     "key": [
@@ -831,6 +908,7 @@
     "kwargs": {
      "N": null,
      "alpha": 3.0,
+     "jastrow": "s",
      "potential": "HS",
      "seed": 880380452
     },
@@ -845,6 +923,7 @@
     "kwargs": {
      "N": null,
      "alpha": 3.0,
+     "jastrow": "s",
      "potential": "HS",
      "seed": 880380452
     },
@@ -859,8 +938,10 @@
     "kwargs": {
      "N": null,
      "alpha": 3.0,
+     "jastrow": "p",
      "pair_propagator": true,
      "potential": "HS",
+     "pp_node": "image",
      "seed": 880380452
     },
     "key": [
@@ -874,6 +955,7 @@
     "kwargs": {
      "N": null,
      "alpha": 3.25,
+     "jastrow": "s",
      "potential": "HS",
      "seed": 917247930
     },
@@ -888,6 +970,7 @@
     "kwargs": {
      "N": null,
      "alpha": 3.25,
+     "jastrow": "s",
      "potential": "HS",
      "seed": 917247930
     },
@@ -902,8 +985,10 @@
     "kwargs": {
      "N": null,
      "alpha": 3.25,
+     "jastrow": "p",
      "pair_propagator": true,
      "potential": "HS",
+     "pp_node": "image",
      "seed": 917247930
     },
     "key": [
@@ -917,6 +1002,7 @@
     "kwargs": {
      "N": null,
      "alpha": 3.5,
+     "jastrow": "s",
      "potential": "HS",
      "seed": 373549603
     },
@@ -931,6 +1017,7 @@
     "kwargs": {
      "N": null,
      "alpha": 3.5,
+     "jastrow": "s",
      "potential": "HS",
      "seed": 373549603
     },
@@ -945,8 +1032,10 @@
     "kwargs": {
      "N": null,
      "alpha": 3.5,
+     "jastrow": "p",
      "pair_propagator": true,
      "potential": "HS",
+     "pp_node": "image",
      "seed": 373549603
     },
     "key": [
@@ -960,6 +1049,7 @@
     "kwargs": {
      "N": null,
      "alpha": 3.75,
+     "jastrow": "s",
      "potential": "HS",
      "seed": 1658701308
     },
@@ -974,6 +1064,7 @@
     "kwargs": {
      "N": null,
      "alpha": 3.75,
+     "jastrow": "s",
      "potential": "HS",
      "seed": 1658701308
     },
@@ -988,8 +1079,10 @@
     "kwargs": {
      "N": null,
      "alpha": 3.75,
+     "jastrow": "p",
      "pair_propagator": true,
      "potential": "HS",
+     "pp_node": "image",
      "seed": 1658701308
     },
     "key": [
@@ -1003,6 +1096,7 @@
     "kwargs": {
      "N": null,
      "alpha": 4.0,
+     "jastrow": "s",
      "potential": "HS",
      "seed": 973207866
     },
@@ -1017,6 +1111,7 @@
     "kwargs": {
      "N": null,
      "alpha": 4.0,
+     "jastrow": "s",
      "potential": "HS",
      "seed": 973207866
     },
@@ -1031,8 +1126,10 @@
     "kwargs": {
      "N": null,
      "alpha": 4.0,
+     "jastrow": "p",
      "pair_propagator": true,
      "potential": "HS",
+     "pp_node": "image",
      "seed": 973207866
     },
     "key": [
@@ -1046,6 +1143,7 @@
     "kwargs": {
      "N": null,
      "alpha": 0.0001,
+     "jastrow": "s",
      "potential": "SS12",
      "seed": 60182574
     },
@@ -1060,6 +1158,7 @@
     "kwargs": {
      "N": null,
      "alpha": 0.0001,
+     "jastrow": "s",
      "potential": "SS12",
      "seed": 60182574
     },
@@ -1074,8 +1173,10 @@
     "kwargs": {
      "N": null,
      "alpha": 0.0001,
+     "jastrow": "p",
      "pair_propagator": true,
      "potential": "SS12",
+     "pp_node": "image",
      "seed": 60182574
     },
     "key": [
@@ -1089,6 +1190,7 @@
     "kwargs": {
      "N": null,
      "alpha": 0.0005,
+     "jastrow": "s",
      "potential": "SS12",
      "seed": 151255198
     },
@@ -1103,6 +1205,7 @@
     "kwargs": {
      "N": null,
      "alpha": 0.0005,
+     "jastrow": "s",
      "potential": "SS12",
      "seed": 151255198
     },
@@ -1117,8 +1220,10 @@
     "kwargs": {
      "N": null,
      "alpha": 0.0005,
+     "jastrow": "p",
      "pair_propagator": true,
      "potential": "SS12",
+     "pp_node": "image",
      "seed": 151255198
     },
     "key": [
@@ -1132,6 +1237,7 @@
     "kwargs": {
      "N": null,
      "alpha": 0.001,
+     "jastrow": "s",
      "potential": "SS12",
      "seed": 521855869
     },
@@ -1146,6 +1252,7 @@
     "kwargs": {
      "N": null,
      "alpha": 0.001,
+     "jastrow": "s",
      "potential": "SS12",
      "seed": 521855869
     },
@@ -1160,8 +1267,10 @@
     "kwargs": {
      "N": null,
      "alpha": 0.001,
+     "jastrow": "p",
      "pair_propagator": true,
      "potential": "SS12",
+     "pp_node": "image",
      "seed": 521855869
     },
     "key": [
@@ -1175,6 +1284,7 @@
     "kwargs": {
      "N": null,
      "alpha": 0.005,
+     "jastrow": "s",
      "potential": "SS12",
      "seed": 965650183
     },
@@ -1189,6 +1299,7 @@
     "kwargs": {
      "N": null,
      "alpha": 0.005,
+     "jastrow": "s",
      "potential": "SS12",
      "seed": 965650183
     },
@@ -1203,8 +1314,10 @@
     "kwargs": {
      "N": null,
      "alpha": 0.005,
+     "jastrow": "p",
      "pair_propagator": true,
      "potential": "SS12",
+     "pp_node": "image",
      "seed": 965650183
     },
     "key": [
@@ -1218,6 +1331,7 @@
     "kwargs": {
      "N": null,
      "alpha": 0.01,
+     "jastrow": "s",
      "potential": "SS12",
      "seed": 883638072
     },
@@ -1232,6 +1346,7 @@
     "kwargs": {
      "N": null,
      "alpha": 0.01,
+     "jastrow": "s",
      "potential": "SS12",
      "seed": 883638072
     },
@@ -1246,8 +1361,10 @@
     "kwargs": {
      "N": null,
      "alpha": 0.01,
+     "jastrow": "p",
      "pair_propagator": true,
      "potential": "SS12",
+     "pp_node": "image",
      "seed": 883638072
     },
     "key": [
@@ -1261,6 +1378,7 @@
     "kwargs": {
      "N": null,
      "alpha": 0.019,
+     "jastrow": "s",
      "potential": "SS12",
      "seed": 161255487
     },
@@ -1275,6 +1393,7 @@
     "kwargs": {
      "N": null,
      "alpha": 0.019,
+     "jastrow": "s",
      "potential": "SS12",
      "seed": 161255487
     },
@@ -1289,8 +1408,10 @@
     "kwargs": {
      "N": null,
      "alpha": 0.019,
+     "jastrow": "p",
      "pair_propagator": true,
      "potential": "SS12",
+     "pp_node": "image",
      "seed": 161255487
     },
     "key": [
@@ -1304,6 +1425,7 @@
     "kwargs": {
      "N": null,
      "alpha": 0.05,
+     "jastrow": "s",
      "potential": "SS12",
      "seed": 786087381
     },
@@ -1318,6 +1440,7 @@
     "kwargs": {
      "N": null,
      "alpha": 0.05,
+     "jastrow": "s",
      "potential": "SS12",
      "seed": 786087381
     },
@@ -1332,8 +1455,10 @@
     "kwargs": {
      "N": null,
      "alpha": 0.05,
+     "jastrow": "p",
      "pair_propagator": true,
      "potential": "SS12",
+     "pp_node": "image",
      "seed": 786087381
     },
     "key": [
@@ -1347,6 +1472,7 @@
     "kwargs": {
      "N": null,
      "alpha": 0.1,
+     "jastrow": "s",
      "potential": "SS12",
      "seed": 961257351
     },
@@ -1361,6 +1487,7 @@
     "kwargs": {
      "N": null,
      "alpha": 0.1,
+     "jastrow": "s",
      "potential": "SS12",
      "seed": 961257351
     },
@@ -1375,8 +1502,10 @@
     "kwargs": {
      "N": null,
      "alpha": 0.1,
+     "jastrow": "p",
      "pair_propagator": true,
      "potential": "SS12",
+     "pp_node": "image",
      "seed": 961257351
     },
     "key": [
@@ -1390,6 +1519,7 @@
     "kwargs": {
      "N": null,
      "alpha": 0.15,
+     "jastrow": "s",
      "potential": "SS12",
      "seed": 792315378
     },
@@ -1404,6 +1534,7 @@
     "kwargs": {
      "N": null,
      "alpha": 0.15,
+     "jastrow": "s",
      "potential": "SS12",
      "seed": 792315378
     },
@@ -1418,8 +1549,10 @@
     "kwargs": {
      "N": null,
      "alpha": 0.15,
+     "jastrow": "p",
      "pair_propagator": true,
      "potential": "SS12",
+     "pp_node": "image",
      "seed": 792315378
     },
     "key": [
@@ -1433,6 +1566,7 @@
     "kwargs": {
      "N": null,
      "alpha": 0.5,
+     "jastrow": "s",
      "potential": "SS12",
      "seed": 1142829830
     },
@@ -1447,6 +1581,7 @@
     "kwargs": {
      "N": null,
      "alpha": 0.5,
+     "jastrow": "s",
      "potential": "SS12",
      "seed": 1142829830
     },
@@ -1461,8 +1596,10 @@
     "kwargs": {
      "N": null,
      "alpha": 0.5,
+     "jastrow": "p",
      "pair_propagator": true,
      "potential": "SS12",
+     "pp_node": "image",
      "seed": 1142829830
     },
     "key": [
@@ -1476,6 +1613,7 @@
     "kwargs": {
      "N": null,
      "alpha": 0.75,
+     "jastrow": "s",
      "potential": "SS12",
      "seed": 1299911597
     },
@@ -1490,6 +1628,7 @@
     "kwargs": {
      "N": null,
      "alpha": 0.75,
+     "jastrow": "s",
      "potential": "SS12",
      "seed": 1299911597
     },
@@ -1504,8 +1643,10 @@
     "kwargs": {
      "N": null,
      "alpha": 0.75,
+     "jastrow": "p",
      "pair_propagator": true,
      "potential": "SS12",
+     "pp_node": "image",
      "seed": 1299911597
     },
     "key": [
@@ -1519,6 +1660,7 @@
     "kwargs": {
      "N": null,
      "alpha": 1.0,
+     "jastrow": "s",
      "potential": "SS12",
      "seed": 418666992
     },
@@ -1533,6 +1675,7 @@
     "kwargs": {
      "N": null,
      "alpha": 1.0,
+     "jastrow": "s",
      "potential": "SS12",
      "seed": 418666992
     },
@@ -1547,8 +1690,10 @@
     "kwargs": {
      "N": null,
      "alpha": 1.0,
+     "jastrow": "p",
      "pair_propagator": true,
      "potential": "SS12",
+     "pp_node": "image",
      "seed": 418666992
     },
     "key": [
@@ -1562,6 +1707,7 @@
     "kwargs": {
      "N": null,
      "alpha": 1.25,
+     "jastrow": "s",
      "potential": "SS12",
      "seed": 1308578768
     },
@@ -1576,6 +1722,7 @@
     "kwargs": {
      "N": null,
      "alpha": 1.25,
+     "jastrow": "s",
      "potential": "SS12",
      "seed": 1308578768
     },
@@ -1590,8 +1737,10 @@
     "kwargs": {
      "N": null,
      "alpha": 1.25,
+     "jastrow": "p",
      "pair_propagator": true,
      "potential": "SS12",
+     "pp_node": "image",
      "seed": 1308578768
     },
     "key": [
@@ -1605,6 +1754,7 @@
     "kwargs": {
      "N": null,
      "alpha": 1.5,
+     "jastrow": "s",
      "potential": "SS12",
      "seed": 355563988
     },
@@ -1619,6 +1769,7 @@
     "kwargs": {
      "N": null,
      "alpha": 1.5,
+     "jastrow": "s",
      "potential": "SS12",
      "seed": 355563988
     },
@@ -1633,8 +1784,10 @@
     "kwargs": {
      "N": null,
      "alpha": 1.5,
+     "jastrow": "p",
      "pair_propagator": true,
      "potential": "SS12",
+     "pp_node": "image",
      "seed": 355563988
     },
     "key": [
@@ -1648,6 +1801,7 @@
     "kwargs": {
      "N": null,
      "alpha": 1.75,
+     "jastrow": "s",
      "potential": "SS12",
      "seed": 1442985564
     },
@@ -1662,6 +1816,7 @@
     "kwargs": {
      "N": null,
      "alpha": 1.75,
+     "jastrow": "s",
      "potential": "SS12",
      "seed": 1442985564
     },
@@ -1676,8 +1831,10 @@
     "kwargs": {
      "N": null,
      "alpha": 1.75,
+     "jastrow": "p",
      "pair_propagator": true,
      "potential": "SS12",
+     "pp_node": "image",
      "seed": 1442985564
     },
     "key": [
@@ -1691,6 +1848,7 @@
     "kwargs": {
      "N": null,
      "alpha": 2.0,
+     "jastrow": "s",
      "potential": "SS12",
      "seed": 344652350
     },
@@ -1705,6 +1863,7 @@
     "kwargs": {
      "N": null,
      "alpha": 2.0,
+     "jastrow": "s",
      "potential": "SS12",
      "seed": 344652350
     },
@@ -1719,8 +1878,10 @@
     "kwargs": {
      "N": null,
      "alpha": 2.0,
+     "jastrow": "p",
      "pair_propagator": true,
      "potential": "SS12",
+     "pp_node": "image",
      "seed": 344652350
     },
     "key": [
@@ -1734,6 +1895,7 @@
     "kwargs": {
      "N": null,
      "alpha": 2.25,
+     "jastrow": "s",
      "potential": "SS12",
      "seed": 60407078
     },
@@ -1748,6 +1910,7 @@
     "kwargs": {
      "N": null,
      "alpha": 2.25,
+     "jastrow": "s",
      "potential": "SS12",
      "seed": 60407078
     },
@@ -1762,8 +1925,10 @@
     "kwargs": {
      "N": null,
      "alpha": 2.25,
+     "jastrow": "p",
      "pair_propagator": true,
      "potential": "SS12",
+     "pp_node": "image",
      "seed": 60407078
     },
     "key": [
@@ -1777,6 +1942,7 @@
     "kwargs": {
      "N": null,
      "alpha": 2.5,
+     "jastrow": "s",
      "potential": "SS12",
      "seed": 1684855632
     },
@@ -1791,6 +1957,7 @@
     "kwargs": {
      "N": null,
      "alpha": 2.5,
+     "jastrow": "s",
      "potential": "SS12",
      "seed": 1684855632
     },
@@ -1805,8 +1972,10 @@
     "kwargs": {
      "N": null,
      "alpha": 2.5,
+     "jastrow": "p",
      "pair_propagator": true,
      "potential": "SS12",
+     "pp_node": "image",
      "seed": 1684855632
     },
     "key": [
@@ -1820,6 +1989,7 @@
     "kwargs": {
      "N": null,
      "alpha": 2.75,
+     "jastrow": "s",
      "potential": "SS12",
      "seed": 1077609316
     },
@@ -1834,6 +2004,7 @@
     "kwargs": {
      "N": null,
      "alpha": 2.75,
+     "jastrow": "s",
      "potential": "SS12",
      "seed": 1077609316
     },
@@ -1848,8 +2019,10 @@
     "kwargs": {
      "N": null,
      "alpha": 2.75,
+     "jastrow": "p",
      "pair_propagator": true,
      "potential": "SS12",
+     "pp_node": "image",
      "seed": 1077609316
     },
     "key": [
@@ -1863,6 +2036,7 @@
     "kwargs": {
      "N": null,
      "alpha": 3.0,
+     "jastrow": "s",
      "potential": "SS12",
      "seed": 665628537
     },
@@ -1877,6 +2051,7 @@
     "kwargs": {
      "N": null,
      "alpha": 3.0,
+     "jastrow": "s",
      "potential": "SS12",
      "seed": 665628537
     },
@@ -1891,8 +2066,10 @@
     "kwargs": {
      "N": null,
      "alpha": 3.0,
+     "jastrow": "p",
      "pair_propagator": true,
      "potential": "SS12",
+     "pp_node": "image",
      "seed": 665628537
     },
     "key": [
@@ -1906,6 +2083,7 @@
     "kwargs": {
      "N": null,
      "alpha": 3.25,
+     "jastrow": "s",
      "potential": "SS12",
      "seed": 1507656240
     },
@@ -1920,6 +2098,7 @@
     "kwargs": {
      "N": null,
      "alpha": 3.25,
+     "jastrow": "s",
      "potential": "SS12",
      "seed": 1507656240
     },
@@ -1934,8 +2113,10 @@
     "kwargs": {
      "N": null,
      "alpha": 3.25,
+     "jastrow": "p",
      "pair_propagator": true,
      "potential": "SS12",
+     "pp_node": "image",
      "seed": 1507656240
     },
     "key": [
@@ -1949,6 +2130,7 @@
     "kwargs": {
      "N": null,
      "alpha": 3.5,
+     "jastrow": "s",
      "potential": "SS12",
      "seed": 894538665
     },
@@ -1963,6 +2145,7 @@
     "kwargs": {
      "N": null,
      "alpha": 3.5,
+     "jastrow": "s",
      "potential": "SS12",
      "seed": 894538665
     },
@@ -1977,8 +2160,10 @@
     "kwargs": {
      "N": null,
      "alpha": 3.5,
+     "jastrow": "p",
      "pair_propagator": true,
      "potential": "SS12",
+     "pp_node": "image",
      "seed": 894538665
     },
     "key": [
@@ -1992,6 +2177,7 @@
     "kwargs": {
      "N": null,
      "alpha": 3.75,
+     "jastrow": "s",
      "potential": "SS12",
      "seed": 1046621502
     },
@@ -2006,6 +2192,7 @@
     "kwargs": {
      "N": null,
      "alpha": 3.75,
+     "jastrow": "s",
      "potential": "SS12",
      "seed": 1046621502
     },
@@ -2020,8 +2207,10 @@
     "kwargs": {
      "N": null,
      "alpha": 3.75,
+     "jastrow": "p",
      "pair_propagator": true,
      "potential": "SS12",
+     "pp_node": "image",
      "seed": 1046621502
     },
     "key": [
@@ -2035,6 +2224,7 @@
     "kwargs": {
      "N": null,
      "alpha": 4.0,
+     "jastrow": "s",
      "potential": "SS12",
      "seed": 794595618
     },
@@ -2049,6 +2239,7 @@
     "kwargs": {
      "N": null,
      "alpha": 4.0,
+     "jastrow": "s",
      "potential": "SS12",
      "seed": 794595618
     },
@@ -2063,8 +2254,10 @@
     "kwargs": {
      "N": null,
      "alpha": 4.0,
+     "jastrow": "p",
      "pair_propagator": true,
      "potential": "SS12",
+     "pp_node": "image",
      "seed": 794595618
     },
     "key": [
@@ -2078,6 +2271,7 @@
     "kwargs": {
      "N": null,
      "alpha": 0.0001,
+     "jastrow": "s",
      "potential": "SS24",
      "seed": 670010164
     },
@@ -2092,6 +2286,7 @@
     "kwargs": {
      "N": null,
      "alpha": 0.0001,
+     "jastrow": "s",
      "potential": "SS24",
      "seed": 670010164
     },
@@ -2106,8 +2301,10 @@
     "kwargs": {
      "N": null,
      "alpha": 0.0001,
+     "jastrow": "p",
      "pair_propagator": true,
      "potential": "SS24",
+     "pp_node": "image",
      "seed": 670010164
     },
     "key": [
@@ -2121,6 +2318,7 @@
     "kwargs": {
      "N": null,
      "alpha": 0.0005,
+     "jastrow": "s",
      "potential": "SS24",
      "seed": 2102500522
     },
@@ -2135,6 +2333,7 @@
     "kwargs": {
      "N": null,
      "alpha": 0.0005,
+     "jastrow": "s",
      "potential": "SS24",
      "seed": 2102500522
     },
@@ -2149,8 +2348,10 @@
     "kwargs": {
      "N": null,
      "alpha": 0.0005,
+     "jastrow": "p",
      "pair_propagator": true,
      "potential": "SS24",
+     "pp_node": "image",
      "seed": 2102500522
     },
     "key": [
@@ -2164,6 +2365,7 @@
     "kwargs": {
      "N": null,
      "alpha": 0.001,
+     "jastrow": "s",
      "potential": "SS24",
      "seed": 366103539
     },
@@ -2178,6 +2380,7 @@
     "kwargs": {
      "N": null,
      "alpha": 0.001,
+     "jastrow": "s",
      "potential": "SS24",
      "seed": 366103539
     },
@@ -2192,8 +2395,10 @@
     "kwargs": {
      "N": null,
      "alpha": 0.001,
+     "jastrow": "p",
      "pair_propagator": true,
      "potential": "SS24",
+     "pp_node": "image",
      "seed": 366103539
     },
     "key": [
@@ -2207,6 +2412,7 @@
     "kwargs": {
      "N": null,
      "alpha": 0.005,
+     "jastrow": "s",
      "potential": "SS24",
      "seed": 1778186695
     },
@@ -2221,6 +2427,7 @@
     "kwargs": {
      "N": null,
      "alpha": 0.005,
+     "jastrow": "s",
      "potential": "SS24",
      "seed": 1778186695
     },
@@ -2235,8 +2442,10 @@
     "kwargs": {
      "N": null,
      "alpha": 0.005,
+     "jastrow": "p",
      "pair_propagator": true,
      "potential": "SS24",
+     "pp_node": "image",
      "seed": 1778186695
     },
     "key": [
@@ -2250,6 +2459,7 @@
     "kwargs": {
      "N": null,
      "alpha": 0.01,
+     "jastrow": "s",
      "potential": "SS24",
      "seed": 229526614
     },
@@ -2264,6 +2474,7 @@
     "kwargs": {
      "N": null,
      "alpha": 0.01,
+     "jastrow": "s",
      "potential": "SS24",
      "seed": 229526614
     },
@@ -2278,8 +2489,10 @@
     "kwargs": {
      "N": null,
      "alpha": 0.01,
+     "jastrow": "p",
      "pair_propagator": true,
      "potential": "SS24",
+     "pp_node": "image",
      "seed": 229526614
     },
     "key": [
@@ -2293,6 +2506,7 @@
     "kwargs": {
      "N": null,
      "alpha": 0.019,
+     "jastrow": "s",
      "potential": "SS24",
      "seed": 1297604505
     },
@@ -2307,6 +2521,7 @@
     "kwargs": {
      "N": null,
      "alpha": 0.019,
+     "jastrow": "s",
      "potential": "SS24",
      "seed": 1297604505
     },
@@ -2321,8 +2536,10 @@
     "kwargs": {
      "N": null,
      "alpha": 0.019,
+     "jastrow": "p",
      "pair_propagator": true,
      "potential": "SS24",
+     "pp_node": "image",
      "seed": 1297604505
     },
     "key": [
@@ -2336,6 +2553,7 @@
     "kwargs": {
      "N": null,
      "alpha": 0.05,
+     "jastrow": "s",
      "potential": "SS24",
      "seed": 1971869476
     },
@@ -2350,6 +2568,7 @@
     "kwargs": {
      "N": null,
      "alpha": 0.05,
+     "jastrow": "s",
      "potential": "SS24",
      "seed": 1971869476
     },
@@ -2364,8 +2583,10 @@
     "kwargs": {
      "N": null,
      "alpha": 0.05,
+     "jastrow": "p",
      "pair_propagator": true,
      "potential": "SS24",
+     "pp_node": "image",
      "seed": 1971869476
     },
     "key": [
@@ -2379,6 +2600,7 @@
     "kwargs": {
      "N": null,
      "alpha": 0.1,
+     "jastrow": "s",
      "potential": "SS24",
      "seed": 96549769
     },
@@ -2393,6 +2615,7 @@
     "kwargs": {
      "N": null,
      "alpha": 0.1,
+     "jastrow": "s",
      "potential": "SS24",
      "seed": 96549769
     },
@@ -2407,8 +2630,10 @@
     "kwargs": {
      "N": null,
      "alpha": 0.1,
+     "jastrow": "p",
      "pair_propagator": true,
      "potential": "SS24",
+     "pp_node": "image",
      "seed": 96549769
     },
     "key": [
@@ -2422,6 +2647,7 @@
     "kwargs": {
      "N": null,
      "alpha": 0.15,
+     "jastrow": "s",
      "potential": "SS24",
      "seed": 1421405016
     },
@@ -2436,6 +2662,7 @@
     "kwargs": {
      "N": null,
      "alpha": 0.15,
+     "jastrow": "s",
      "potential": "SS24",
      "seed": 1421405016
     },
@@ -2450,8 +2677,10 @@
     "kwargs": {
      "N": null,
      "alpha": 0.15,
+     "jastrow": "p",
      "pair_propagator": true,
      "potential": "SS24",
+     "pp_node": "image",
      "seed": 1421405016
     },
     "key": [
@@ -2465,6 +2694,7 @@
     "kwargs": {
      "N": null,
      "alpha": 0.5,
+     "jastrow": "s",
      "potential": "SS24",
      "seed": 948434815
     },
@@ -2479,6 +2709,7 @@
     "kwargs": {
      "N": null,
      "alpha": 0.5,
+     "jastrow": "s",
      "potential": "SS24",
      "seed": 948434815
     },
@@ -2493,8 +2724,10 @@
     "kwargs": {
      "N": null,
      "alpha": 0.5,
+     "jastrow": "p",
      "pair_propagator": true,
      "potential": "SS24",
+     "pp_node": "image",
      "seed": 948434815
     },
     "key": [
@@ -2508,6 +2741,7 @@
     "kwargs": {
      "N": null,
      "alpha": 0.75,
+     "jastrow": "s",
      "potential": "SS24",
      "seed": 1085725793
     },
@@ -2522,6 +2756,7 @@
     "kwargs": {
      "N": null,
      "alpha": 0.75,
+     "jastrow": "s",
      "potential": "SS24",
      "seed": 1085725793
     },
@@ -2536,8 +2771,10 @@
     "kwargs": {
      "N": null,
      "alpha": 0.75,
+     "jastrow": "p",
      "pair_propagator": true,
      "potential": "SS24",
+     "pp_node": "image",
      "seed": 1085725793
     },
     "key": [
@@ -2551,6 +2788,7 @@
     "kwargs": {
      "N": null,
      "alpha": 1.0,
+     "jastrow": "s",
      "potential": "SS24",
      "seed": 1985426028
     },
@@ -2565,6 +2803,7 @@
     "kwargs": {
      "N": null,
      "alpha": 1.0,
+     "jastrow": "s",
      "potential": "SS24",
      "seed": 1985426028
     },
@@ -2579,8 +2818,10 @@
     "kwargs": {
      "N": null,
      "alpha": 1.0,
+     "jastrow": "p",
      "pair_propagator": true,
      "potential": "SS24",
+     "pp_node": "image",
      "seed": 1985426028
     },
     "key": [
@@ -2594,6 +2835,7 @@
     "kwargs": {
      "N": null,
      "alpha": 1.25,
+     "jastrow": "s",
      "potential": "SS24",
      "seed": 506750632
     },
@@ -2608,6 +2850,7 @@
     "kwargs": {
      "N": null,
      "alpha": 1.25,
+     "jastrow": "s",
      "potential": "SS24",
      "seed": 506750632
     },
@@ -2622,8 +2865,10 @@
     "kwargs": {
      "N": null,
      "alpha": 1.25,
+     "jastrow": "p",
      "pair_propagator": true,
      "potential": "SS24",
+     "pp_node": "image",
      "seed": 506750632
     },
     "key": [
@@ -2637,6 +2882,7 @@
     "kwargs": {
      "N": null,
      "alpha": 1.5,
+     "jastrow": "s",
      "potential": "SS24",
      "seed": 875325894
     },
@@ -2651,6 +2897,7 @@
     "kwargs": {
      "N": null,
      "alpha": 1.5,
+     "jastrow": "s",
      "potential": "SS24",
      "seed": 875325894
     },
@@ -2665,8 +2912,10 @@
     "kwargs": {
      "N": null,
      "alpha": 1.5,
+     "jastrow": "p",
      "pair_propagator": true,
      "potential": "SS24",
+     "pp_node": "image",
      "seed": 875325894
     },
     "key": [
@@ -2680,6 +2929,7 @@
     "kwargs": {
      "N": null,
      "alpha": 1.75,
+     "jastrow": "s",
      "potential": "SS24",
      "seed": 1211124268
     },
@@ -2694,6 +2944,7 @@
     "kwargs": {
      "N": null,
      "alpha": 1.75,
+     "jastrow": "s",
      "potential": "SS24",
      "seed": 1211124268
     },
@@ -2708,8 +2959,10 @@
     "kwargs": {
      "N": null,
      "alpha": 1.75,
+     "jastrow": "p",
      "pair_propagator": true,
      "potential": "SS24",
+     "pp_node": "image",
      "seed": 1211124268
     },
     "key": [
@@ -2723,6 +2976,7 @@
     "kwargs": {
      "N": null,
      "alpha": 2.0,
+     "jastrow": "s",
      "potential": "SS24",
      "seed": 1016376004
     },
@@ -2737,6 +2991,7 @@
     "kwargs": {
      "N": null,
      "alpha": 2.0,
+     "jastrow": "s",
      "potential": "SS24",
      "seed": 1016376004
     },
@@ -2751,8 +3006,10 @@
     "kwargs": {
      "N": null,
      "alpha": 2.0,
+     "jastrow": "p",
      "pair_propagator": true,
      "potential": "SS24",
+     "pp_node": "image",
      "seed": 1016376004
     },
     "key": [
@@ -2766,6 +3023,7 @@
     "kwargs": {
      "N": null,
      "alpha": 2.25,
+     "jastrow": "s",
      "potential": "SS24",
      "seed": 1282147141
     },
@@ -2780,6 +3038,7 @@
     "kwargs": {
      "N": null,
      "alpha": 2.25,
+     "jastrow": "s",
      "potential": "SS24",
      "seed": 1282147141
     },
@@ -2794,8 +3053,10 @@
     "kwargs": {
      "N": null,
      "alpha": 2.25,
+     "jastrow": "p",
      "pair_propagator": true,
      "potential": "SS24",
+     "pp_node": "image",
      "seed": 1282147141
     },
     "key": [
@@ -2809,6 +3070,7 @@
     "kwargs": {
      "N": null,
      "alpha": 2.5,
+     "jastrow": "s",
      "potential": "SS24",
      "seed": 1903500427
     },
@@ -2823,6 +3085,7 @@
     "kwargs": {
      "N": null,
      "alpha": 2.5,
+     "jastrow": "s",
      "potential": "SS24",
      "seed": 1903500427
     },
@@ -2837,8 +3100,10 @@
     "kwargs": {
      "N": null,
      "alpha": 2.5,
+     "jastrow": "p",
      "pair_propagator": true,
      "potential": "SS24",
+     "pp_node": "image",
      "seed": 1903500427
     },
     "key": [
@@ -2852,6 +3117,7 @@
     "kwargs": {
      "N": null,
      "alpha": 2.75,
+     "jastrow": "s",
      "potential": "SS24",
      "seed": 185310358
     },
@@ -2866,6 +3132,7 @@
     "kwargs": {
      "N": null,
      "alpha": 2.75,
+     "jastrow": "s",
      "potential": "SS24",
      "seed": 185310358
     },
@@ -2880,8 +3147,10 @@
     "kwargs": {
      "N": null,
      "alpha": 2.75,
+     "jastrow": "p",
      "pair_propagator": true,
      "potential": "SS24",
+     "pp_node": "image",
      "seed": 185310358
     },
     "key": [
@@ -2895,6 +3164,7 @@
     "kwargs": {
      "N": null,
      "alpha": 3.0,
+     "jastrow": "s",
      "potential": "SS24",
      "seed": 1035650015
     },
@@ -2909,6 +3179,7 @@
     "kwargs": {
      "N": null,
      "alpha": 3.0,
+     "jastrow": "s",
      "potential": "SS24",
      "seed": 1035650015
     },
@@ -2923,8 +3194,10 @@
     "kwargs": {
      "N": null,
      "alpha": 3.0,
+     "jastrow": "p",
      "pair_propagator": true,
      "potential": "SS24",
+     "pp_node": "image",
      "seed": 1035650015
     },
     "key": [
@@ -2938,6 +3211,7 @@
     "kwargs": {
      "N": null,
      "alpha": 3.25,
+     "jastrow": "s",
      "potential": "SS24",
      "seed": 858068018
     },
@@ -2952,6 +3226,7 @@
     "kwargs": {
      "N": null,
      "alpha": 3.25,
+     "jastrow": "s",
      "potential": "SS24",
      "seed": 858068018
     },
@@ -2966,8 +3241,10 @@
     "kwargs": {
      "N": null,
      "alpha": 3.25,
+     "jastrow": "p",
      "pair_propagator": true,
      "potential": "SS24",
+     "pp_node": "image",
      "seed": 858068018
     },
     "key": [
@@ -2981,6 +3258,7 @@
     "kwargs": {
      "N": null,
      "alpha": 3.5,
+     "jastrow": "s",
      "potential": "SS24",
      "seed": 2006035618
     },
@@ -2995,6 +3273,7 @@
     "kwargs": {
      "N": null,
      "alpha": 3.5,
+     "jastrow": "s",
      "potential": "SS24",
      "seed": 2006035618
     },
@@ -3009,8 +3288,10 @@
     "kwargs": {
      "N": null,
      "alpha": 3.5,
+     "jastrow": "p",
      "pair_propagator": true,
      "potential": "SS24",
+     "pp_node": "image",
      "seed": 2006035618
     },
     "key": [
@@ -3024,6 +3305,7 @@
     "kwargs": {
      "N": null,
      "alpha": 3.75,
+     "jastrow": "s",
      "potential": "SS24",
      "seed": 1952061454
     },
@@ -3038,6 +3320,7 @@
     "kwargs": {
      "N": null,
      "alpha": 3.75,
+     "jastrow": "s",
      "potential": "SS24",
      "seed": 1952061454
     },
@@ -3052,8 +3335,10 @@
     "kwargs": {
      "N": null,
      "alpha": 3.75,
+     "jastrow": "p",
      "pair_propagator": true,
      "potential": "SS24",
+     "pp_node": "image",
      "seed": 1952061454
     },
     "key": [
@@ -3067,6 +3352,7 @@
     "kwargs": {
      "N": null,
      "alpha": 4.0,
+     "jastrow": "s",
      "potential": "SS24",
      "seed": 1773386331
     },
@@ -3081,6 +3367,7 @@
     "kwargs": {
      "N": null,
      "alpha": 4.0,
+     "jastrow": "s",
      "potential": "SS24",
      "seed": 1773386331
     },
@@ -3095,8 +3382,10 @@
     "kwargs": {
      "N": null,
      "alpha": 4.0,
+     "jastrow": "p",
      "pair_propagator": true,
      "potential": "SS24",
+     "pp_node": "image",
      "seed": 1773386331
     },
     "key": [
@@ -3142,6 +3431,7 @@
      "include_same_species": true,
      "kFas": 0.375015,
      "pair_propagator": true,
+     "pp_node": "image",
      "seed": 599331229
     },
     "key": [
@@ -3185,6 +3475,7 @@
      "include_same_species": true,
      "kFas": 0.50002,
      "pair_propagator": true,
+     "pp_node": "image",
      "seed": 1986969306
     },
     "key": [
@@ -3228,6 +3519,7 @@
      "include_same_species": true,
      "kFas": 0.625025,
      "pair_propagator": true,
+     "pp_node": "image",
      "seed": 889739863
     },
     "key": [
@@ -3271,6 +3563,7 @@
      "include_same_species": true,
      "kFas": 0.75003,
      "pair_propagator": true,
+     "pp_node": "image",
      "seed": 636065764
     },
     "key": [
@@ -3314,6 +3607,7 @@
      "include_same_species": true,
      "kFas": 0.875035,
      "pair_propagator": true,
+     "pp_node": "image",
      "seed": 684465397
     },
     "key": [
@@ -3357,6 +3651,7 @@
      "include_same_species": true,
      "kFas": 1.00004,
      "pair_propagator": true,
+     "pp_node": "image",
      "seed": 929574170
     },
     "key": [
@@ -3400,6 +3695,7 @@
      "include_same_species": true,
      "kFas": 1.037541,
      "pair_propagator": true,
+     "pp_node": "image",
      "seed": 534127033
     },
     "key": [
@@ -3443,6 +3739,7 @@
      "include_same_species": true,
      "kFas": 1.062542,
      "pair_propagator": true,
+     "pp_node": "image",
      "seed": 1742772125
     },
     "key": [
@@ -3486,6 +3783,7 @@
      "include_same_species": true,
      "kFas": 1.125045,
      "pair_propagator": true,
+     "pp_node": "image",
      "seed": 2033877259
     },
     "key": [
@@ -3529,6 +3827,7 @@
      "include_same_species": false,
      "kFas": 0.125,
      "pair_propagator": true,
+     "pp_node": "image",
      "seed": 837177072
     },
     "key": [
@@ -3572,6 +3871,7 @@
      "include_same_species": false,
      "kFas": 0.25,
      "pair_propagator": true,
+     "pp_node": "image",
      "seed": 788366993
     },
     "key": [
@@ -3615,6 +3915,7 @@
      "include_same_species": false,
      "kFas": 0.4,
      "pair_propagator": true,
+     "pp_node": "image",
      "seed": 1746051915
     },
     "key": [
@@ -3658,6 +3959,7 @@
      "include_same_species": false,
      "kFas": 0.5,
      "pair_propagator": true,
+     "pp_node": "image",
      "seed": 1914662630
     },
     "key": [
@@ -3701,6 +4003,7 @@
      "include_same_species": false,
      "kFas": 0.6,
      "pair_propagator": true,
+     "pp_node": "image",
      "seed": 1129212747
     },
     "key": [
@@ -3744,6 +4047,7 @@
      "include_same_species": false,
      "kFas": 0.65,
      "pair_propagator": true,
+     "pp_node": "image",
      "seed": 1746668723
     },
     "key": [
@@ -3787,6 +4091,7 @@
      "include_same_species": false,
      "kFas": 0.7,
      "pair_propagator": true,
+     "pp_node": "image",
      "seed": 1251122169
     },
     "key": [
@@ -3830,6 +4135,7 @@
      "include_same_species": false,
      "kFas": 0.75,
      "pair_propagator": true,
+     "pp_node": "image",
      "seed": 718763842
     },
     "key": [
@@ -3873,6 +4179,7 @@
      "include_same_species": false,
      "kFas": 0.8,
      "pair_propagator": true,
+     "pp_node": "image",
      "seed": 1464090039
     },
     "key": [
@@ -3916,6 +4223,7 @@
      "include_same_species": false,
      "kFas": 0.85,
      "pair_propagator": true,
+     "pp_node": "image",
      "seed": 1062359750
     },
     "key": [
@@ -3959,6 +4267,7 @@
      "include_same_species": false,
      "kFas": 0.9,
      "pair_propagator": true,
+     "pp_node": "image",
      "seed": 1145042588
     },
     "key": [
@@ -4002,6 +4311,7 @@
      "include_same_species": false,
      "kFas": 1.0,
      "pair_propagator": true,
+     "pp_node": "image",
      "seed": 725267064
     },
     "key": [
@@ -4045,6 +4355,7 @@
      "include_same_species": false,
      "kFas": 1.1,
      "pair_propagator": true,
+     "pp_node": "image",
      "seed": 1020289429
     },
     "key": [
@@ -4063,6 +4374,7 @@
      "kFa": -1.0,
      "model": "av18-1s0",
      "pair_propagator": true,
+     "pp_node": "image",
      "pp_tau_EF": 0.005,
      "seed": 615448512
     },
@@ -4081,6 +4393,7 @@
      "kFa": -2.5,
      "model": "av18-1s0",
      "pair_propagator": true,
+     "pp_node": "image",
      "pp_tau_EF": 0.005,
      "seed": 265072961
     },
@@ -4147,6 +4460,7 @@
      "kFa": -1.0,
      "model": "av4p-av18s",
      "pair_propagator": true,
+     "pp_node": "image",
      "pp_tau_EF": 0.005,
      "seed": 103901261
     },
@@ -4165,6 +4479,7 @@
      "kFa": -2.5,
      "model": "av4p-av18s",
      "pair_propagator": true,
+     "pp_node": "image",
      "pp_tau_EF": 0.005,
      "seed": 1418260825
     },
@@ -4472,6 +4787,7 @@
      "Rs": 1.0,
      "alpha": 0.01,
      "gamma": 0.4,
+     "jastrow": "s",
      "potential": "HS",
      "seed": 1996125581
     },
@@ -4489,8 +4805,10 @@
      "Rs": 1.0,
      "alpha": 0.01,
      "gamma": 0.4,
+     "jastrow": "p",
      "pair_propagator": true,
      "potential": "HS",
+     "pp_node": "image",
      "seed": 1996125581
     },
     "key": [
@@ -4507,6 +4825,7 @@
      "Rs": 1.0,
      "alpha": 0.01,
      "gamma": 0.4666666666666667,
+     "jastrow": "s",
      "potential": "HS",
      "seed": 1137101942
     },
@@ -4524,8 +4843,10 @@
      "Rs": 1.0,
      "alpha": 0.01,
      "gamma": 0.4666666666666667,
+     "jastrow": "p",
      "pair_propagator": true,
      "potential": "HS",
+     "pp_node": "image",
      "seed": 1137101942
     },
     "key": [
@@ -4542,6 +4863,7 @@
      "Rs": 1.0,
      "alpha": 0.01,
      "gamma": 0.5333333333333333,
+     "jastrow": "s",
      "potential": "HS",
      "seed": 1971917208
     },
@@ -4559,8 +4881,10 @@
      "Rs": 1.0,
      "alpha": 0.01,
      "gamma": 0.5333333333333333,
+     "jastrow": "p",
      "pair_propagator": true,
      "potential": "HS",
+     "pp_node": "image",
      "seed": 1971917208
     },
     "key": [
@@ -4577,6 +4901,7 @@
      "Rs": 1.0,
      "alpha": 0.01,
      "gamma": 0.6000000000000001,
+     "jastrow": "s",
      "potential": "HS",
      "seed": 356870732
     },
@@ -4594,8 +4919,10 @@
      "Rs": 1.0,
      "alpha": 0.01,
      "gamma": 0.6000000000000001,
+     "jastrow": "p",
      "pair_propagator": true,
      "potential": "HS",
+     "pp_node": "image",
      "seed": 356870732
     },
     "key": [
@@ -4612,6 +4939,7 @@
      "Rs": 1.0,
      "alpha": 0.01,
      "gamma": 0.6666666666666667,
+     "jastrow": "s",
      "potential": "HS",
      "seed": 1464428341
     },
@@ -4629,8 +4957,10 @@
      "Rs": 1.0,
      "alpha": 0.01,
      "gamma": 0.6666666666666667,
+     "jastrow": "p",
      "pair_propagator": true,
      "potential": "HS",
+     "pp_node": "image",
      "seed": 1464428341
     },
     "key": [
@@ -4647,6 +4977,7 @@
      "Rs": 1.0,
      "alpha": 0.01,
      "gamma": 0.7333333333333334,
+     "jastrow": "s",
      "potential": "HS",
      "seed": 1555183076
     },
@@ -4664,8 +4995,10 @@
      "Rs": 1.0,
      "alpha": 0.01,
      "gamma": 0.7333333333333334,
+     "jastrow": "p",
      "pair_propagator": true,
      "potential": "HS",
+     "pp_node": "image",
      "seed": 1555183076
     },
     "key": [
@@ -4682,6 +5015,7 @@
      "Rs": 1.0,
      "alpha": 0.01,
      "gamma": 0.8,
+     "jastrow": "s",
      "potential": "HS",
      "seed": 1157516264
     },
@@ -4699,8 +5033,10 @@
      "Rs": 1.0,
      "alpha": 0.01,
      "gamma": 0.8,
+     "jastrow": "p",
      "pair_propagator": true,
      "potential": "HS",
+     "pp_node": "image",
      "seed": 1157516264
     },
     "key": [
@@ -4717,6 +5053,7 @@
      "Rs": 1.0,
      "alpha": 0.01,
      "gamma": 0.8666666666666667,
+     "jastrow": "s",
      "potential": "HS",
      "seed": 1792353599
     },
@@ -4734,8 +5071,10 @@
      "Rs": 1.0,
      "alpha": 0.01,
      "gamma": 0.8666666666666667,
+     "jastrow": "p",
      "pair_propagator": true,
      "potential": "HS",
+     "pp_node": "image",
      "seed": 1792353599
     },
     "key": [
@@ -4752,6 +5091,7 @@
      "Rs": 1.0,
      "alpha": 0.01,
      "gamma": 0.9333333333333333,
+     "jastrow": "s",
      "potential": "HS",
      "seed": 836480399
     },
@@ -4769,8 +5109,10 @@
      "Rs": 1.0,
      "alpha": 0.01,
      "gamma": 0.9333333333333333,
+     "jastrow": "p",
      "pair_propagator": true,
      "potential": "HS",
+     "pp_node": "image",
      "seed": 836480399
     },
     "key": [
@@ -4787,6 +5129,7 @@
      "Rs": 1.0,
      "alpha": 0.01,
      "gamma": 1.0,
+     "jastrow": "s",
      "potential": "HS",
      "seed": 821075336
     },
@@ -4804,8 +5147,10 @@
      "Rs": 1.0,
      "alpha": 0.01,
      "gamma": 1.0,
+     "jastrow": "p",
      "pair_propagator": true,
      "potential": "HS",
+     "pp_node": "image",
      "seed": 821075336
     },
     "key": [
@@ -4822,6 +5167,7 @@
      "Rs": 1.0,
      "alpha": 0.05,
      "gamma": 0.4,
+     "jastrow": "s",
      "potential": "HS",
      "seed": 970984058
     },
@@ -4839,8 +5185,10 @@
      "Rs": 1.0,
      "alpha": 0.05,
      "gamma": 0.4,
+     "jastrow": "p",
      "pair_propagator": true,
      "potential": "HS",
+     "pp_node": "image",
      "seed": 970984058
     },
     "key": [
@@ -4857,6 +5205,7 @@
      "Rs": 1.0,
      "alpha": 0.05,
      "gamma": 0.4666666666666667,
+     "jastrow": "s",
      "potential": "HS",
      "seed": 645986915
     },
@@ -4874,8 +5223,10 @@
      "Rs": 1.0,
      "alpha": 0.05,
      "gamma": 0.4666666666666667,
+     "jastrow": "p",
      "pair_propagator": true,
      "potential": "HS",
+     "pp_node": "image",
      "seed": 645986915
     },
     "key": [
@@ -4892,6 +5243,7 @@
      "Rs": 1.0,
      "alpha": 0.05,
      "gamma": 0.5333333333333333,
+     "jastrow": "s",
      "potential": "HS",
      "seed": 434409663
     },
@@ -4909,8 +5261,10 @@
      "Rs": 1.0,
      "alpha": 0.05,
      "gamma": 0.5333333333333333,
+     "jastrow": "p",
      "pair_propagator": true,
      "potential": "HS",
+     "pp_node": "image",
      "seed": 434409663
     },
     "key": [
@@ -4927,6 +5281,7 @@
      "Rs": 1.0,
      "alpha": 0.05,
      "gamma": 0.6000000000000001,
+     "jastrow": "s",
      "potential": "HS",
      "seed": 718360514
     },
@@ -4944,8 +5299,10 @@
      "Rs": 1.0,
      "alpha": 0.05,
      "gamma": 0.6000000000000001,
+     "jastrow": "p",
      "pair_propagator": true,
      "potential": "HS",
+     "pp_node": "image",
      "seed": 718360514
     },
     "key": [
@@ -4962,6 +5319,7 @@
      "Rs": 1.0,
      "alpha": 0.05,
      "gamma": 0.6666666666666667,
+     "jastrow": "s",
      "potential": "HS",
      "seed": 847928486
     },
@@ -4979,8 +5337,10 @@
      "Rs": 1.0,
      "alpha": 0.05,
      "gamma": 0.6666666666666667,
+     "jastrow": "p",
      "pair_propagator": true,
      "potential": "HS",
+     "pp_node": "image",
      "seed": 847928486
     },
     "key": [
@@ -4997,6 +5357,7 @@
      "Rs": 1.0,
      "alpha": 0.05,
      "gamma": 0.7333333333333334,
+     "jastrow": "s",
      "potential": "HS",
      "seed": 1860880084
     },
@@ -5014,8 +5375,10 @@
      "Rs": 1.0,
      "alpha": 0.05,
      "gamma": 0.7333333333333334,
+     "jastrow": "p",
      "pair_propagator": true,
      "potential": "HS",
+     "pp_node": "image",
      "seed": 1860880084
     },
     "key": [
@@ -5032,6 +5395,7 @@
      "Rs": 1.0,
      "alpha": 0.05,
      "gamma": 0.8,
+     "jastrow": "s",
      "potential": "HS",
      "seed": 34935637
     },
@@ -5049,8 +5413,10 @@
      "Rs": 1.0,
      "alpha": 0.05,
      "gamma": 0.8,
+     "jastrow": "p",
      "pair_propagator": true,
      "potential": "HS",
+     "pp_node": "image",
      "seed": 34935637
     },
     "key": [
@@ -5067,6 +5433,7 @@
      "Rs": 1.0,
      "alpha": 0.05,
      "gamma": 0.8666666666666667,
+     "jastrow": "s",
      "potential": "HS",
      "seed": 1588401902
     },
@@ -5084,8 +5451,10 @@
      "Rs": 1.0,
      "alpha": 0.05,
      "gamma": 0.8666666666666667,
+     "jastrow": "p",
      "pair_propagator": true,
      "potential": "HS",
+     "pp_node": "image",
      "seed": 1588401902
     },
     "key": [
@@ -5102,6 +5471,7 @@
      "Rs": 1.0,
      "alpha": 0.05,
      "gamma": 0.9333333333333333,
+     "jastrow": "s",
      "potential": "HS",
      "seed": 1626866479
     },
@@ -5119,8 +5489,10 @@
      "Rs": 1.0,
      "alpha": 0.05,
      "gamma": 0.9333333333333333,
+     "jastrow": "p",
      "pair_propagator": true,
      "potential": "HS",
+     "pp_node": "image",
      "seed": 1626866479
     },
     "key": [
@@ -5137,6 +5509,7 @@
      "Rs": 1.0,
      "alpha": 0.05,
      "gamma": 1.0,
+     "jastrow": "s",
      "potential": "HS",
      "seed": 523881646
     },
@@ -5154,8 +5527,10 @@
      "Rs": 1.0,
      "alpha": 0.05,
      "gamma": 1.0,
+     "jastrow": "p",
      "pair_propagator": true,
      "potential": "HS",
+     "pp_node": "image",
      "seed": 523881646
     },
     "key": [
@@ -5172,6 +5547,7 @@
      "Rs": 1.0,
      "alpha": 0.1,
      "gamma": 0.4,
+     "jastrow": "s",
      "potential": "HS",
      "seed": 1385725206
     },
@@ -5189,8 +5565,10 @@
      "Rs": 1.0,
      "alpha": 0.1,
      "gamma": 0.4,
+     "jastrow": "p",
      "pair_propagator": true,
      "potential": "HS",
+     "pp_node": "image",
      "seed": 1385725206
     },
     "key": [
@@ -5207,6 +5585,7 @@
      "Rs": 1.0,
      "alpha": 0.1,
      "gamma": 0.4666666666666667,
+     "jastrow": "s",
      "potential": "HS",
      "seed": 1742520123
     },
@@ -5224,8 +5603,10 @@
      "Rs": 1.0,
      "alpha": 0.1,
      "gamma": 0.4666666666666667,
+     "jastrow": "p",
      "pair_propagator": true,
      "potential": "HS",
+     "pp_node": "image",
      "seed": 1742520123
     },
     "key": [
@@ -5242,6 +5623,7 @@
      "Rs": 1.0,
      "alpha": 0.1,
      "gamma": 0.5333333333333333,
+     "jastrow": "s",
      "potential": "HS",
      "seed": 1386041171
     },
@@ -5259,8 +5641,10 @@
      "Rs": 1.0,
      "alpha": 0.1,
      "gamma": 0.5333333333333333,
+     "jastrow": "p",
      "pair_propagator": true,
      "potential": "HS",
+     "pp_node": "image",
      "seed": 1386041171
     },
     "key": [
@@ -5277,6 +5661,7 @@
      "Rs": 1.0,
      "alpha": 0.1,
      "gamma": 0.6000000000000001,
+     "jastrow": "s",
      "potential": "HS",
      "seed": 1036037128
     },
@@ -5294,8 +5679,10 @@
      "Rs": 1.0,
      "alpha": 0.1,
      "gamma": 0.6000000000000001,
+     "jastrow": "p",
      "pair_propagator": true,
      "potential": "HS",
+     "pp_node": "image",
      "seed": 1036037128
     },
     "key": [
@@ -5312,6 +5699,7 @@
      "Rs": 1.0,
      "alpha": 0.1,
      "gamma": 0.6666666666666667,
+     "jastrow": "s",
      "potential": "HS",
      "seed": 1429345939
     },
@@ -5329,8 +5717,10 @@
      "Rs": 1.0,
      "alpha": 0.1,
      "gamma": 0.6666666666666667,
+     "jastrow": "p",
      "pair_propagator": true,
      "potential": "HS",
+     "pp_node": "image",
      "seed": 1429345939
     },
     "key": [
@@ -5347,6 +5737,7 @@
      "Rs": 1.0,
      "alpha": 0.1,
      "gamma": 0.7333333333333334,
+     "jastrow": "s",
      "potential": "HS",
      "seed": 1072380090
     },
@@ -5364,8 +5755,10 @@
      "Rs": 1.0,
      "alpha": 0.1,
      "gamma": 0.7333333333333334,
+     "jastrow": "p",
      "pair_propagator": true,
      "potential": "HS",
+     "pp_node": "image",
      "seed": 1072380090
     },
     "key": [
@@ -5382,6 +5775,7 @@
      "Rs": 1.0,
      "alpha": 0.1,
      "gamma": 0.8,
+     "jastrow": "s",
      "potential": "HS",
      "seed": 358221417
     },
@@ -5399,8 +5793,10 @@
      "Rs": 1.0,
      "alpha": 0.1,
      "gamma": 0.8,
+     "jastrow": "p",
      "pair_propagator": true,
      "potential": "HS",
+     "pp_node": "image",
      "seed": 358221417
     },
     "key": [
@@ -5417,6 +5813,7 @@
      "Rs": 1.0,
      "alpha": 0.1,
      "gamma": 0.8666666666666667,
+     "jastrow": "s",
      "potential": "HS",
      "seed": 2098053707
     },
@@ -5434,8 +5831,10 @@
      "Rs": 1.0,
      "alpha": 0.1,
      "gamma": 0.8666666666666667,
+     "jastrow": "p",
      "pair_propagator": true,
      "potential": "HS",
+     "pp_node": "image",
      "seed": 2098053707
     },
     "key": [
@@ -5452,6 +5851,7 @@
      "Rs": 1.0,
      "alpha": 0.1,
      "gamma": 0.9333333333333333,
+     "jastrow": "s",
      "potential": "HS",
      "seed": 1807461237
     },
@@ -5469,8 +5869,10 @@
      "Rs": 1.0,
      "alpha": 0.1,
      "gamma": 0.9333333333333333,
+     "jastrow": "p",
      "pair_propagator": true,
      "potential": "HS",
+     "pp_node": "image",
      "seed": 1807461237
     },
     "key": [
@@ -5487,6 +5889,7 @@
      "Rs": 1.0,
      "alpha": 0.1,
      "gamma": 1.0,
+     "jastrow": "s",
      "potential": "HS",
      "seed": 1797983084
     },
@@ -5504,8 +5907,10 @@
      "Rs": 1.0,
      "alpha": 0.1,
      "gamma": 1.0,
+     "jastrow": "p",
      "pair_propagator": true,
      "potential": "HS",
+     "pp_node": "image",
      "seed": 1797983084
     },
     "key": [
@@ -5524,6 +5929,7 @@
      "Rs": 1.0,
      "alpha": 0.01,
      "gamma": 1.0,
+     "jastrow": "s",
      "potential": "HS",
      "seed": 821075336
     },
@@ -5541,8 +5947,10 @@
      "Rs": 1.0,
      "alpha": 0.01,
      "gamma": 1.0,
+     "jastrow": "p",
      "pair_propagator": true,
      "potential": "HS",
+     "pp_node": "image",
      "seed": 821075336
     },
     "key": [
@@ -5559,6 +5967,7 @@
      "Rs": 1.0,
      "alpha": 0.016681005372000592,
      "gamma": 1.0,
+     "jastrow": "s",
      "potential": "HS",
      "seed": 1273148564
     },
@@ -5576,8 +5985,10 @@
      "Rs": 1.0,
      "alpha": 0.016681005372000592,
      "gamma": 1.0,
+     "jastrow": "p",
      "pair_propagator": true,
      "potential": "HS",
+     "pp_node": "image",
      "seed": 1273148564
     },
     "key": [
@@ -5594,6 +6005,7 @@
      "Rs": 1.0,
      "alpha": 0.027825594022071243,
      "gamma": 1.0,
+     "jastrow": "s",
      "potential": "HS",
      "seed": 1885080099
     },
@@ -5611,8 +6023,10 @@
      "Rs": 1.0,
      "alpha": 0.027825594022071243,
      "gamma": 1.0,
+     "jastrow": "p",
      "pair_propagator": true,
      "potential": "HS",
+     "pp_node": "image",
      "seed": 1885080099
     },
     "key": [
@@ -5629,6 +6043,7 @@
      "Rs": 1.0,
      "alpha": 0.046415888336127774,
      "gamma": 1.0,
+     "jastrow": "s",
      "potential": "HS",
      "seed": 22783405
     },
@@ -5646,8 +6061,10 @@
      "Rs": 1.0,
      "alpha": 0.046415888336127774,
      "gamma": 1.0,
+     "jastrow": "p",
      "pair_propagator": true,
      "potential": "HS",
+     "pp_node": "image",
      "seed": 22783405
     },
     "key": [
@@ -5664,6 +6081,7 @@
      "Rs": 1.0,
      "alpha": 0.0774263682681127,
      "gamma": 1.0,
+     "jastrow": "s",
      "potential": "HS",
      "seed": 1040662068
     },
@@ -5681,8 +6099,10 @@
      "Rs": 1.0,
      "alpha": 0.0774263682681127,
      "gamma": 1.0,
+     "jastrow": "p",
      "pair_propagator": true,
      "potential": "HS",
+     "pp_node": "image",
      "seed": 1040662068
     },
     "key": [
@@ -5699,6 +6119,7 @@
      "Rs": 1.0,
      "alpha": 0.1291549665014884,
      "gamma": 1.0,
+     "jastrow": "s",
      "potential": "HS",
      "seed": 1469234650
     },
@@ -5716,8 +6137,10 @@
      "Rs": 1.0,
      "alpha": 0.1291549665014884,
      "gamma": 1.0,
+     "jastrow": "p",
      "pair_propagator": true,
      "potential": "HS",
+     "pp_node": "image",
      "seed": 1469234650
     },
     "key": [
@@ -5734,6 +6157,7 @@
      "Rs": 1.0,
      "alpha": 0.21544346900318834,
      "gamma": 1.0,
+     "jastrow": "s",
      "potential": "HS",
      "seed": 540960672
     },
@@ -5751,8 +6175,10 @@
      "Rs": 1.0,
      "alpha": 0.21544346900318834,
      "gamma": 1.0,
+     "jastrow": "p",
      "pair_propagator": true,
      "potential": "HS",
+     "pp_node": "image",
      "seed": 540960672
     },
     "key": [
@@ -5769,6 +6195,7 @@
      "Rs": 1.0,
      "alpha": 0.3593813663804626,
      "gamma": 1.0,
+     "jastrow": "s",
      "potential": "HS",
      "seed": 1274710955
     },
@@ -5786,8 +6213,10 @@
      "Rs": 1.0,
      "alpha": 0.3593813663804626,
      "gamma": 1.0,
+     "jastrow": "p",
      "pair_propagator": true,
      "potential": "HS",
+     "pp_node": "image",
      "seed": 1274710955
     },
     "key": [
@@ -5804,6 +6233,7 @@
      "Rs": 1.0,
      "alpha": 0.5994842503189409,
      "gamma": 1.0,
+     "jastrow": "s",
      "potential": "HS",
      "seed": 2037595895
     },
@@ -5821,8 +6251,10 @@
      "Rs": 1.0,
      "alpha": 0.5994842503189409,
      "gamma": 1.0,
+     "jastrow": "p",
      "pair_propagator": true,
      "potential": "HS",
+     "pp_node": "image",
      "seed": 2037595895
     },
     "key": [
@@ -5839,6 +6271,7 @@
      "Rs": 1.0,
      "alpha": 1.0,
      "gamma": 1.0,
+     "jastrow": "s",
      "potential": "HS",
      "seed": 885674117
     },
@@ -5856,8 +6289,10 @@
      "Rs": 1.0,
      "alpha": 1.0,
      "gamma": 1.0,
+     "jastrow": "p",
      "pair_propagator": true,
      "potential": "HS",
+     "pp_node": "image",
      "seed": 885674117
     },
     "key": [
@@ -5874,6 +6309,7 @@
      "Rs": 1.0,
      "alpha": 0.01,
      "gamma": 3.0,
+     "jastrow": "s",
      "potential": "HS",
      "seed": 1720088572
     },
@@ -5891,8 +6327,10 @@
      "Rs": 1.0,
      "alpha": 0.01,
      "gamma": 3.0,
+     "jastrow": "p",
      "pair_propagator": true,
      "potential": "HS",
+     "pp_node": "image",
      "seed": 1720088572
     },
     "key": [
@@ -5909,6 +6347,7 @@
      "Rs": 1.0,
      "alpha": 0.016681005372000592,
      "gamma": 3.0,
+     "jastrow": "s",
      "potential": "HS",
      "seed": 1809509103
     },
@@ -5926,8 +6365,10 @@
      "Rs": 1.0,
      "alpha": 0.016681005372000592,
      "gamma": 3.0,
+     "jastrow": "p",
      "pair_propagator": true,
      "potential": "HS",
+     "pp_node": "image",
      "seed": 1809509103
     },
     "key": [
@@ -5944,6 +6385,7 @@
      "Rs": 1.0,
      "alpha": 0.027825594022071243,
      "gamma": 3.0,
+     "jastrow": "s",
      "potential": "HS",
      "seed": 364144352
     },
@@ -5961,8 +6403,10 @@
      "Rs": 1.0,
      "alpha": 0.027825594022071243,
      "gamma": 3.0,
+     "jastrow": "p",
      "pair_propagator": true,
      "potential": "HS",
+     "pp_node": "image",
      "seed": 364144352
     },
     "key": [
@@ -5979,6 +6423,7 @@
      "Rs": 1.0,
      "alpha": 0.046415888336127774,
      "gamma": 3.0,
+     "jastrow": "s",
      "potential": "HS",
      "seed": 1147826957
     },
@@ -5996,8 +6441,10 @@
      "Rs": 1.0,
      "alpha": 0.046415888336127774,
      "gamma": 3.0,
+     "jastrow": "p",
      "pair_propagator": true,
      "potential": "HS",
+     "pp_node": "image",
      "seed": 1147826957
     },
     "key": [
@@ -6014,6 +6461,7 @@
      "Rs": 1.0,
      "alpha": 0.0774263682681127,
      "gamma": 3.0,
+     "jastrow": "s",
      "potential": "HS",
      "seed": 33238814
     },
@@ -6031,8 +6479,10 @@
      "Rs": 1.0,
      "alpha": 0.0774263682681127,
      "gamma": 3.0,
+     "jastrow": "p",
      "pair_propagator": true,
      "potential": "HS",
+     "pp_node": "image",
      "seed": 33238814
     },
     "key": [
@@ -6049,6 +6499,7 @@
      "Rs": 1.0,
      "alpha": 0.1291549665014884,
      "gamma": 3.0,
+     "jastrow": "s",
      "potential": "HS",
      "seed": 407675298
     },
@@ -6066,8 +6517,10 @@
      "Rs": 1.0,
      "alpha": 0.1291549665014884,
      "gamma": 3.0,
+     "jastrow": "p",
      "pair_propagator": true,
      "potential": "HS",
+     "pp_node": "image",
      "seed": 407675298
     },
     "key": [
@@ -6084,6 +6537,7 @@
      "Rs": 1.0,
      "alpha": 0.21544346900318834,
      "gamma": 3.0,
+     "jastrow": "s",
      "potential": "HS",
      "seed": 1921694377
     },
@@ -6101,8 +6555,10 @@
      "Rs": 1.0,
      "alpha": 0.21544346900318834,
      "gamma": 3.0,
+     "jastrow": "p",
      "pair_propagator": true,
      "potential": "HS",
+     "pp_node": "image",
      "seed": 1921694377
     },
     "key": [
@@ -6119,6 +6575,7 @@
      "Rs": 1.0,
      "alpha": 0.3593813663804626,
      "gamma": 3.0,
+     "jastrow": "s",
      "potential": "HS",
      "seed": 798042921
     },
@@ -6136,8 +6593,10 @@
      "Rs": 1.0,
      "alpha": 0.3593813663804626,
      "gamma": 3.0,
+     "jastrow": "p",
      "pair_propagator": true,
      "potential": "HS",
+     "pp_node": "image",
      "seed": 798042921
     },
     "key": [
@@ -6154,6 +6613,7 @@
      "Rs": 1.0,
      "alpha": 0.5994842503189409,
      "gamma": 3.0,
+     "jastrow": "s",
      "potential": "HS",
      "seed": 2111381537
     },
@@ -6171,8 +6631,10 @@
      "Rs": 1.0,
      "alpha": 0.5994842503189409,
      "gamma": 3.0,
+     "jastrow": "p",
      "pair_propagator": true,
      "potential": "HS",
+     "pp_node": "image",
      "seed": 2111381537
     },
     "key": [
@@ -6189,6 +6651,7 @@
      "Rs": 1.0,
      "alpha": 1.0,
      "gamma": 3.0,
+     "jastrow": "s",
      "potential": "HS",
      "seed": 893363191
     },
@@ -6206,8 +6669,10 @@
      "Rs": 1.0,
      "alpha": 1.0,
      "gamma": 3.0,
+     "jastrow": "p",
      "pair_propagator": true,
      "potential": "HS",
+     "pp_node": "image",
      "seed": 893363191
     },
     "key": [
@@ -6226,6 +6691,7 @@
      "Rs": 1.0,
      "alpha": 0.1,
      "gamma": 0.43,
+     "jastrow": "s",
      "potential": "HS",
      "seed": 1848176462
     },
@@ -6243,8 +6709,10 @@
      "Rs": 1.0,
      "alpha": 0.1,
      "gamma": 0.43,
+     "jastrow": "p",
      "pair_propagator": true,
      "potential": "HS",
+     "pp_node": "image",
      "seed": 1848176462
     },
     "key": [
@@ -6261,6 +6729,7 @@
      "Rs": 1.0,
      "alpha": 0.1,
      "gamma": 0.45166666666666666,
+     "jastrow": "s",
      "potential": "HS",
      "seed": 140467150
     },
@@ -6278,8 +6747,10 @@
      "Rs": 1.0,
      "alpha": 0.1,
      "gamma": 0.45166666666666666,
+     "jastrow": "p",
      "pair_propagator": true,
      "potential": "HS",
+     "pp_node": "image",
      "seed": 140467150
     },
     "key": [
@@ -6296,6 +6767,7 @@
      "Rs": 1.0,
      "alpha": 0.1,
      "gamma": 0.47333333333333333,
+     "jastrow": "s",
      "potential": "HS",
      "seed": 1313126809
     },
@@ -6313,8 +6785,10 @@
      "Rs": 1.0,
      "alpha": 0.1,
      "gamma": 0.47333333333333333,
+     "jastrow": "p",
      "pair_propagator": true,
      "potential": "HS",
+     "pp_node": "image",
      "seed": 1313126809
     },
     "key": [
@@ -6331,6 +6805,7 @@
      "Rs": 1.0,
      "alpha": 0.1,
      "gamma": 0.495,
+     "jastrow": "s",
      "potential": "HS",
      "seed": 165781617
     },
@@ -6348,8 +6823,10 @@
      "Rs": 1.0,
      "alpha": 0.1,
      "gamma": 0.495,
+     "jastrow": "p",
      "pair_propagator": true,
      "potential": "HS",
+     "pp_node": "image",
      "seed": 165781617
     },
     "key": [
@@ -6366,6 +6843,7 @@
      "Rs": 1.0,
      "alpha": 0.1,
      "gamma": 0.5166666666666667,
+     "jastrow": "s",
      "potential": "HS",
      "seed": 294378678
     },
@@ -6383,8 +6861,10 @@
      "Rs": 1.0,
      "alpha": 0.1,
      "gamma": 0.5166666666666667,
+     "jastrow": "p",
      "pair_propagator": true,
      "potential": "HS",
+     "pp_node": "image",
      "seed": 294378678
     },
     "key": [
@@ -6401,6 +6881,7 @@
      "Rs": 1.0,
      "alpha": 0.1,
      "gamma": 0.5383333333333333,
+     "jastrow": "s",
      "potential": "HS",
      "seed": 1225972751
     },
@@ -6418,8 +6899,10 @@
      "Rs": 1.0,
      "alpha": 0.1,
      "gamma": 0.5383333333333333,
+     "jastrow": "p",
      "pair_propagator": true,
      "potential": "HS",
+     "pp_node": "image",
      "seed": 1225972751
     },
     "key": [
@@ -6436,6 +6919,7 @@
      "Rs": 1.0,
      "alpha": 0.1,
      "gamma": 0.56,
+     "jastrow": "s",
      "potential": "HS",
      "seed": 695432856
     },
@@ -6453,8 +6937,10 @@
      "Rs": 1.0,
      "alpha": 0.1,
      "gamma": 0.56,
+     "jastrow": "p",
      "pair_propagator": true,
      "potential": "HS",
+     "pp_node": "image",
      "seed": 695432856
     },
     "key": [

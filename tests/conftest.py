@@ -28,14 +28,23 @@ import pytest  # noqa: E402
 
 # directories whose listing the suite must leave unchanged
 GUARDED_DIRS = ("", "data", "docs", "plots", "tests")
+PACKAGE_DIR = "qmc"     # guarded with every directory below it
 IGNORED_NAMES = {"__pycache__", ".pytest_cache", ".claude", ".git"}   # .claude: the app's worktrees
+
+
+def _guarded_dirs():
+    out = list(GUARDED_DIRS)
+    for d, subs, _ in os.walk(os.path.join(PROJECT_DIR, PACKAGE_DIR)):
+        subs[:] = sorted(s for s in subs if s not in IGNORED_NAMES)
+        out.append(os.path.relpath(d, PROJECT_DIR))
+    return out
 
 
 def _listing():
     """name -> (size, mtime) of every entry in the guarded directories, so a
     rewritten cache counts as a change, not only a new file."""
     out = {}
-    for sub in GUARDED_DIRS:
+    for sub in _guarded_dirs():
         d = os.path.join(PROJECT_DIR, sub)
         if os.path.isdir(d):
             entries = {}

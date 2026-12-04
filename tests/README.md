@@ -9,15 +9,18 @@ python -B -m pytest tests --runexamples        # + the worked examples (~30 min)
 python -B -m pytest tests --runslow --golden=stat   # golden runs against the many-seed spread
 ```
 
-The suite is written so that it survives the engine rework. Test bodies use only public
-API (drivers, scattering, theory, records, plots) and `adapter.py`, which is the one file
-that touches internals (samplers, local-energy kernels, walkers, the sweep runner). After
-the rework, re-point `adapter.py` and leave the tests unchanged.
+Test bodies use public API (drivers, scattering, theory, records, plots) and
+`adapter.py`, the one file that reaches into the engine: it builds each test trial function
+from the `qmc` primitives, runs short walks on it and lists the gases' frames and figure
+wrappers. `test_engine.py` and `test_methods.py` test the engine's protocols and methods
+directly.
 
 ## What is tested
 
 | file | layer | what |
 |---|---|---|
+| `test_engine.py` | contract | every protocol (geometry, orbitals, potentials, pair functions, antisymmetric parts, Jastrows, trials, system) over the examples of every implementation; exchange ratios; observables |
+| `test_methods.py` | methods | VMC against an exact two-body problem; SR's step, gradient and bookkeeping; DMC exact for a nodeless two-body problem; the pair-product step's cell guard |
 | `test_scattering.py` | physics | every potential's a, r_e, v, R against closed forms, published values and independent integration |
 | `test_theory.py` | physics | the theory curves' coefficients and limits (Lee–Yang, Huang–Yang, Ding–Zhang, slab → bulk) |
 | `test_wavefunctions.py` | physics | E_L and drift of every trial function against finite differences of ln Ψ_T; antisymmetry, translation, periodicity; incremental updates; pair-function boundary conditions |
@@ -35,12 +38,13 @@ switched off.
 ## Golden modes
 
 - `--golden=exact` (default) expects the reference numbers to roundoff. It holds while
-  the engine's arithmetic and random streams are unchanged, e.g. through the package
-  split. It skips when numpy, scipy or Python differ from the versions in the reference.
+  the engine's arithmetic and random streams are unchanged. It skips when numpy, scipy or
+  Python differ from the versions in the reference, and when the references were not made
+  by this engine (`exact_made.engine` in `golden.json`).
 - `--golden=stat` compares a run at the test seed (1) with the spread of the same tiny run
   over reference seeds 1000, 1001, …. The tolerance is 4.5σ, or the reference's observed
-  range widened by 25 %, whichever is wider. Use it once the engine legitimately changes
-  the random streams (batched walkers).
+  range widened by 25 %, whichever is wider. It validates an engine that legitimately
+  changes the random streams.
 
 `reference/tasks.json` lists the tasks each figure wrapper queues on an empty cache:
 function, arguments, seed and key. A restructure that keeps these lists unchanged runs

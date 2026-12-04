@@ -85,16 +85,16 @@ def test_slab_density_limits():
     """rho(K, Lz): K^2/(4 pi Lz) with one band, K^3/(6 pi^2) as Lz -> infinity."""
     K = 1.3
     Lz = 0.9 * 2 * np.pi / K
-    assert slab._rho_periodic_at(K, Lz) == pytest.approx(K**2 / (4 * np.pi * Lz), rel=1e-14)
+    assert slab._rho_at(K, Lz) == pytest.approx(K**2 / (4 * np.pi * Lz), rel=1e-14)
     Lz = (400.5) * 2 * np.pi / K
-    assert slab._rho_periodic_at(K, Lz) == pytest.approx(K**3 / (6 * np.pi**2), rel=1e-4)
+    assert slab._rho_at(K, Lz) == pytest.approx(K**3 / (6 * np.pi**2), rel=1e-4)
 
 
 def test_slab_mean_field_reaches_bulk():
     """Thick slab: c1 -> 6/(5 pi) and the range coefficient -> -9/(35 pi zeta)."""
     kF = 0.8
     v, R = core.pwave_parameters("HS")
-    c = slab.theory_coefficients_q2d_periodic(kF, 2 * np.pi * 300.5 / kF, "HS")
+    c = slab.theory_coefficients_q2d(kF, 2 * np.pi * 300.5 / kF, "HS")
     assert c["c1"] == pytest.approx(6 / (5 * np.pi), rel=1e-4)
     assert c["c2_range"] == pytest.approx(-9 / (35 * np.pi * kF * R), rel=1e-4)
 
@@ -112,7 +112,7 @@ def test_slab_single_band_second_order():
                       + 1 / (2 * np.pi)**2 * ((187 - 120 * np.log(2)
                                                + 120 * np.log(2 * np.pi * gamma)) / 128
                                               - 5 * np.pi / 16 * gamma / zeta) * a**2 / gamma**2)
-        assert slab.eps_bmf2_q2d_periodic(kF, Lz, "SS12") == pytest.approx(expect, rel=1e-12)
+        assert slab.eps_bmf2_q2d(kF, Lz, "SS12") == pytest.approx(expect, rel=1e-12)
         mf = 2 * (3 / (8 * np.pi) * a / gamma - 5 / (64 * np.pi) * a**2 / (gamma * zeta))
         assert slab.eps_mf_range_q2d(kF, Lz, "SS12") == pytest.approx(mf, rel=1e-12)
 
@@ -121,10 +121,10 @@ def test_slab_theory_bands():
     """Below gamma = 1 the mean-field band is the known rest of c2 exactly; above
     it the single-band domain error appears."""
     kF = 0.7
-    b = slab.theory_bands_q2d_periodic(kF, 2 * np.pi * 0.6 / kF, "HS")
+    b = slab.theory_bands_q2d(kF, 2 * np.pi * 0.6 / kF, "HS")
     assert b["domain"] == 0.0
     assert abs(b["mf_range"] - b["bmf2"]) == pytest.approx(b["sigma_mf_range"], rel=1e-12)
-    b = slab.theory_bands_q2d_periodic(kF, 2 * np.pi * 1.6 / kF, "HS")
+    b = slab.theory_bands_q2d(kF, 2 * np.pi * 1.6 / kF, "HS")
     assert b["domain"] > 0
 
 

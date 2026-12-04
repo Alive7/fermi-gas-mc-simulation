@@ -34,8 +34,8 @@ matplotlib.use("Agg")
 import numpy as np  # noqa: E402
 
 import adapter as A  # noqa: E402
-import qmc_polarized_fermi_gas as core  # noqa: E402
-from test_golden import environment  # noqa: E402
+import qmc.sweep as sweeps  # noqa: E402
+from test_golden import EXACT_ENGINE, environment  # noqa: E402
 
 REF_DIR = os.path.join(TESTS_DIR, "reference")
 GOLDEN = os.path.join(REF_DIR, "golden.json")
@@ -51,8 +51,8 @@ def provenance():
         except Exception:
             return None
     # tracked modules edited since the commit (the tests themselves may be untracked)
-    dirty = git("status", "--porcelain", "--untracked-files=no", "--", "qmc_*.py")
-    return dict(commit=git("rev-parse", "HEAD"), modules_modified=bool(dirty),
+    dirty = git("status", "--porcelain", "--untracked-files=no", "--", "qmc_*.py", "qmc")
+    return dict(commit=git("rev-parse", "HEAD"), modules_modified=bool(dirty), engine=EXACT_ENGINE,
                 date=datetime.datetime.now().isoformat(timespec="seconds"), **environment())
 
 
@@ -108,9 +108,9 @@ def make_stat(seeds_vmc, seeds_dmc, workers):
         n = seeds_vmc if method == "vmc" else seeds_dmc
         for k in range(n):
             seed = STAT_SEED0 + k
-            tasks.append(core.SweepTask(
+            tasks.append(sweeps.SweepTask(
                 A.run_golden_case, dict(name=name, seed=seed), key=(name, seed),
-                cost_hint=core.cost_hint(method, 14),
+                cost_hint=sweeps.cost_hint(method, 14),
                 on_result=lambda r, name=name: fold(name, r),
                 on_skip=lambda e, name=name: failures.__setitem__(name, failures[name] + 1)))
 
@@ -136,7 +136,7 @@ def make_stat(seeds_vmc, seeds_dmc, workers):
         print(f"  stat: {done}/{len(tasks)} runs", flush=True)
 
     print(f"  stat: {len(tasks)} runs on {workers} workers", flush=True)
-    core.run_sweep_tasks(tasks, [], save, parallel=workers, verbose=False)
+    sweeps.run_sweep_tasks(tasks, [], save, parallel=workers, verbose=False)
     save()
 
 

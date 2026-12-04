@@ -1,6 +1,8 @@
 """Problems with exact answers, run through the engine's own samplers and
-DMC: the free determinant, an isolated LOCV pair, and two particles with a
-Poschl-Teller attraction in a periodic box (nodeless, so DMC is exact)."""
+DMC: the free determinant, an isolated LOCV pair, two particles with a
+Poschl-Teller attraction in a periodic box (nodeless, so DMC is exact), and two
+identical fermions with a repulsive core whose determinant has the exact node
+(so fixed-node DMC is exact, and the pair sits on its own node at contact)."""
 import numpy as np
 import pytest
 
@@ -80,3 +82,36 @@ def test_two_body_pair_product_dmc_is_exact(two_body_exact):
     E, err = A.dmc_energy(t, tau=0.08, n_walkers=100, n_equil=40, n_prod=300, seed=8,
                           pair_product=True)
     assert abs(E - two_body_exact) < 4 * err + 2e-3, (E, err, two_body_exact)
+
+
+# two identical fermions, Gaussian core V0 exp(-(r/b)^2), orbitals 1 and cos(2 pi x/L)
+SAME_SPIN = dict(L=8.0, V0=400.0, b=0.5)
+
+
+@pytest.fixture(scope="module")
+def same_spin_exact():
+    return A.same_spin_pair_ground_state(**SAME_SPIN)
+
+
+def test_same_spin_reference_is_converged(same_spin_exact):
+    """The sine x plane-wave reference: converged in the grid, and above the
+    free energy (2 pi/L)^2/2 by the pair's p-wave shift (~24 pi^3 v/L^5)."""
+    assert A.same_spin_pair_ground_state(**SAME_SPIN, n_grid=40) == pytest.approx(
+        same_spin_exact, abs=1e-7)
+    assert 0.004 < same_spin_exact - (2 * np.pi / SAME_SPIN["L"]) ** 2 / 2 < 0.005
+
+
+@pytest.mark.slow
+def test_same_spin_pair_product_node_treatments(same_spin_exact):
+    """At sqrt(tau) = 2b the pair crosses its nodal plane and comes back within
+    one step. Killing only on a sign change misses those paths and comes out
+    high (by ~10% of the interaction energy); the image factor (the exact
+    half-space propagator with the core) and the planar crossing weight are
+    exact here."""
+    t = A.same_spin_pair(**SAME_SPIN, d=3.0, seed=6)
+    run = dict(tau=1.0, n_walkers=200, n_equil=50, n_prod=800, seed=9, pair_product=True)
+    for node in ("image", "planar"):
+        E, err = A.dmc_energy(t, node=node, **run)
+        assert abs(E - same_spin_exact) < 4 * err + 5e-5, (node, E, err, same_spin_exact)
+    E, err = A.dmc_energy(t, node="kill", **run)
+    assert E - same_spin_exact > max(4 * err, 2e-4), (E, err, same_spin_exact)

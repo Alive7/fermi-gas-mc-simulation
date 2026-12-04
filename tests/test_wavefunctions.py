@@ -191,6 +191,45 @@ def test_soft_sphere_jastrow_tends_to_hard_sphere():
     assert err[400.0] < 5e-3 and err[400.0] < 0.35 * err[100.0]
 
 
+@pytest.mark.parametrize("K0,Rbar", [(None, 2.5), (None, 9.0), (2.0, 2.5), (0.3, 1.8)])
+def test_pwave_sphere_jastrow_pair_energy(K0, Rbar):
+    """A pair whose determinant is linear in r, psi = (r.a) f(r): -lap psi/psi
+    + v = -(f'' + 4f'/r)/f + v = k^2 everywhere inside Rbar, interior included;
+    f healed and continuous at Rs. (Near a hard core u'' + u'^2 cancels terms of
+    order (r - Rs)^-2, hence the start 1e-3 from contact.)"""
+    from qmc.pairfunctions import PWaveSphereJastrow
+    from qmc.potentials import HardSphere, SoftSphere
+    J = PWaveSphereJastrow(1.0, K0, Rbar)
+    V = HardSphere(1.0) if K0 is None else SoftSphere(1.0, K0)
+    lo = 1.0 + 1e-3 if K0 is None else 1e-3
+    r = np.concatenate([np.linspace(lo, 0.999, 30), np.linspace(1.001, Rbar * 0.999, 40)])
+    r = r[r > lo - 1e-12]
+    u, up, upp = J.u_derivs(r)
+    EL = -(upp + up**2 + 4 * up / r) + np.where(r > 1.0, 0.0, V(np.minimum(r, 0.999)))
+    np.testing.assert_allclose(EL, J.k**2, rtol=1e-6, atol=1e-12)
+    u, up, _ = J.u_derivs(np.array([Rbar * (1 - 1e-9), Rbar]))
+    assert np.all(np.abs(u) < 1e-8) and np.all(np.abs(up) < 1e-6)
+    if K0 is not None:
+        a, b = J.u_derivs(np.array([1 - 1e-9])), J.u_derivs(np.array([1 + 1e-9]))
+        assert a[0][0] == pytest.approx(b[0][0], abs=1e-7) and a[1][0] == pytest.approx(b[1][0], rel=1e-6)
+
+
+def test_pwave_sphere_jastrow_limits():
+    """Rbar -> infinity: f -> 1 - 3v/r^3 (the zero-energy p-wave solution, v
+    the scattering volume) and k^2 -> 45 v/Rbar^5; K0 -> infinity: the hard sphere."""
+    from qmc.pairfunctions import PWaveSphereJastrow
+    from qmc.potentials import resolve_potential
+    r = np.array([1.5, 2.0, 4.0, 8.0])
+    for name in ("HS", "SS12"):
+        K0, v, _ = resolve_potential(name)
+        J = PWaveSphereJastrow(1.0, K0, 400.0)
+        np.testing.assert_allclose(np.exp(J.u(r)), 1 - 3 * v / r**3, atol=2e-7)
+        assert J.k**2 * 400.0**5 / v == pytest.approx(45.0, rel=1e-4)
+    hs = PWaveSphereJastrow(1.0, None, 2.5)
+    near = np.linspace(1.2, 2.4, 7)
+    assert np.max(np.abs(PWaveSphereJastrow(1.0, 400.0, 2.5).u(near) - hs.u(near))) < 1e-2
+
+
 @pytest.mark.parametrize("v0", [0.6, 1.0, 1.8])
 def test_locv_jastrow(v0):
     """LOCV: the lowest eigenfunction of the pair problem inside d, nodeless,

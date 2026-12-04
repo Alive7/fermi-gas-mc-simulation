@@ -78,13 +78,19 @@ def test_polarized_dmc():
     assert max(r2["tau_list"]) < max(r["tau_list"])
 
 
-@pytest.mark.parametrize("pot", ["HS", "SS12"])
-def test_polarized_pair_product(pot):
+@pytest.mark.parametrize("pot, node", [("HS", "kill"), ("SS12", "kill"), ("HS", "image"),
+                                       ("SS12", "image")])
+def test_polarized_pair_product(pot, node):
     """pair_propagator=True: tau_max = pp_tau_EF / E_F, the odd-wave pair
-    propagators of the spheres."""
-    r = q.run_dmc(pot, 0.1, N=7, seed=3, pair_propagator=True, pp_tau_EF=0.01,
+    propagators of the spheres, the p-wave Jastrow, and the node treatment the
+    record carries."""
+    r = q.run_dmc(pot, 0.1, N=7, seed=3, pair_propagator=True, pp_tau_EF=0.01, pp_node=node,
                   **dict(QUICK_DMC, **QUICK_PP))
     assert q.record_method(r) == "dmc_pp" and r["pair_propagator"]
+    assert r["pp_node"] == node and r["jastrow"] == "p"
+    # the error bar's floor is the node treatment's own calibration
+    assert (r["dmc_block_trust"] == q.DMC_PP_BLOCK_TRUST[node]
+            or r["block_trust_measured"] is not None)
     assert r["tau_max"] <= 0.01 / r["EF"] * (1 + 1e-9)
     assert finite(r["delta_dmc"]) and r["err_dmc"] > 0
 
@@ -257,10 +263,11 @@ def test_gc10_figure3(tmp_path):
 def test_q2d_sweep(tmp_path):
     out = str(tmp_path / "q2d_gamma.png")
     with A.SweepTaskLog(run=True) as log:
-        df = m.sweep_and_plot_q2d([0.05, 0.1], [0.6, 1.0], x="gamma", potentials=("HS",),
+        df = m.sweep_and_plot_q2d([0.1, 0.2], [0.6, 1.0], x="gamma", potentials=("HS",),
                                   methods={"vmc": [0.6, 1.0], "dmc": [0.6, 1.0], "dmc_pp": [1.0]},
                                   save_path=str(tmp_path / "q2d.json"), plot_path=out, show=False,
-                                  vmc_kwargs=QUICK_VMC, dmc_kwargs=dict(QUICK_DMC, n_min_floor=7),
+                                  vmc_kwargs=QUICK_VMC,
+                                  dmc_kwargs=dict(QUICK_DMC, n_walkers=40, n_min_floor=7),
                                   dmc_pp_kwargs=QUICK_PP, parallel=False, verbose=False)
     assert log.batches == [10] and len(df) == 10 and written(out)
     for a, g in ((0.01, 0.22), (0.1, 1.0)):
@@ -272,8 +279,7 @@ def test_q2d_sweep(tmp_path):
 # The pair-product propagator and the sweep machinery
 # ################################################################################
 
-PP_CONSTANTS = ("PP_TAU_EF", "PP_SMOOTH_EXACT", "PP_NEAR_TAU_V", "PP_NEAR_SQRT_TAU",
-                "PP_MULTI_TRY", "PP_DRIFT_CAP_A", "PP_E_REF_WINDOW", "PP_ENERGY_CAP_A")
+PP_CONSTANTS = ("PP_TAU_EF", "PP_NEAR_TAU_V", "PP_E_REF_WINDOW", "PP_MAX_MULT")
 
 
 def test_pair_internals():
@@ -281,10 +287,10 @@ def test_pair_internals():
     K0 = q.resolve_potential("SS12")[0]
     V = b.bcs_potential(-1.0, model="av18-1s0")
     props = {
-        "hs_all": q.pair_propagator_for(tau, "all", hard_core=1.0),
-        "hs_odd": q.pair_propagator_for(tau, "odd", hard_core=1.0),
-        "ss_odd": q.pair_propagator_for(tau, "odd", soft_core=(K0**2, 1.0)),
-        "av18": q.pair_propagator_for(tau, "all", V=V),
+        "hs_all": q.propagator_for(q.HardSphere(1.0), tau, "all"),
+        "hs_odd": q.propagator_for(q.HardSphere(1.0), tau, "odd"),
+        "ss_odd": q.propagator_for(q.SoftSphere(1.0, K0), tau, "odd"),
+        "av18": q.propagator_for(V, tau, "all"),
     }
     for P in props.values():
         assert P.r_feat <= P.r_tab and P.r_strong <= P.r_tab and P.l_max > 0
@@ -303,6 +309,7 @@ def test_sweep_infrastructure():
     assert q.point_seed(0, "HS", 0.3) != q.point_seed(1, "HS", 0.3)
     assert set(q.EFFORT_TIERS) >= {0, 1, 2}
     assert q.resolve_effort(1, overrides={"n_taus": 5})["n_taus"] == 5
-    assert q.DMC_BLOCK_TRUST > 0 and q.DMC_PP_BLOCK_TRUST > 0 and isinstance(q.PP_EFFORT, dict)
+    assert q.DMC_BLOCK_TRUST > 0 and min(q.DMC_PP_BLOCK_TRUST.values()) > 0
+    assert isinstance(q.PP_EFFORT, dict)
     assert q.SWEEP_PRIORITY in ("below_normal", "idle")
     assert q.record_method({"method": "dmc", "pair_propagator": True}) == "dmc_pp"
