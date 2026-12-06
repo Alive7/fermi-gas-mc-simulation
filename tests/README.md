@@ -20,11 +20,11 @@ directly.
 | file | layer | what |
 |---|---|---|
 | `test_engine.py` | contract | every protocol (geometry, orbitals, potentials, pair functions, antisymmetric parts, Jastrows, trials, system) over the examples of every implementation; exchange ratios; observables |
-| `test_methods.py` | methods | VMC against an exact two-body problem; SR's step, gradient and bookkeeping; DMC exact for a nodeless two-body problem; the pair-product step's cell guard |
+| `test_methods.py` | methods | VMC against an exact two-body problem; SR's step, gradient and bookkeeping; DMC exact for a nodeless two-body problem; the pair-product step's cell guard; the image node factor's formula, and its composition over two half steps against the planar factor; the node options and their error-bar calibration |
 | `test_scattering.py` | physics | every potential's a, r_e, v, R against closed forms, published values and independent integration |
 | `test_theory.py` | physics | the theory curves' coefficients and limits (Lee–Yang, Huang–Yang, Ding–Zhang, slab → bulk) |
 | `test_wavefunctions.py` | physics | E_L and drift of every trial function against finite differences of ln Ψ_T; antisymmetry, translation, periodicity; incremental updates; pair-function boundary conditions |
-| `test_exact.py` | physics | an isolated LOCV pair (E_L = λ); two particles with a Pöschl–Teller well in a box, where VMC is an upper bound and DMC (both steps) is exact |
+| `test_exact.py` | physics | an isolated LOCV pair (E_L = λ); two particles with a Pöschl–Teller well in a box, where VMC is an upper bound and DMC (both steps) is exact; two identical fermions with a Gaussian core and an exact node, where the pair step is exact with `'planar'` and `'image'` and reads high with `'kill'` |
 | `test_propagator.py` | physics | the pair density matrix: free limit, Feynman–Kac bounds, symmetry, far field, semiclassical limit, image approximation |
 | `test_records.py` | contract | record schema per gas and method, tidy frames, JSON round trip, cache resume and filtering, seeds, skipped points, parallel = serial |
 | `test_drivers.py` | contract | the four general drivers end to end; their shared signature; no figure saved by default; every figure wrapper's task list; every plot headless |
