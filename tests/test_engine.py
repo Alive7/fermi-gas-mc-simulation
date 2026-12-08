@@ -12,6 +12,7 @@ import pytest
 
 import adapter as A
 import qmc
+from qmc.examples import GaussianCore
 from qmc.geometry import Geometry, PeriodicBox
 from qmc.orbitals import OrbitalSet, RealPlaneWaves
 from qmc.pairfunctions import (HardSphereJastrow, LOCVJastrow, PairFunction,
@@ -93,6 +94,7 @@ EXAMPLES = {
         SoftSphere: lambda: [SoftSphere(1.0, 2.0)],
         PoschlTellerPotential: lambda: [PoschlTellerPotential(0.8, 2.0)],
         ArgonnePotential: lambda: [ArgonnePotential("av18_1s0", 1.0)],
+        GaussianCore: lambda: [GaussianCore(50.0, 0.5)],
     },
     OrbitalSet: {
         RealPlaneWaves: lambda: [RealPlaneWaves.closed_shells(7, 4.0),

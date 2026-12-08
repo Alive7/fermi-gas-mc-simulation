@@ -45,8 +45,8 @@ def test_empty_frames_keep_their_columns():
         assert set(identity) | {"method", "delta", "err"} <= set(df.columns)
 
 
-def test_legacy_method_tag():
-    assert core.record_method({"method": "dmc", "pair_propagator": True}) == "dmc_pp"
+def test_record_method():
+    assert core.record_method({"method": "dmc_pp", "pair_propagator": True}) == "dmc_pp"
     assert core.record_method({"method": "dmc"}) == "dmc"
     assert core.record_method({}) == "vmc"
 

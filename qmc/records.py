@@ -23,10 +23,8 @@ RECORD_ARGS = dict(pp_node="kill")
 
 
 def record_method(r):
-    """A record's method tag. A DMC record made with pair_propagator=True before
-    'dmc_pp' existed says method='dmc'; it is read as 'dmc_pp'."""
-    m = r.get("method", "vmc")
-    return "dmc_pp" if (m == "dmc" and r.get("pair_propagator")) else m
+    """A record's method tag ('vmc', 'dmc' or 'dmc_pp'; 'vmc' when absent)."""
+    return r.get("method", "vmc")
 
 
 def _resolve_methods(methods, what="methods", allowed=OWN_METHODS):

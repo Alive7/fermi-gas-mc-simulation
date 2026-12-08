@@ -17,6 +17,7 @@ Lower layers never import higher ones.
 | sweeps | `sweep`, `records`, `power` | the worker pool, caches, tidy frames |
 | gases | `gases/` (`polarized`, `slab`, `balanced`, `bcs`), `theory/` | couplings, families, record identity, building and optimizing the trial, the `run_*` drivers, theory curves |
 | studies | `studies/` (one per gas), `plotting`, `paths` | sweeps over a gas, tidy frames, the papers' published data, figures and the drivers that reproduce them |
+| examples | `examples` | simple examples, one per use case (`python -m qmc.examples`); nothing imports it |
 
 The root modules (`qmc_polarized_fermi_gas.py` and the others) are each a `main()` and
 explicit re-exports of their gas's public names, so existing scripts keep working.

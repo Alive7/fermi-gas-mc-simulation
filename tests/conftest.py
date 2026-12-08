@@ -65,7 +65,7 @@ def pytest_addoption(parser):
     parser.addoption("--golden", choices=("exact", "stat"), default="exact",
                      help="golden comparison: 'exact' (same values to roundoff; the "
                           "default while the engine's arithmetic is unchanged) or 'stat' "
-                          "(within the many-seed spread, for an engine that changes the "
+                          "(within the many-seed spread, for a change that alters the "
                           "random streams)")
 
 

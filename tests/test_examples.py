@@ -1,7 +1,8 @@
-"""The worked examples: every public driver and option of the four gases,
-called as a user would at tiny settings (N = 7 per species, short runs), each
-checking what the call should give. About half an hour in all; run with
---runexamples. Figures and caches go to each test's temporary directory.
+"""Every public driver and option of the four gases, called as a user would
+at tiny settings (N = 7 per species, short runs), each checking what the call
+should give; and each use-case example of qmc/examples.py, run as a smoke
+test. About three quarters of an hour in all; run with --runexamples.
+Figures and caches go to each test's temporary directory.
 
 The production form of each call is the same call with the QUICK_* settings
 dropped (the run_* defaults are the production settings) and N = None.
@@ -13,6 +14,7 @@ import numpy as np
 import pytest
 
 import adapter as A
+import qmc.examples as showcase
 import qmc_balanced_fermi_gas as b
 import qmc_polarized_fermi_gas as q
 import qmc_polarized_quasi2d_fermi_gas as m
@@ -26,6 +28,12 @@ QUICK_VMC_BCS, QUICK_DMC_BCS = A.QUICK_VMC_BCS, A.QUICK_DMC_BCS
 
 def finite(*xs):
     return all(x is not None and np.isfinite(x) for x in xs)
+
+
+@pytest.mark.parametrize("name", list(showcase.EXAMPLES))
+def test_showcase_example_runs(name, tmp_path):
+    """Each example in qmc/examples.py runs to the end and returns its result."""
+    assert showcase.EXAMPLES[name](showcase.Run(str(tmp_path))) is not None
 
 
 def written(path):
@@ -312,4 +320,3 @@ def test_sweep_infrastructure():
     assert q.DMC_BLOCK_TRUST > 0 and min(q.DMC_PP_BLOCK_TRUST.values()) > 0
     assert isinstance(q.PP_EFFORT, dict)
     assert q.SWEEP_PRIORITY in ("below_normal", "idle")
-    assert q.record_method({"method": "dmc", "pair_propagator": True}) == "dmc_pp"

@@ -60,11 +60,6 @@ from qmc.studies.slab import (Q2D_CLOCK_GAMMA_MAX, clock_window_q2d, coupling_q2
 from qmc.theory.slab import (ZETA3, _rho_at, eps_bmf2_q2d, eps_mf_range_q2d, theory_bands_q2d,
                              theory_coefficients_q2d)
 
-# former names, kept for existing scripts
-eps_bmf2_q2d_periodic, theory_bands_q2d_periodic = eps_bmf2_q2d, theory_bands_q2d
-theory_coefficients_q2d_periodic, _rho_periodic_at = theory_coefficients_q2d, _rho_at
-quantized_orbital_set_periodic, find_valid_N_periodic = slab_orbital_set, find_valid_N_slab
-
 
 def main():
     """Demo of the two exploration sweeps: (A) fixed alpha, sweep gamma -- the

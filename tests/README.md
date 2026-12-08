@@ -5,7 +5,7 @@ Run from the project directory. `-B` keeps `__pycache__` out of the tree.
 ```
 python -B -m pytest tests                      # fast tier, about 2 minutes
 python -B -m pytest tests --runslow            # + DMC, pair propagator, Argonne, all wrappers (~10 min)
-python -B -m pytest tests --runexamples        # + the worked examples (~30 min)
+python -B -m pytest tests --runexamples        # + the worked examples and qmc/examples.py (~40 min)
 python -B -m pytest tests --runslow --golden=stat   # golden runs against the many-seed spread
 ```
 
@@ -29,7 +29,7 @@ directly.
 | `test_records.py` | contract | record schema per gas and method, tidy frames, JSON round trip, cache resume and filtering, seeds, skipped points, parallel = serial |
 | `test_drivers.py` | contract | the four general drivers end to end; their shared signature; no figure saved by default; every figure wrapper's task list; every plot headless |
 | `test_golden.py` | characterization | tiny fixed-seed runs of every gas and method against `reference/golden.json` |
-| `test_examples.py` | examples | the tour of every driver and option (formerly `qmc_examples.py`) |
+| `test_examples.py` | examples | every driver and option called as a user would, checked; and each example in `qmc/examples.py` runs |
 
 The run also fails if it changed the project's own files (root, `data/`, `docs/`,
 `plots/`, `tests/`). Every test runs in an empty temporary directory, and `plt.show` is
