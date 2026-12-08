@@ -89,4 +89,4 @@ def main():
 
 if __name__ == "__main__":
     main()
-    #reproduce_gc10_figure3()
+    reproduce_gc10_figure3()

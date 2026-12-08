@@ -1,11 +1,11 @@
 """Tiny fixed-seed driver runs against recorded references.
 
 --golden=exact (default): the same numbers to roundoff, for refactors that
-keep the engine's arithmetic and random streams (the package split). Skips
-when numpy/scipy/python differ from the reference's own.
+keep the engine's arithmetic and random streams. Skips when numpy/scipy/python
+differ from the reference's own.
 
 --golden=stat: within the spread of the same tiny run over many seeds, for
-an engine that legitimately changes the random streams (batched walkers).
+changes that legitimately alter the random streams.
 The test's seed is not among the reference seeds, so it is an honest draw.
 Tiny settings carry their own biases (short SR, few walkers); comparing like
 with like cancels them.
@@ -25,7 +25,6 @@ import adapter as A
 REF = os.path.join(os.path.dirname(__file__), "reference", "golden.json")
 STAT_SIGMAS = 4.5        # with the observed range widened by STAT_RANGE_PAD, whichever is wider
 STAT_RANGE_PAD = 1.25
-EXACT_ENGINE = "qmc"     # the engine the exact references must come from (exact_made)
 
 CASES = [pytest.param(n, marks=[pytest.mark.golden] + ([pytest.mark.slow] if slow else []))
          for n, (_, _, slow) in A.GOLDEN_CASES.items()]
@@ -54,10 +53,6 @@ def _close(a, b, rtol=1e-10, atol=1e-13):
 @pytest.mark.parametrize("name", CASES)
 def test_golden(name, golden_mode):
     ref = _reference()
-    if golden_mode == "exact" and ref.get("exact_made", {}).get("engine") != EXACT_ENGINE:
-        pytest.skip(f"the exact references are the old engine's (commit "
-                    f"{ref.get('exact_made', {}).get('commit')}): use --golden=stat, or "
-                    f"regenerate them from this engine once it is trusted")
     rec = A.golden_record(name)
     if golden_mode == "exact":
         case = ref.get("exact", {}).get(name)

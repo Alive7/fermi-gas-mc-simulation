@@ -39,12 +39,11 @@ switched off.
 
 - `--golden=exact` (default) expects the reference numbers to roundoff. It holds while
   the engine's arithmetic and random streams are unchanged. It skips when numpy, scipy or
-  Python differ from the versions in the reference, and when the references were not made
-  by this engine (`exact_made.engine` in `golden.json`).
+  Python differ from the versions in the reference.
 - `--golden=stat` compares a run at the test seed (1) with the spread of the same tiny run
   over reference seeds 1000, 1001, …. The tolerance is 4.5σ, or the reference's observed
-  range widened by 25 %, whichever is wider. It validates an engine that legitimately
-  changes the random streams.
+  range widened by 25 %, whichever is wider. It validates a change that legitimately
+  alters the random streams.
 
 `reference/tasks.json` lists the tasks each figure wrapper queues on an empty cache:
 function, arguments, seed and key. A restructure that keeps these lists unchanged runs

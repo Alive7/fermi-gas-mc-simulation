@@ -5,7 +5,7 @@ as log Psi_T, local energy and drift at a configuration; a short DMC walk; a
 tiny fixed-seed driver run. When the engine is reorganized, this file is
 re-pointed at the new objects and the tests themselves stay unchanged.
 Anything a test imports directly from the gas modules is public API (drivers,
-scattering, theory, records), which the rework keeps.
+scattering, theory, records).
 
 Units are the engine's: hbar = m = 1, H = -sum lap/2 + V.
 """

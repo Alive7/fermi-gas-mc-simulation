@@ -35,7 +35,7 @@ import numpy as np  # noqa: E402
 
 import adapter as A  # noqa: E402
 import qmc.sweep as sweeps  # noqa: E402
-from test_golden import EXACT_ENGINE, environment  # noqa: E402
+from test_golden import environment  # noqa: E402
 
 REF_DIR = os.path.join(TESTS_DIR, "reference")
 GOLDEN = os.path.join(REF_DIR, "golden.json")
@@ -52,7 +52,7 @@ def provenance():
             return None
     # tracked modules edited since the commit (the tests themselves may be untracked)
     dirty = git("status", "--porcelain", "--untracked-files=no", "--", "qmc_*.py", "qmc")
-    return dict(commit=git("rev-parse", "HEAD"), modules_modified=bool(dirty), engine=EXACT_ENGINE,
+    return dict(commit=git("rev-parse", "HEAD"), modules_modified=bool(dirty),
                 date=datetime.datetime.now().isoformat(timespec="seconds"), **environment())
 
 

@@ -325,7 +325,6 @@
  "exact_made": {
   "commit": "5e37929cc8c180dbede589907ba0fe6d813ae151",
   "modules_modified": true,
-  "engine": "qmc",
   "date": "2026-12-03T23:38:43",
   "python": "3.13.2",
   "numpy": "2.4.0",
@@ -334,7 +333,6 @@
  "stat_made": {
   "commit": "5e37929cc8c180dbede589907ba0fe6d813ae151",
   "modules_modified": true,
-  "engine": "qmc",
   "date": "2026-12-04T00:36:40",
   "python": "3.13.2",
   "numpy": "2.4.0",

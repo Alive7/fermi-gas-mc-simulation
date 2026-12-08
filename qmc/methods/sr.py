@@ -71,6 +71,16 @@ def sr_step(O, E, rate, shift=0.0, eig_cut=0.0, trust=None, s_floor=1e-12):
     return dp, g, S, norm
 
 
+def _hold_to_caps(dp, p, caps):
+    """Each step held to cap * |p|. An uncapped parameter (cap inf) is not held,
+    at p = 0 too: a linear coefficient may start there (the short-range pairing
+    amplitude at weak coupling), and inf * 0 would make its step NaN."""
+    lim = np.full(len(dp), np.inf)
+    capped = np.isfinite(caps)
+    lim[capped] = caps[capped] * np.abs(p[capped])
+    return np.clip(dp, -lim, lim)
+
+
 @dataclass
 class SRResult:
     params: np.ndarray          # the tail average, canonical
@@ -196,8 +206,7 @@ class SR:
                 if not len(live):
                     continue
                 dp, g, S, norm = sr_step(O, E, rate, self.shift, self.eig_cut, trust)
-                lim = caps[live] * np.abs(p[live])
-                dp = np.clip(dp, -lim, lim)
+                dp = _hold_to_caps(dp, p[live], caps[live])
                 new = p.copy()
                 new[live] += dp
                 new = vmc.trial.canonical(vmc.trial.clip(new, system))

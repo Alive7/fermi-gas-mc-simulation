@@ -213,6 +213,21 @@ def test_sr_blocks_step_in_turn():
     np.testing.assert_allclose(res.trajectory, [[1.3, 1.6], [1.56, 1.92], [1.872, 1.96]])
 
 
+def test_sr_steps_an_uncapped_parameter_from_zero():
+    """The short-range pairing amplitude starts at exactly 0 at weak coupling
+    (kF a = -1) and has no cap: it takes the plain Newton step, not NaN."""
+    system, trial = SYSTEMS["bcs"]
+    k = trial.antisymmetric.pairing.n_shells             # the amplitude, after the shells
+    assert k not in trial.param_caps()
+    p0 = np.array(trial.params, dtype=float)
+    p0[k] = 0.0
+    vmc = ScriptedVMC("bcs", [1.0] * 2)
+    vmc.trial = trial.with_params(p0)
+    res = _scripted_sr(n_iters=1).run(vmc, blocks=[[k]])
+    assert np.all(np.isfinite(res.trajectory))
+    assert res.trajectory[1, k] == pytest.approx(0.1)    # -rate * 2 cov(O, E_L) / var(O)
+
+
 def test_sr_presets():
     newton = SR.newton()
     assert (newton.rate, newton.max_step_frac, newton.min_active) == (0.5, 0.35, 30)
